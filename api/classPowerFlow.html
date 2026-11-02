@@ -122,16 +122,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a65917c3b700322cfee7141d55de131de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a load entry to the OPF data.  <br /></td></tr>
 <tr class="memitem:a50ffdd2a1e4094659f6b6d3a9b052287" id="r_a50ffdd2a1e4094659f6b6d3a9b052287"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50ffdd2a1e4094659f6b6d3a9b052287">make_Converter</a> (<a class="el" href="classElement.html">Element</a> *element, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
 <tr class="memdesc:a50ffdd2a1e4094659f6b6d3a9b052287"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a VSC/MMC converter entry to the OPF data.  <br /></td></tr>
-<tr class="memitem:a2ef9bd2ebb3e0715264b0270feba7968" id="r_a2ef9bd2ebb3e0715264b0270feba7968"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF</a> (<a class="el" href="classNetwork.html">Network</a> *net, std::map&lt; std::string, double &gt; &amp;global_params, bool vscControl=true, bool writeTxt=false, bool plotResult=false, bool print_info=false, bool include_dc=true)</td></tr>
-<tr class="memdesc:a2ef9bd2ebb3e0715264b0270feba7968"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds OPF data structures from a Harmony network and runs the solver.  <br /></td></tr>
+<tr class="memitem:a4d601a1cb510d456cdfe2caacc72b3cb" id="r_a4d601a1cb510d456cdfe2caacc72b3cb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF</a> (<a class="el" href="classNetwork.html">Network</a> *net, std::map&lt; std::string, double &gt; &amp;global_params, bool vscControl=true, bool writeTxt=false, bool plotResult=false, bool print_info=false, bool include_dc=true, bool MISOCP=false)</td></tr>
+<tr class="memdesc:a4d601a1cb510d456cdfe2caacc72b3cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds OPF data structures from a Harmony network and runs the solver.  <br /></td></tr>
 <tr class="memitem:a9778e60064af255bdfba88cf6eac2153" id="r_a9778e60064af255bdfba88cf6eac2153"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9778e60064af255bdfba88cf6eac2153">make_AC_OPF</a> (<a class="el" href="classNetwork.html">Network</a> *net, std::map&lt; std::string, double &gt; &amp;global_params, bool writeTxt=false, bool plotResult=false, bool print_info=false)</td></tr>
 <tr class="memdesc:a9778e60064af255bdfba88cf6eac2153"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds AC-only OPF data from a Harmony network and runs the solver.  <br /></td></tr>
 <tr class="memitem:a3d1bd3761ba6fbbd2f77d011b016cac1" id="r_a3d1bd3761ba6fbbd2f77d011b016cac1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d1bd3761ba6fbbd2f77d011b016cac1">load_params_ac</a> (const std::string &amp;acgrid_name, const std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; &amp;dataOPF)</td></tr>
 <tr class="memdesc:a3d1bd3761ba6fbbd2f77d011b016cac1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies solved AC OPF parameters back to a named AC grid.  <br /></td></tr>
 <tr class="memitem:af970b9f2769318bcaa605fe8e4770573" id="r_af970b9f2769318bcaa605fe8e4770573"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af970b9f2769318bcaa605fe8e4770573">load_params_dc</a> (const std::string &amp;dcgrid_name, const std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; &amp;dataOPF)</td></tr>
 <tr class="memdesc:af970b9f2769318bcaa605fe8e4770573"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies solved DC OPF parameters back to a named DC grid.  <br /></td></tr>
-<tr class="memitem:a63b507039f281e4ee69cb0df8ea9b076" id="r_a63b507039f281e4ee69cb0df8ea9b076"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf</a> (const std::string &amp;dc_name, const std::string &amp;ac_name, std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; *dataOPF, bool vscControl, bool writeTxt, bool plotResult, bool print_info)</td></tr>
-<tr class="memdesc:a63b507039f281e4ee69cb0df8ea9b076"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the combined AC/DC OPF optimization.  <br /></td></tr>
+<tr class="memitem:a184a2dcad77102442985168f421df1b2" id="r_a184a2dcad77102442985168f421df1b2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> (const std::string &amp;dc_name, const std::string &amp;ac_name, std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; *dataOPF, bool vscControl, bool writeTxt, bool plotResult, bool print_info, bool MISOCP=false)</td></tr>
+<tr class="memdesc:a184a2dcad77102442985168f421df1b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the combined AC/DC OPF optimization.  <br /></td></tr>
 <tr class="memitem:aa570b82a4d110e9029667c8cbf176a0e" id="r_aa570b82a4d110e9029667c8cbf176a0e"><td class="memItemLeft" align="right" valign="top">const auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa570b82a4d110e9029667c8cbf176a0e">getNetData</a> () const</td></tr>
 <tr class="memdesc:aa570b82a4d110e9029667c8cbf176a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the nested OPF result dictionary (read-only).  <br /></td></tr>
 <tr class="memitem:a50b23e32be195e50af385864947a9b66" id="r_a50b23e32be195e50af385864947a9b66"><td class="memItemLeft" align="right" valign="top">auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50b23e32be195e50af385864947a9b66">getNetData</a> ()</td></tr>
@@ -139,9 +139,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac30951a903e3dbdc4fb918e447a03213" id="r_ac30951a903e3dbdc4fb918e447a03213"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structDCBusResult.html">DCBusResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac30951a903e3dbdc4fb918e447a03213">getDCBusResult</a> (const std::string &amp;dcBusName, const std::map&lt; std::string, double &gt; &amp;global_params) const</td></tr>
 <tr class="memdesc:ac30951a903e3dbdc4fb918e447a03213"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves solved DC bus quantities by name.  <br /></td></tr>
 <tr class="memitem:a10b1736ea3914fe3cd2cbbf189ef605f" id="r_a10b1736ea3914fe3cd2cbbf189ef605f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10b1736ea3914fe3cd2cbbf189ef605f">opfSolved</a> () const</td></tr>
-<tr class="memdesc:a10b1736ea3914fe3cd2cbbf189ef605f"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when the most recent <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf</a> completed with a usable solution.  <br /></td></tr>
+<tr class="memdesc:a10b1736ea3914fe3cd2cbbf189ef605f"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> completed with a usable solution.  <br /></td></tr>
 <tr class="memitem:a9ded9e22788334876cf8bd11dd93682f" id="r_a9ded9e22788334876cf8bd11dd93682f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ded9e22788334876cf8bd11dd93682f">totalGenerationCost</a> () const</td></tr>
-<tr class="memdesc:a9ded9e22788334876cf8bd11dd93682f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Objective value of the most recent <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf</a>, in $/h.  <br /></td></tr>
+<tr class="memdesc:a9ded9e22788334876cf8bd11dd93682f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Objective value of the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a>, in $/h.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Combined AC/DC optimal power flow solver. </p>
@@ -172,7 +172,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Default constructor. </p>
 
-<p class="reference">Referenced by <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>.</p>
 
 </div>
 </div>
@@ -230,7 +230,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="classBus.html#ac1caf02f4f150636582513317ad1305d">Bus::computePowerFlowAC()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -287,7 +287,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="classBus.html#a35e9f67bb195671668cfd3ad01aa6c99">Bus::computePowerFlowDC()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -481,7 +481,7 @@ AC load values and RES capacities are normalized by <span class="tt">baseMVA_ac<
 
 <p class="reference">References <a class="el" href="#a0381c2cd9b0be756560e6fbac040f802">create_ac()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>.</p>
 
 </div>
 </div>
@@ -530,7 +530,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="Symbolic__functions_8cpp.html#a01d5a55ef940fa1cc898cfd4e9d3283a">absoluteSparseMatrix()</a>, and <a class="el" href="#a8dbbe17f8156f9d92583cbe4ef1e55fe">create_dc()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>.</p>
 
 </div>
 </div>
@@ -571,7 +571,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 <p>Builds AC-only OPF data from a Harmony network and runs the solver. </p>
 <p>Same as make_OPF with include_dc=false; DC buses, branches, and converters are excluded from the optimization (hybrid elements in the network are ignored). </p>
 
-<p class="reference">References <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">References <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga5cfae248de0baff4c614543a97143dd7">example_OPF_SLO()</a>.</p>
 
@@ -630,7 +630,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -688,7 +688,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -747,7 +747,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -805,7 +805,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, and <a class="el" href="classElement.html#ade5a20d142e0dcb5b4ac61faa3b5f43f">Element::getOPFInfo()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -861,12 +861,12 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
-<a id="a2ef9bd2ebb3e0715264b0270feba7968" name="a2ef9bd2ebb3e0715264b0270feba7968"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2ef9bd2ebb3e0715264b0270feba7968">&#9670;&#160;</a></span>make_OPF()</h2>
+<a id="a4d601a1cb510d456cdfe2caacc72b3cb" name="a4d601a1cb510d456cdfe2caacc72b3cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d601a1cb510d456cdfe2caacc72b3cb">&#9670;&#160;</a></span>make_OPF()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -904,7 +904,12 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>include_dc</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>include_dc</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>MISOCP</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -918,11 +923,12 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
     <tr><td class="paramname">writeTxt</td><td>Write text output files (default false). </td></tr>
     <tr><td class="paramname">plotResult</td><td>Open OPF visualization (default false). </td></tr>
     <tr><td class="paramname">print_info</td><td>Print diagnostic information (default false). </td></tr>
+    <tr><td class="paramname">MISOCP</td><td>Enable the strengthened MISOCP model; false keeps the original SOCP. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="#a6de2a36e01c2034f66d099ba7d730fb8">addBusAC()</a>, <a class="el" href="#a2fe9e18534c13d1972568d06c9be6049">addBusDC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#afe5957bc8e055c4303451e63e9b65f4e">ensureRESGen()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa77260614cfb3e7a31efa32022d3e643">extendBranchAC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa11fc4683f416f2abe3b6286ff3bbc35">extendBusAC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#a2978309954395bf06f5cd420c8cd1527">extendGenAC()</a>, <a class="el" href="classNetwork.html#a6c96ac4d8153cb35d9e096a7b8315a8d">Network::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classElement.html#a2edb4c7ab098c3c305b0f0549573866f">Element::getInputPins()</a>, <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, <a class="el" href="#a25c910a5abd9d4f15746a975a35984d0">make_BranchAC()</a>, <a class="el" href="#a3a17f6fc14d5db5ef945a81e06a60803">make_BranchDC()</a>, <a class="el" href="#a50ffdd2a1e4094659f6b6d3a9b052287">make_Converter()</a>, <a class="el" href="#a4c4ed48fba22845e5c30b802e4abc771">make_Generator()</a>, <a class="el" href="#a65917c3b700322cfee7141d55de131de">make_Load()</a>, <a class="el" href="#ac7050032818d134a4be28da88a635760">make_RES()</a>, <a class="el" href="Constants_8h.html#aa5a177d0e1a64d500888917d71fb4d1d">map2dense()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa05334314680f19f665c228b42798504">reNumberBusAC()</a>, and <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf()</a>.</p>
+<p class="reference">References <a class="el" href="#a6de2a36e01c2034f66d099ba7d730fb8">addBusAC()</a>, <a class="el" href="#a2fe9e18534c13d1972568d06c9be6049">addBusDC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#afe5957bc8e055c4303451e63e9b65f4e">ensureRESGen()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa77260614cfb3e7a31efa32022d3e643">extendBranchAC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa11fc4683f416f2abe3b6286ff3bbc35">extendBusAC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#a2978309954395bf06f5cd420c8cd1527">extendGenAC()</a>, <a class="el" href="classNetwork.html#a6c96ac4d8153cb35d9e096a7b8315a8d">Network::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classElement.html#a2edb4c7ab098c3c305b0f0549573866f">Element::getInputPins()</a>, <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, <a class="el" href="#a25c910a5abd9d4f15746a975a35984d0">make_BranchAC()</a>, <a class="el" href="#a3a17f6fc14d5db5ef945a81e06a60803">make_BranchDC()</a>, <a class="el" href="#a50ffdd2a1e4094659f6b6d3a9b052287">make_Converter()</a>, <a class="el" href="#a4c4ed48fba22845e5c30b802e4abc771">make_Generator()</a>, <a class="el" href="#a65917c3b700322cfee7141d55de131de">make_Load()</a>, <a class="el" href="#ac7050032818d134a4be28da88a635760">make_RES()</a>, <a class="el" href="Constants_8h.html#aa5a177d0e1a64d500888917d71fb4d1d">map2dense()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa05334314680f19f665c228b42798504">reNumberBusAC()</a>, and <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga34355fda9d11d56ab67d73c812c4704a">example_OPF_double_area()</a>, <a class="el" href="group__examples.html#gaa37b69fbead04de908dba444d5fbdb15">example_OPF_PV()</a>, <a class="el" href="group__examples.html#ga7d47e6cd95512588c40c805f83381262">example_OPF_single_area()</a>, <a class="el" href="group__examples.html#gafa1aed6cad05f49b98d5c40fe41bfca5">example_OPF_WT()</a>, <a class="el" href="group__examples.html#ga5610ec126bfd349bd1f7e9bf641607ac">example_point2point_case()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, and <a class="el" href="#a9778e60064af255bdfba88cf6eac2153">make_AC_OPF()</a>.</p>
 
@@ -983,7 +989,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, and <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -1010,12 +1016,12 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 </table>
 </div><div class="memdoc">
 
-<p>True when the most recent <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf</a> completed with a usable solution. </p>
+<p>True when the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> completed with a usable solution. </p>
 
 </div>
 </div>
-<a id="a63b507039f281e4ee69cb0df8ea9b076" name="a63b507039f281e4ee69cb0df8ea9b076"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a63b507039f281e4ee69cb0df8ea9b076">&#9670;&#160;</a></span>solve_opf()</h2>
+<a id="a184a2dcad77102442985168f421df1b2" name="a184a2dcad77102442985168f421df1b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a184a2dcad77102442985168f421df1b2">&#9670;&#160;</a></span>solve_opf()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1053,7 +1059,12 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>MISOCP</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1068,13 +1079,14 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
     <tr><td class="paramname">writeTxt</td><td>Write text output files. </td></tr>
     <tr><td class="paramname">plotResult</td><td>Open OPF visualization. </td></tr>
     <tr><td class="paramname">print_info</td><td>Print diagnostic information. </td></tr>
+    <tr><td class="paramname">MISOCP</td><td>Enable piecewise current constraints and the station-loss objective (default false). </td></tr>
   </table>
   </dd>
 </dl>
 
 <p class="reference">References <a class="el" href="#ac68de21f8e5d11a1fff0d13851d59e95">PowerFlow()</a>, <a class="el" href="structOPFVisualData.html#ac699921753d06a08823084599b0dc26e">OPFVisualData::baseMVA_ac</a>, <a class="el" href="structOPFVisualData.html#a9c916621bd21a32b85e965cace50a2a0">OPFVisualData::baseMW_dc</a>, <a class="el" href="structOPFVisualData.html#abb23cf52fb9a8f97a11b9626450e73b8">OPFVisualData::branch_dc</a>, <a class="el" href="structOPFVisualData.html#aa9182422c8ea4acba701e2a2e366dcb3">OPFVisualData::branch_entire_ac</a>, <a class="el" href="structOPFVisualData.html#af8d816f123d1b298cffbba33c8d65967">OPFVisualData::bus_dc</a>, <a class="el" href="structOPFVisualData.html#aefb8ea01885ca1f18839dbd60fcd4026">OPFVisualData::bus_entire_ac</a>, <a class="el" href="structOPFVisualData.html#a10c757486c065dd3f335042a73c805df">OPFVisualData::conv_dc</a>, <a class="el" href="structOPFVisualData.html#a3fad8fca4874c4ba22a548a45a06e8a2">OPFVisualData::gen_entire_ac</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="#a3d1bd3761ba6fbbd2f77d011b016cac1">load_params_ac()</a>, <a class="el" href="#af970b9f2769318bcaa605fe8e4770573">load_params_dc()</a>, <a class="el" href="structOPFVisualData.html#a13fe9baeabd19c365edfc628a603ba3a">OPFVisualData::nbuses_ac</a>, <a class="el" href="structOPFVisualData.html#a54b0ca147a5a3ba25905f851b2679251">OPFVisualData::nbuses_dc</a>, <a class="el" href="structOPFVisualData.html#a0dab5117b304f8aed8b68cb0b85b7a01">OPFVisualData::nconvs_dc</a>, <a class="el" href="structOPFVisualData.html#ade4fe449b8ec1e0f2c815e8dfb9297e8">OPFVisualData::ngens_ac</a>, <a class="el" href="structOPFVisualData.html#a24e083de6d293249240d90a1ce488a16">OPFVisualData::ngrids</a>, <a class="el" href="Powerflow__solver_8cpp.html#a51e6543fe5bbbe3f13d7800e4f7233dc">OPF_OUT</a>, <a class="el" href="structOPFVisualData.html#ae4b92c53607d264cf86dfc198d61acca">OPFVisualData::pgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a5f99a3fc7b47a600c941945317edf22f">OPFVisualData::pij_ac_k</a>, <a class="el" href="structOPFVisualData.html#ad371429467622105ef67f447187eeb62">OPFVisualData::pij_dc_k</a>, <a class="el" href="structOPFVisualData.html#a5f3bcbb3bb2524c36996d4d1b361660e">OPFVisualData::pol_dc</a>, <a class="el" href="structOPFVisualData.html#a2b456ab81e0e6986aed52e4d734577ea">OPFVisualData::ps_dc_k</a>, <a class="el" href="structOPFVisualData.html#a7655f9c4565765658416bd95983f2322">OPFVisualData::qgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a0da2b07ef9241195156bcda04ec0435a">OPFVisualData::qij_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1a3f8d69a2b72f85aeb46706a96bfb2a">OPFVisualData::qs_dc_k</a>, <a class="el" href="Visualization_8cpp.html#a115bac86617f40704e536c97eedd7170">viz_opf()</a>, <a class="el" href="structOPFVisualData.html#a2b21ae020b1e536f1ed17542f14024f7">OPFVisualData::vn2_ac_k</a>, and <a class="el" href="structOPFVisualData.html#aaee86327bb5ebc8d49de21b311ece1c6">OPFVisualData::vn2_dc_k</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#gab084e6acd1f2b39bdd95adfe3cdf8738">example_OPF_ac()</a>, <a class="el" href="group__examples.html#ga8784227038673d26dc4595d86d632ae0">example_OPF_csv()</a>, <a class="el" href="group__examples.html#ga0efcc0d5081abb3adadc508f94bf07a1">example_OPF_csv_1()</a>, <a class="el" href="group__examples.html#ga1227cbeed53fb0517ea0bd3113f248c4">example_OPF_ieee39()</a>, <a class="el" href="group__examples.html#ga2169b3dd776129631692c72960ab5fe2">example_OPF_ieee39_hvdc()</a>, <a class="el" href="group__examples.html#ga5d0ac02c541f4a8042463a952ac429a9">example_OPF_ieee9()</a>, <a class="el" href="group__examples.html#gade10163e2257c4ef99b299a7d93cbe15">example_OPF_ieee9_hvdc()</a>, <a class="el" href="group__examples.html#gad9ff2afe283dcc2912af5b53d5f0c827">example_OPF_rts24_hvdc()</a>, and <a class="el" href="#a2ef9bd2ebb3e0715264b0270feba7968">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#gab084e6acd1f2b39bdd95adfe3cdf8738">example_OPF_ac()</a>, <a class="el" href="group__examples.html#ga8784227038673d26dc4595d86d632ae0">example_OPF_csv()</a>, <a class="el" href="group__examples.html#ga0efcc0d5081abb3adadc508f94bf07a1">example_OPF_csv_1()</a>, <a class="el" href="group__examples.html#ga1227cbeed53fb0517ea0bd3113f248c4">example_OPF_ieee39()</a>, <a class="el" href="group__examples.html#ga2169b3dd776129631692c72960ab5fe2">example_OPF_ieee39_hvdc()</a>, <a class="el" href="group__examples.html#ga5d0ac02c541f4a8042463a952ac429a9">example_OPF_ieee9()</a>, <a class="el" href="group__examples.html#gade10163e2257c4ef99b299a7d93cbe15">example_OPF_ieee9_hvdc()</a>, <a class="el" href="group__examples.html#gad9ff2afe283dcc2912af5b53d5f0c827">example_OPF_rts24_hvdc()</a>, and <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
 </div>
 </div>
@@ -1101,7 +1113,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 </table>
 </div><div class="memdoc">
 
-<p>Objective value of the most recent <a class="el" href="#a63b507039f281e4ee69cb0df8ea9b076">solve_opf</a>, in $/h. </p>
+<p>Objective value of the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a>, in $/h. </p>
 <p>Zero if it did not solve. </p>
 
 </div>
