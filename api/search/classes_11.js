@@ -12,5 +12,6 @@ var searchData=
   ['transformeryy_9',['TransformerYY',['../classTransformerYY.html',1,'']]],
   ['transformeryy_5freal_10',['TransformerYY_real',['../classTransformerYY__real.html',1,'']]],
   ['transmissionline_11',['TransmissionLine',['../classTransmissionLine.html',1,'']]],
-  ['tree_12',['Tree',['../classStateSpaceModel_1_1Tree.html',1,'StateSpaceModel']]]
+  ['tree_12',['Tree',['../classStateSpaceModel_1_1Tree.html',1,'StateSpaceModel']]],
+  ['twolc_13',['TwoLC',['../classTwoLC.html',1,'']]]
 ];

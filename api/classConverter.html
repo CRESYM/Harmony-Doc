@@ -102,11 +102,13 @@ Inheritance diagram for Converter:</div>
 <div class="dyncontent">
 <div class="center"><img src="classConverter__inherit__graph.png" border="0" usemap="#aConverter_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
 <map name="aConverter_inherit__map" id="aConverter_inherit__map">
-<area shape="rect" title="Abstract power converter with ABCD matrices, controllers, and filters." alt="" coords="5,81,91,109"/>
-<area shape="rect" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops." alt="" coords="21,157,75,184"/>
-<area shape="poly" title=" " alt="" coords="50,123,51,157,45,156,46,126"/>
-<area shape="rect" href="classElement.html" title="Base class for multi&#45;phase network elements with Y&#45;parameters and MNA stamping hooks." alt="" coords="10,5,86,33"/>
-<area shape="poly" title=" " alt="" coords="49,46,51,81,45,80,47,51"/>
+<area shape="rect" title="Abstract power converter with ABCD matrices, controllers, and filters." alt="" coords="31,81,116,109"/>
+<area shape="rect" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops." alt="" coords="5,157,60,184"/>
+<area shape="poly" title=" " alt="" coords="61,122,42,158,38,155,56,124"/>
+<area shape="rect" href="classTwoLC.html" title=" " alt="" coords="84,157,146,184"/>
+<area shape="poly" title=" " alt="" coords="90,120,111,156,105,156,87,125"/>
+<area shape="rect" href="classElement.html" title="Base class for multi&#45;phase network elements with Y&#45;parameters and MNA stamping hooks." alt="" coords="36,5,112,33"/>
+<area shape="poly" title=" " alt="" coords="75,46,76,81,71,80,73,51"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -241,6 +243,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad9953283bb88823d2a5d35e288b3cedd inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print extended element-specific values (override in derived classes).  <br /></td></tr>
 <tr class="memitem:a98a5b9b7396b7176e4aa2ac27c8b2d36 inherit pub_methods_classElement" id="r_a98a5b9b7396b7176e4aa2ac27c8b2d36"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#a98a5b9b7396b7176e4aa2ac27c8b2d36">writeFile</a> (double start_frequency, double end_frequency, int number_of_points)</td></tr>
 <tr class="memdesc:a98a5b9b7396b7176e4aa2ac27c8b2d36 inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write Y-parameter matrix samples over a frequency sweep to a file.  <br /></td></tr>
+<tr class="memitem:a6455c11519c816e637cb8b82e727e0fa inherit pub_methods_classElement" id="r_a6455c11519c816e637cb8b82e727e0fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#a6455c11519c816e637cb8b82e727e0fa">writeFile</a> (const std::vector&lt; double &gt; &amp;frequencies)</td></tr>
+<tr class="memdesc:a6455c11519c816e637cb8b82e727e0fa inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write Y-parameter samples at the given frequencies (Hz).  <br /></td></tr>
 <tr class="memitem:aaf6c7fa81aa57de1b1d0f8e17c9a1625 inherit pub_methods_classElement" id="r_aaf6c7fa81aa57de1b1d0f8e17c9a1625"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#aaf6c7fa81aa57de1b1d0f8e17c9a1625">plotYParameters</a> (double start_frequency, double end_frequency, int number_of_points)</td></tr>
 <tr class="memdesc:aaf6c7fa81aa57de1b1d0f8e17c9a1625 inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plot Y-parameter matrix entries versus frequency.  <br /></td></tr>
 <tr class="memitem:a5ce55eeeb46b8a43046e0cf028a257a9 inherit pub_methods_classElement" id="r_a5ce55eeeb46b8a43046e0cf028a257a9"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; std::vector&lt; complex&lt; double &gt; &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#a5ce55eeeb46b8a43046e0cf028a257a9">compute_y_parameters</a> (double frequency)</td></tr>
@@ -366,7 +370,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="reference">References <a class="el" href="classElement.html#abc052cbe7b508b154453ada2585b6010">Element::Element()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>.</p>
 
 </div>
 </div>
@@ -443,7 +447,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC</a>.</p>
+<p>Reimplemented in <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC</a>, and <a class="el" href="classTwoLC.html#a70d1d63ddac35cd1a6449f86a7bafdc0">TwoLC</a>.</p>
 
 </div>
 </div>
@@ -503,7 +507,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC</a>.</p>
+<p>Reimplemented in <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC</a>, and <a class="el" href="classTwoLC.html#a09cb416c554640bad7a35e8519f346bd">TwoLC</a>.</p>
 
 </div>
 </div>
@@ -1073,7 +1077,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC</a>.</p>
+<p>Reimplemented in <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC</a>.</p>
 
 </div>
 </div>
@@ -1098,7 +1102,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="#a248c686cba785acb19573731f3228bac">checkStability()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a6fb78cdd8593c0617955bb5392eebc11">computeParticipationFactors()</a>, <a class="el" href="#a82e19162f83a42daabcfd5f2e842b84e">getA()</a>, <a class="el" href="#aade753232880aa032829949174c9e6ac">plotEigenvalues()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, and <a class="el" href="#af3a93b6401f16bf50048a93a3124e1c5">printEigenvalues()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="#a248c686cba785acb19573731f3228bac">checkStability()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classTwoLC.html#aced35001510d6058e013396419131d08">TwoLC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classTwoLC.html#a70d1d63ddac35cd1a6449f86a7bafdc0">TwoLC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a6fb78cdd8593c0617955bb5392eebc11">computeParticipationFactors()</a>, <a class="el" href="#a82e19162f83a42daabcfd5f2e842b84e">getA()</a>, <a class="el" href="#aade753232880aa032829949174c9e6ac">plotEigenvalues()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, and <a class="el" href="#af3a93b6401f16bf50048a93a3124e1c5">printEigenvalues()</a>.</p>
 
 </div>
 </div>
@@ -1122,7 +1126,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1146,7 +1150,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, and <a class="el" href="#a4bfbf17726b6d6d220694b1218aaebde">getB()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classTwoLC.html#aced35001510d6058e013396419131d08">TwoLC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classTwoLC.html#a70d1d63ddac35cd1a6449f86a7bafdc0">TwoLC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, and <a class="el" href="#a4bfbf17726b6d6d220694b1218aaebde">getB()</a>.</p>
 
 </div>
 </div>
@@ -1170,7 +1174,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1194,7 +1198,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, and <a class="el" href="#a034e2a493b8de017b933aa4753b9c16e">getC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classTwoLC.html#aced35001510d6058e013396419131d08">TwoLC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classTwoLC.html#a70d1d63ddac35cd1a6449f86a7bafdc0">TwoLC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, and <a class="el" href="#a034e2a493b8de017b933aa4753b9c16e">getC()</a>.</p>
 
 </div>
 </div>
@@ -1218,7 +1222,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, and <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>.</p>
 
 </div>
 </div>
@@ -1268,7 +1272,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="classMMC.html#a3dea1feb51b945f80505992aac743d51">MMC::getGfmDroops()</a>, <a class="el" href="classMMC.html#ad84f037c9b83dc64a947f2f3a292cb00">MMC::hasGfm()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="classMMC.html#aeb953bf26a3079d89c0a0e70277c384a">MMC::setGfmDroops()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, <a class="el" href="classMMC.html#a07e8a418e66fc943ac007013952bbb4a">MMC::stepControllers()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="classMMC.html#a3dea1feb51b945f80505992aac743d51">MMC::getGfmDroops()</a>, <a class="el" href="classMMC.html#ad84f037c9b83dc64a947f2f3a292cb00">MMC::hasGfm()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="classMMC.html#aeb953bf26a3079d89c0a0e70277c384a">MMC::setGfmDroops()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>, <a class="el" href="classMMC.html#a07e8a418e66fc943ac007013952bbb4a">MMC::stepControllers()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
 
 </div>
 </div>
@@ -1292,7 +1296,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, and <a class="el" href="#a2ea214e9bce95380d845cde0ffea6c4d">getD()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#ac457add4d0f920034ee431bc839b9bbb">MMC::compute_y_parameters()</a>, <a class="el" href="classTwoLC.html#aced35001510d6058e013396419131d08">TwoLC::compute_y_parameters()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classTwoLC.html#a70d1d63ddac35cd1a6449f86a7bafdc0">TwoLC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, and <a class="el" href="#a2ea214e9bce95380d845cde0ffea6c4d">getD()</a>.</p>
 
 </div>
 </div>
@@ -1316,7 +1320,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, and <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>.</p>
 
 </div>
 </div>
@@ -1340,7 +1344,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a7d898a75c2cc98268b716dd60333a7f4">getEquilibriumState()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, and <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classTwoLC.html#a70d1d63ddac35cd1a6449f86a7bafdc0">TwoLC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a7d898a75c2cc98268b716dd60333a7f4">getEquilibriumState()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1435,7 +1439,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#aa0ed37e5919842f179a795ec60bf904e">MMC::computePlantJacobian()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, and <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#aa0ed37e5919842f179a795ec60bf904e">MMC::computePlantJacobian()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="classTwoLC.html#ac036e3ff83133999e04e82c1845786f1">TwoLC::printElementValues()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1459,7 +1463,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, and <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1483,7 +1487,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, and <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classTwoLC.html#a70d1d63ddac35cd1a6449f86a7bafdc0">TwoLC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1507,7 +1511,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="#a6fb78cdd8593c0617955bb5392eebc11">computeParticipationFactors()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a8edd228aeb2abb08d83bfababe26d909">getP()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="#a6fb78cdd8593c0617955bb5392eebc11">computeParticipationFactors()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a8edd228aeb2abb08d83bfababe26d909">getP()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
 
 </div>
 </div>
@@ -1531,7 +1535,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#ad3159481f0545f291875a531bd525092">getPdc()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#ad3159481f0545f291875a531bd525092">getPdc()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
 
 </div>
 </div>
@@ -1555,7 +1559,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>.</p>
 
 </div>
 </div>
@@ -1579,7 +1583,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>.</p>
 
 </div>
 </div>
@@ -1603,7 +1607,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, and <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, <a class="el" href="classTwoLC.html#ac036e3ff83133999e04e82c1845786f1">TwoLC::printElementValues()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1627,7 +1631,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a7f71d4272e2b5e41be1e5d850f210997">getQ()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a7f71d4272e2b5e41be1e5d850f210997">getQ()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
 
 </div>
 </div>
@@ -1651,7 +1655,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>.</p>
 
 </div>
 </div>
@@ -1675,7 +1679,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, and <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, and <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>.</p>
 
 </div>
 </div>
@@ -1699,7 +1703,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#aa0ed37e5919842f179a795ec60bf904e">MMC::computePlantJacobian()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, and <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#aa0ed37e5919842f179a795ec60bf904e">MMC::computePlantJacobian()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="classTwoLC.html#ac036e3ff83133999e04e82c1845786f1">TwoLC::printElementValues()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1723,7 +1727,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, and <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#aa5d6b796944f25b836691e4326831408">plotParticipationFactors()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="classTwoLC.html#ac036e3ff83133999e04e82c1845786f1">TwoLC::printElementValues()</a>, and <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>.</p>
 
 </div>
 </div>
@@ -1747,7 +1751,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a569144360b88a79183c2c710cee0362f">getTheta()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a569144360b88a79183c2c710cee0362f">getTheta()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, <a class="el" href="classTwoLC.html#a9fa8aaf02f5d9105e2dbd83f3c488552">TwoLC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
 
 </div>
 </div>
@@ -1771,7 +1775,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a866460fae088097940281f5625f46564">getVdc()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, <a class="el" href="classMMC.html#a07e8a418e66fc943ac007013952bbb4a">MMC::stepControllers()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="classMMC.html#aca00349ff2701d423a878dffe8f31aff">MMC::computePowerFlow()</a>, <a class="el" href="classMMC.html#a7765f16e00eb96da459b0913d1f1f101">MMC::computeStateDerivatives()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#a866460fae088097940281f5625f46564">getVdc()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, <a class="el" href="classMMC.html#a07e8a418e66fc943ac007013952bbb4a">MMC::stepControllers()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
 
 </div>
 </div>
@@ -1795,7 +1799,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#ae20cded47c4d98cb9dd993a16838a039">getVm()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a4ede46139a81203b6ede2adef443f777">MMC::MMC()</a>, <a class="el" href="classMMC.html#a75c50a437e6d92a9db1e92125d767439">MMC::MMC()</a>, <a class="el" href="classTwoLC.html#a3363363d30cc1eda6ab5837a63af79aa">TwoLC::TwoLC()</a>, <a class="el" href="classMMC.html#a66683344e11cb93712f47ee4aaeab69e">MMC::computeABCD()</a>, <a class="el" href="classMMC.html#ac795f3aa98f3224e95fd5114eaa28b40">MMC::computeABCD_analytical()</a>, <a class="el" href="#a81b9268add6af4db0de2053d55aef36b">dumpLinearizationOp()</a>, <a class="el" href="#ae20cded47c4d98cb9dd993a16838a039">getVm()</a>, <a class="el" href="classMMC.html#a352e0f43802db23df7da2dba967d8e3d">MMC::printElementValues()</a>, <a class="el" href="#a2a3beb32deac111fa1bf546d27614dfc">setEquilibriumState()</a>, <a class="el" href="classMMC.html#abaf0667f0026d13fb5dbf92b0653a73b">MMC::solveEquilibrium()</a>, and <a class="el" href="classMMC.html#a8891bab55060aa67242fdc2c2cbd0490">MMC::update_MMC()</a>.</p>
 
 </div>
 </div>

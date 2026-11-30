@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-12 08:33:33</td>
+            <td class="headerValue">2026-11-24 17:34:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -62,17 +62,17 @@
 <pre class="source">
 <span id="L1"><span class="lineNum">       1</span>              : #include &lt;gtest/gtest.h&gt;</span>
 <span id="L2"><span class="lineNum">       2</span>              : </span>
-<span id="L3"><span class="lineNum">       3</span>              : #include &quot;../src/Solver/OPF/Powerflow.h&quot;</span>
-<span id="L4"><span class="lineNum">       4</span>              : #include &quot;../src/network.h&quot;</span>
+<span id="L3"><span class="lineNum">       3</span>              : #include &quot;Solver/OPF/Powerflow.h&quot;</span>
+<span id="L4"><span class="lineNum">       4</span>              : #include &quot;network/network.h&quot;</span>
 <span id="L5"><span class="lineNum">       5</span>              : </span>
 <span id="L6"><span class="lineNum">       6</span>              : </span>
-<span id="L7"><span class="lineNum">       7</span> <span class="tlaGNC">         127 : TEST(OPFSmoke, LoadCaseDataDoesNotCrash) {</span></span>
+<span id="L7"><span class="lineNum">       7</span> <span class="tlaGNC">         147 : TEST(OPFSmoke, LoadCaseDataDoesNotCrash) {</span></span>
 <span id="L8"><span class="lineNum">       8</span> <span class="tlaGNC">           1 :         PowerFlow pf;</span></span>
 <span id="L9"><span class="lineNum">       9</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.create_ac(&quot;ac9ac14&quot;));</span></span>
 <span id="L10"><span class="lineNum">      10</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.create_dc(&quot;mtdc3slack_a&quot;));</span></span>
 <span id="L11"><span class="lineNum">      11</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L12"><span class="lineNum">      12</span>              : </span>
-<span id="L13"><span class="lineNum">      13</span> <span class="tlaGNC">         127 : TEST(OPFSmoke, SolveAcOnlyOpfFromCsvDoesNotCrash) {</span></span>
+<span id="L13"><span class="lineNum">      13</span> <span class="tlaGNC">         147 : TEST(OPFSmoke, SolveAcOnlyOpfFromCsvDoesNotCrash) {</span></span>
 <span id="L14"><span class="lineNum">      14</span> <span class="tlaGNC">           1 :         PowerFlow pf;</span></span>
 <span id="L15"><span class="lineNum">      15</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.solve_opf(&quot;&quot;, &quot;ac5&quot;, nullptr, false, false, false, false));</span></span>
 <span id="L16"><span class="lineNum">      16</span> <span class="tlaGNC">           1 :         if (!pf.opfSolved()) {</span></span>
@@ -80,7 +80,7 @@
 <span id="L18"><span class="lineNum">      18</span>              :         }</span>
 <span id="L19"><span class="lineNum">      19</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L20"><span class="lineNum">      20</span>              : </span>
-<span id="L21"><span class="lineNum">      21</span> <span class="tlaGNC">         127 : TEST(OPFSmoke, SolveHybridOpfFromCsvDoesNotCrash) {</span></span>
+<span id="L21"><span class="lineNum">      21</span> <span class="tlaGNC">         147 : TEST(OPFSmoke, SolveHybridOpfFromCsvDoesNotCrash) {</span></span>
 <span id="L22"><span class="lineNum">      22</span> <span class="tlaGNC">           1 :         PowerFlow pf;</span></span>
 <span id="L23"><span class="lineNum">      23</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.solve_opf(&quot;mtdc3&quot;, &quot;ac5&quot;, nullptr, false, false, false, false));</span></span>
 <span id="L24"><span class="lineNum">      24</span> <span class="tlaGNC">           1 :         if (!pf.opfSolved()) {</span></span>
@@ -88,7 +88,7 @@
 <span id="L26"><span class="lineNum">      26</span>              :         }</span>
 <span id="L27"><span class="lineNum">      27</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L28"><span class="lineNum">      28</span>              : </span>
-<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">         127 : TEST(OPFSmoke, LoadIeeeBenchmarkCaseDataDoesNotCrash) {</span></span>
+<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">         147 : TEST(OPFSmoke, LoadIeeeBenchmarkCaseDataDoesNotCrash) {</span></span>
 <span id="L30"><span class="lineNum">      30</span> <span class="tlaGNC">           1 :         PowerFlow pf;</span></span>
 <span id="L31"><span class="lineNum">      31</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.create_ac(&quot;ieee9&quot;));</span></span>
 <span id="L32"><span class="lineNum">      32</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.create_ac(&quot;ieee39&quot;));</span></span>
@@ -101,7 +101,7 @@
 <span id="L39"><span class="lineNum">      39</span>              : </span>
 <span id="L40"><span class="lineNum">      40</span>              : // MATPOWER reports 5296.69 $/h for case9; Harmony's second-order-cone</span>
 <span id="L41"><span class="lineNum">      41</span>              : // relaxation is a lower bound on that optimum.</span>
-<span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">         127 : TEST(OPFBenchmark, Ieee9MatchesMatpowerOptimum) {</span></span>
+<span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">         147 : TEST(OPFBenchmark, Ieee9MatchesMatpowerOptimum) {</span></span>
 <span id="L43"><span class="lineNum">      43</span> <span class="tlaGNC">           1 :         PowerFlow pf;</span></span>
 <span id="L44"><span class="lineNum">      44</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.solve_opf(&quot;&quot;, &quot;ieee9&quot;, nullptr, false, false, false, false));</span></span>
 <span id="L45"><span class="lineNum">      45</span> <span class="tlaGNC">           1 :         if (!pf.opfSolved()) {</span></span>
@@ -111,7 +111,7 @@
 <span id="L49"><span class="lineNum">      49</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L50"><span class="lineNum">      50</span>              : </span>
 <span id="L51"><span class="lineNum">      51</span>              : // MATPOWER reports 41864.18 $/h for case39.</span>
-<span id="L52"><span class="lineNum">      52</span> <span class="tlaGNC">         127 : TEST(OPFBenchmark, Ieee39MatchesMatpowerOptimum) {</span></span>
+<span id="L52"><span class="lineNum">      52</span> <span class="tlaGNC">         147 : TEST(OPFBenchmark, Ieee39MatchesMatpowerOptimum) {</span></span>
 <span id="L53"><span class="lineNum">      53</span> <span class="tlaGNC">           1 :         PowerFlow pf;</span></span>
 <span id="L54"><span class="lineNum">      54</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.solve_opf(&quot;&quot;, &quot;ieee39&quot;, nullptr, false, false, false, false));</span></span>
 <span id="L55"><span class="lineNum">      55</span> <span class="tlaGNC">           1 :         if (!pf.opfSolved()) {</span></span>
@@ -120,7 +120,7 @@
 <span id="L58"><span class="lineNum">      58</span> <span class="tlaGNC">           1 :         EXPECT_NEAR(pf.totalGenerationCost(), 41864.18, 20.0);</span></span>
 <span id="L59"><span class="lineNum">      59</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L60"><span class="lineNum">      60</span>              : </span>
-<span id="L61"><span class="lineNum">      61</span> <span class="tlaGNC">         127 : TEST(OPFBenchmark, Ieee9WithTwoHvdcLinksSolves) {</span></span>
+<span id="L61"><span class="lineNum">      61</span> <span class="tlaGNC">         147 : TEST(OPFBenchmark, Ieee9WithTwoHvdcLinksSolves) {</span></span>
 <span id="L62"><span class="lineNum">      62</span> <span class="tlaGNC">           1 :         PowerFlow pf;</span></span>
 <span id="L63"><span class="lineNum">      63</span> <span class="tlaGNC">           1 :         EXPECT_NO_THROW(pf.solve_opf(&quot;hvdc2ptp&quot;, &quot;ieee9&quot;, nullptr, true, false, false, false));</span></span>
 <span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">           1 :         if (!pf.opfSolved()) {</span></span>
@@ -137,7 +137,7 @@
 
           <table width="100%" border=0 cellspacing=0 cellpadding=0>
             <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
-            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.5-0</a></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-0</a></td></tr>
           </table>
           <br>
 

@@ -44,6 +44,7 @@ var group__elements =
       [ "setOPFInfo", "classElement.html#acececeffb6914fc01f110dff98fcc7e3", null ],
       [ "setTransformation", "classElement.html#ab1ecdd82f27f90271eab71d0a4fce33c", null ],
       [ "simulateInputStep", "classElement.html#aaab0eaa0dc157903535f5b01d0d2bfa2", null ],
+      [ "writeFile", "classElement.html#a6455c11519c816e637cb8b82e727e0fa", null ],
       [ "writeFile", "classElement.html#a98a5b9b7396b7176e4aa2ac27c8b2d36", null ],
       [ "writeMNAmatrix", "classElement.html#a7484739d540c96169c34296bc5009895", null ],
       [ "connections", "classElement.html#a57c1573a5b11304eec99c8c51b6a7698", null ],

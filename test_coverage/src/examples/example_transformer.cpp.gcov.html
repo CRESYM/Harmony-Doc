@@ -32,12 +32,12 @@
             <td></td>
             <td class="headerItem">Lines:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
-            <td class="headerCovTableEntry">5</td>
-            <td class="headerCovTableEntry">5</td>
+            <td class="headerCovTableEntry">11</td>
+            <td class="headerCovTableEntry">11</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-12 08:33:33</td>
+            <td class="headerValue">2026-11-24 17:34:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -62,20 +62,27 @@
 <pre class="source">
 <span id="L1"><span class="lineNum">       1</span>              : /**</span>
 <span id="L2"><span class="lineNum">       2</span>              :  * @file example_transformer.cpp</span>
-<span id="L3"><span class="lineNum">       3</span>              :  * @brief Runnable example: Transformer topologies and Y-parameters.</span>
+<span id="L3"><span class="lineNum">       3</span>              :  * @brief Runnable example: real transformer topologies and Y-parameters.</span>
 <span id="L4"><span class="lineNum">       4</span>              :  */</span>
 <span id="L5"><span class="lineNum">       5</span>              : #include &quot;Examples.h&quot;</span>
 <span id="L6"><span class="lineNum">       6</span>              : </span>
-<span id="L7"><span class="lineNum">       7</span>              : #include &quot;../network.h&quot;</span>
-<span id="L8"><span class="lineNum">       8</span>              : #include &quot;../Bus.h&quot;</span>
-<span id="L9"><span class="lineNum">       9</span>              : #include &quot;../Include_components.h&quot;</span>
+<span id="L7"><span class="lineNum">       7</span>              : #include &quot;network/network.h&quot;</span>
+<span id="L8"><span class="lineNum">       8</span>              : #include &quot;network/Bus.h&quot;</span>
+<span id="L9"><span class="lineNum">       9</span>              : #include &quot;core/Include_components.h&quot;</span>
 <span id="L10"><span class="lineNum">      10</span>              : </span>
 <span id="L11"><span class="lineNum">      11</span> <span class="tlaGNC">           1 : void example_transformer() {</span></span>
 <span id="L12"><span class="lineNum">      12</span> <span class="tlaGNC">           1 :         std::vector&lt;double&gt; transformer_values = { 4.3218, 0.0, 0.7938, 0.084225, 2.0, 0.0 };</span></span>
-<span id="L13"><span class="lineNum">      13</span> <span class="tlaGNC">           1 :         TransformerDeltaY_real* transformerDY = new TransformerDeltaY_real(&quot;T3&quot;, &quot;AC1&quot;, 3, transformer_values);</span></span>
-<span id="L14"><span class="lineNum">      14</span>              : </span>
-<span id="L15"><span class="lineNum">      15</span> <span class="tlaGNC">           1 :         transformerDY-&gt;writeFile(10, 10000, 1000);</span></span>
-<span id="L16"><span class="lineNum">      16</span> <span class="tlaGNC">           1 : }</span></span>
+<span id="L13"><span class="lineNum">      13</span>              : </span>
+<span id="L14"><span class="lineNum">      14</span> <span class="tlaGNC">           1 :         TransformerYY_real transformerYY(&quot;T_YY&quot;, &quot;AC1&quot;, 3, transformer_values);</span></span>
+<span id="L15"><span class="lineNum">      15</span> <span class="tlaGNC">           1 :         TransformerYDelta_real transformerYD(&quot;T_YD&quot;, &quot;AC1&quot;, 3, transformer_values);</span></span>
+<span id="L16"><span class="lineNum">      16</span> <span class="tlaGNC">           1 :         TransformerDeltaY_real transformerDY(&quot;T3&quot;, &quot;AC1&quot;, 3, transformer_values);</span></span>
+<span id="L17"><span class="lineNum">      17</span> <span class="tlaGNC">           1 :         TransformerDeltaDelta_real transformerDD(&quot;T_DD&quot;, &quot;AC1&quot;, 3, transformer_values);</span></span>
+<span id="L18"><span class="lineNum">      18</span>              : </span>
+<span id="L19"><span class="lineNum">      19</span> <span class="tlaGNC">           1 :         transformerYY.writeFile(10, 10000, 1000);</span></span>
+<span id="L20"><span class="lineNum">      20</span> <span class="tlaGNC">           1 :         transformerYD.writeFile(10, 10000, 1000);</span></span>
+<span id="L21"><span class="lineNum">      21</span> <span class="tlaGNC">           1 :         transformerDY.writeFile(10, 10000, 1000);</span></span>
+<span id="L22"><span class="lineNum">      22</span> <span class="tlaGNC">           1 :         transformerDD.writeFile(10, 10000, 1000);</span></span>
+<span id="L23"><span class="lineNum">      23</span> <span class="tlaGNC">           1 : }</span></span>
         </pre>
               </td>
             </tr>
@@ -84,7 +91,7 @@
 
           <table width="100%" border=0 cellspacing=0 cellpadding=0>
             <tr><td class="ruler"><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
-            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.5-0</a></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-0</a></td></tr>
           </table>
           <br>
 

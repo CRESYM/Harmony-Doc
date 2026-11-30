@@ -10,6 +10,8 @@ var searchData=
   ['proportional_5fcontroller_2eh_7',['Proportional_controller.h',['../Proportional__controller_8h.html',1,'']]],
   ['proportionalintegral_5fcontroller_2ecpp_8',['ProportionalIntegral_controller.cpp',['../ProportionalIntegral__controller_8cpp.html',1,'']]],
   ['proportionalintegral_5fcontroller_2eh_9',['ProportionalIntegral_controller.h',['../ProportionalIntegral__controller_8h.html',1,'']]],
-  ['pv_5fplant_2ecpp_10',['PV_plant.cpp',['../PV__plant_8cpp.html',1,'']]],
-  ['pv_5fplant_2eh_11',['PV_plant.h',['../PV__plant_8h.html',1,'']]]
+  ['pv_5fgeneric_2ecpp_10',['PV_generic.cpp',['../PV__generic_8cpp.html',1,'']]],
+  ['pv_5fgeneric_2eh_11',['PV_generic.h',['../PV__generic_8h.html',1,'']]],
+  ['pv_5fplant_2ecpp_12',['PV_plant.cpp',['../PV__plant_8cpp.html',1,'']]],
+  ['pv_5fplant_2eh_13',['PV_plant.h',['../PV__plant_8h.html',1,'']]]
 ];

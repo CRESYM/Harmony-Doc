@@ -12,6 +12,7 @@ var searchData=
   ['ads_5fsp_9',['Ads_sp',['../structDSSState.html#a5b1751756984e0815edd667f168f2d68',1,'DSSState']]],
   ['after_10',['after',['../structGfmTuningResult.html#a420c1ad05fca5deca9f8eaeb657ee26e',1,'GfmTuningResult']]],
   ['allow_11',['allow',['../structDeviceGateResult.html#af88cee80289c7dad89e6f13015b8494d',1,'DeviceGateResult::allow'],['../structPnPDeviceRecord.html#af61c94c52fc81e7fc2c0195dab0c047a',1,'PnPDeviceRecord::allow']]],
-  ['area_12',['area',['../classCable_1_1Conductor.html#a2b9c438aae3a40b8ef4b88222fa73419',1,'Cable::Conductor']]],
-  ['arowindex_13',['aRowIndex',['../structStateMapping.html#addd575442d19e88ad282459ac4555ffb',1,'StateMapping']]]
+  ['alpha_5ft_12',['alpha_T',['../structPVarrayParameters.html#ab95489dd930ab38cd3d8e44fb2301b89',1,'PVarrayParameters']]],
+  ['area_13',['area',['../classCable_1_1Conductor.html#a2b9c438aae3a40b8ef4b88222fa73419',1,'Cable::Conductor']]],
+  ['arowindex_14',['aRowIndex',['../structStateMapping.html#addd575442d19e88ad282459ac4555ffb',1,'StateMapping']]]
 ];

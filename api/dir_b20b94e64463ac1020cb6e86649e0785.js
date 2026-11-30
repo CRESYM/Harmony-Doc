@@ -1,5 +1,7 @@
 var dir_b20b94e64463ac1020cb6e86649e0785 =
 [
+    [ "PV_generic.cpp", "PV__generic_8cpp.html", null ],
+    [ "PV_generic.h", "PV__generic_8h.html", "PV__generic_8h" ],
     [ "PV_plant.cpp", "PV__plant_8cpp.html", null ],
     [ "PV_plant.h", "PV__plant_8h.html", null ],
     [ "RES_base.cpp", "RES__base_8cpp.html", null ],

@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-12 08:33:33</td>
+            <td class="headerValue">2026-11-24 17:34:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">93.9&nbsp;%</td>
@@ -61,15 +61,15 @@
 <pre class="sourceHeading">            Line data    Source code</pre>
 <pre class="source">
 <span id="L1"><span class="lineNum">       1</span>              : #include &lt;gtest/gtest.h&gt;</span>
-<span id="L2"><span class="lineNum">       2</span>              : #include &quot;State_Space_Model.h&quot;</span>
-<span id="L3"><span class="lineNum">       3</span>              : #include &quot;network.h&quot;</span>
-<span id="L4"><span class="lineNum">       4</span>              : #include &quot;Bus.h&quot;</span>
-<span id="L5"><span class="lineNum">       5</span>              : #include &quot;Include_components.h&quot;</span>
+<span id="L2"><span class="lineNum">       2</span>              : #include &quot;Solver/State_Space_Model/State_Space_Model.h&quot;</span>
+<span id="L3"><span class="lineNum">       3</span>              : #include &quot;network/network.h&quot;</span>
+<span id="L4"><span class="lineNum">       4</span>              : #include &quot;network/Bus.h&quot;</span>
+<span id="L5"><span class="lineNum">       5</span>              : #include &quot;core/Include_components.h&quot;</span>
 <span id="L6"><span class="lineNum">       6</span>              : </span>
 <span id="L7"><span class="lineNum">       7</span>              : class TestABCDmatrices : public testing::Test {};</span>
 <span id="L8"><span class="lineNum">       8</span>              : </span>
 <span id="L9"><span class="lineNum">       9</span>              : // Test network with a single-phase AC source, resistor, and capacitor</span>
-<span id="L10"><span class="lineNum">      10</span> <span class="tlaGNC">         127 : TEST_F(TestABCDmatrices, TestSimpleSinglePhase) {</span></span>
+<span id="L10"><span class="lineNum">      10</span> <span class="tlaGNC">         147 : TEST_F(TestABCDmatrices, TestSimpleSinglePhase) {</span></span>
 <span id="L11"><span class="lineNum">      11</span>              : </span>
 <span id="L12"><span class="lineNum">      12</span> <span class="tlaGNC">           1 :         Network* myNetwork = new Network();</span></span>
 <span id="L13"><span class="lineNum">      13</span>              : </span>
@@ -121,7 +121,7 @@
 <span id="L59"><span class="lineNum">      59</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L60"><span class="lineNum">      60</span>              : </span>
 <span id="L61"><span class="lineNum">      61</span>              : // Test network with a three-phase AC source, resistor, and capacitor</span>
-<span id="L62"><span class="lineNum">      62</span> <span class="tlaGNC">         127 : TEST_F(TestABCDmatrices, TestSimpleThreePhase) {</span></span>
+<span id="L62"><span class="lineNum">      62</span> <span class="tlaGNC">         147 : TEST_F(TestABCDmatrices, TestSimpleThreePhase) {</span></span>
 <span id="L63"><span class="lineNum">      63</span>              : </span>
 <span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">           1 :         Network* myNetwork = new Network();</span></span>
 <span id="L65"><span class="lineNum">      65</span>              : </span>
@@ -174,7 +174,7 @@
 <span id="L112"><span class="lineNum">     112</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L113"><span class="lineNum">     113</span>              : </span>
 <span id="L114"><span class="lineNum">     114</span>              : // Test network with a three-phase inductor</span>
-<span id="L115"><span class="lineNum">     115</span> <span class="tlaGNC">         127 : TEST_F(TestABCDmatrices, TestThreePhaseInductor) {</span></span>
+<span id="L115"><span class="lineNum">     115</span> <span class="tlaGNC">         147 : TEST_F(TestABCDmatrices, TestThreePhaseInductor) {</span></span>
 <span id="L116"><span class="lineNum">     116</span> <span class="tlaGNC">           1 :         Network* myNetwork = new Network();</span></span>
 <span id="L117"><span class="lineNum">     117</span>              : </span>
 <span id="L118"><span class="lineNum">     118</span> <span class="tlaGNC">           1 :         Bus* bus0 = new Bus(&quot;gnd&quot;, &quot;AC1&quot;, 3);</span></span>
@@ -226,7 +226,7 @@
 <span id="L164"><span class="lineNum">     164</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L165"><span class="lineNum">     165</span>              : </span>
 <span id="L166"><span class="lineNum">     166</span>              : // Test network with a three-phase switch</span>
-<span id="L167"><span class="lineNum">     167</span> <span class="tlaGNC">         127 : TEST_F(TestABCDmatrices, TestThreePhaseSwitch) {</span></span>
+<span id="L167"><span class="lineNum">     167</span> <span class="tlaGNC">         147 : TEST_F(TestABCDmatrices, TestThreePhaseSwitch) {</span></span>
 <span id="L168"><span class="lineNum">     168</span> <span class="tlaGNC">           1 :         Network* myNetwork = new Network();</span></span>
 <span id="L169"><span class="lineNum">     169</span>              : </span>
 <span id="L170"><span class="lineNum">     170</span>              : </span>
@@ -319,7 +319,7 @@
 
           <table width="100%" border=0 cellspacing=0 cellpadding=0>
             <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
-            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.5-0</a></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-0</a></td></tr>
           </table>
           <br>
 

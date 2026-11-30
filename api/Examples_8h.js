@@ -29,6 +29,7 @@ var Examples_8h =
     [ "example_PLL_test", "group__examples.html#gaada79f3064032d2b6fc5ad0424933f2e", null ],
     [ "example_point2point_case", "group__examples.html#ga5610ec126bfd349bd1f7e9bf641607ac", null ],
     [ "example_PV_plant", "group__examples.html#ga88fcdce69f55f615df24cf2630f738a5", null ],
+    [ "example_PV_ydq_compare", "Examples_8h.html#ab4088d7e9de8825fd83d86ab8247d4be", null ],
     [ "example_stability_check", "group__examples.html#ga987b5747fec06f865ca7c7af9308d79d", null ],
     [ "example_state_space", "group__examples.html#gad581e0cb1741b9696498beb1f506c8fa", null ],
     [ "example_transformer", "group__examples.html#ga3be68122843fb840d3f3d58b844549ea", null ],

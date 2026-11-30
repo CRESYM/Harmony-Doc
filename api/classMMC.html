@@ -287,6 +287,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a841f67d8d857aded114f76bd71048459 inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print basic element metadata (symbol, input/output pin counts).  <br /></td></tr>
 <tr class="memitem:a98a5b9b7396b7176e4aa2ac27c8b2d36 inherit pub_methods_classElement" id="r_a98a5b9b7396b7176e4aa2ac27c8b2d36"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#a98a5b9b7396b7176e4aa2ac27c8b2d36">writeFile</a> (double start_frequency, double end_frequency, int number_of_points)</td></tr>
 <tr class="memdesc:a98a5b9b7396b7176e4aa2ac27c8b2d36 inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write Y-parameter matrix samples over a frequency sweep to a file.  <br /></td></tr>
+<tr class="memitem:a6455c11519c816e637cb8b82e727e0fa inherit pub_methods_classElement" id="r_a6455c11519c816e637cb8b82e727e0fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#a6455c11519c816e637cb8b82e727e0fa">writeFile</a> (const std::vector&lt; double &gt; &amp;frequencies)</td></tr>
+<tr class="memdesc:a6455c11519c816e637cb8b82e727e0fa inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write Y-parameter samples at the given frequencies (Hz).  <br /></td></tr>
 <tr class="memitem:aaf6c7fa81aa57de1b1d0f8e17c9a1625 inherit pub_methods_classElement" id="r_aaf6c7fa81aa57de1b1d0f8e17c9a1625"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#aaf6c7fa81aa57de1b1d0f8e17c9a1625">plotYParameters</a> (double start_frequency, double end_frequency, int number_of_points)</td></tr>
 <tr class="memdesc:aaf6c7fa81aa57de1b1d0f8e17c9a1625 inherit pub_methods_classElement"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plot Y-parameter matrix entries versus frequency.  <br /></td></tr>
 <tr class="memitem:a8632fc54c6def5a29db3d713d05137c4 inherit pub_methods_classElement" id="r_a8632fc54c6def5a29db3d713d05137c4"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; complex&lt; double &gt; &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElement.html#a8632fc54c6def5a29db3d713d05137c4">compute_y_parameters_abc</a> (double frequency)</td></tr>
@@ -369,7 +371,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Modular Multilevel <a class="el" href="classConverter.html" title="Abstract power converter with ABCD matrices, controllers, and filters.">Converter</a> with arm dynamics and control loops. </p>
-<p>Park (report eq. 4.54): vd = Vm cos θ, vq = −Vm sin θ. Pac = 3/2 (vd id + vq iq), Qac = 3/2 (vq id − vd iq), Pdc = 3 vdc iΣz. Signs: Pac&gt;0 AC export, Qac&gt;0 ⇒ iq&lt;0 at vq=0, Pdc&gt;0 DC import. OPF (MatACDC): P_G=Pac, Q_G=Qac in MW; solver uses pn=−P_G, qs=−Q_G; make_OPF writes back Pac=−ps, Qac=−qs, Pdc=−pn. </p>
+<p>PSCAD frame: vd = Vm cos θ, vq = −Vm sin θ. Pac = 3/2 (vd id + vq iq), Qac = 3/2 (vd iq − vq id), Pdc = 3 vdc iΣz. Signs: Pac&gt;0 AC export, Qac&gt;0 ⇒ iq&gt;0 at vq=0, Pdc&gt;0 DC import. OPF (MatACDC): P_G=Pac, Q_G=Qac in MW; solver uses pn=−P_G, qs=−Q_G; make_OPF writes back Pac=−ps, Qac=−qs, Pdc=−pn. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a75c50a437e6d92a9db1e92125d767439" name="a75c50a437e6d92a9db1e92125d767439"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a75c50a437e6d92a9db1e92125d767439">&#9670;&#160;</a></span>MMC() <span class="overload">[1/4]</span></h2>
@@ -1343,7 +1345,7 @@ Additional Inherited Members</h2></td></tr>
     <tr><td class="paramname">Vm</td><td>AC voltage magnitude [V peak phase]. </td></tr>
     <tr><td class="paramname">theta</td><td>AC voltage phase angle [rad]. </td></tr>
     <tr><td class="paramname">Pac</td><td>Active power [W], <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> machine convention: positive = export to AC (AC current leaving the converter). </td></tr>
-    <tr><td class="paramname">Qac</td><td>Reactive power [VAr], report Park: Q = 1.5(Vq Id - Vd Iq). With Vq≈0, Vd&gt;0: Q&gt;0 ⇒ Iq&lt;0. </td></tr>
+    <tr><td class="paramname">Qac</td><td>Reactive power [VAr], Q = 1.5(Vd Iq − Vq Id). With Vq≈0, Vd&gt;0: Q&gt;0 ⇒ Iq&gt;0. PSCAD frame. </td></tr>
     <tr><td class="paramname">Vdc</td><td>DC voltage [V]. </td></tr>
     <tr><td class="paramname">Pdc</td><td>DC power [W], <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> machine convention: positive = import from DC (DC current entering the converter). For a lossless inverter, Pac and Pdc are both positive.</td></tr>
   </table>

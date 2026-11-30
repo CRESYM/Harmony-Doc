@@ -32,12 +32,12 @@
             <td></td>
             <td class="headerItem">Lines:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
-            <td class="headerCovTableEntry">23</td>
-            <td class="headerCovTableEntry">23</td>
+            <td class="headerCovTableEntry">33</td>
+            <td class="headerCovTableEntry">33</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-12 08:33:33</td>
+            <td class="headerValue">2026-11-24 17:34:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryMed">89.5&nbsp;%</td>
@@ -61,8 +61,8 @@
 <pre class="sourceHeading">            Line data    Source code</pre>
 <pre class="source">
 <span id="L1"><span class="lineNum">       1</span>              : #include &lt;gtest/gtest.h&gt;</span>
-<span id="L2"><span class="lineNum">       2</span>              : #include &quot;Capacitor.h&quot;</span>
-<span id="L3"><span class="lineNum">       3</span>              : #include &quot;Bus.h&quot;</span>
+<span id="L2"><span class="lineNum">       2</span>              : #include &quot;Elements/Impedance/Capacitor.h&quot;</span>
+<span id="L3"><span class="lineNum">       3</span>              : #include &quot;network/Bus.h&quot;</span>
 <span id="L4"><span class="lineNum">       4</span>              : #include &lt;symengine/basic.h&gt;  </span>
 <span id="L5"><span class="lineNum">       5</span>              : </span>
 <span id="L6"><span class="lineNum">       6</span>              : </span>
@@ -71,7 +71,7 @@
 <span id="L9"><span class="lineNum">       9</span>              : class TestCapacitor : public testing::Test {};</span>
 <span id="L10"><span class="lineNum">      10</span>              : </span>
 <span id="L11"><span class="lineNum">      11</span>              : </span>
-<span id="L12"><span class="lineNum">      12</span> <span class="tlaGNC">         127 : TEST_F(TestCapacitor, TestConstructorSinglePhase) {</span></span>
+<span id="L12"><span class="lineNum">      12</span> <span class="tlaGNC">         147 : TEST_F(TestCapacitor, TestConstructorSinglePhase) {</span></span>
 <span id="L13"><span class="lineNum">      13</span> <span class="tlaGNC">           1 :     Bus* bus0 = new Bus(&quot;bus0&quot;, &quot;AC1&quot;, 1);</span></span>
 <span id="L14"><span class="lineNum">      14</span> <span class="tlaGNC">           1 :     Bus* bus1 = new Bus(&quot;bus1&quot;, &quot;AC1&quot;, 1);</span></span>
 <span id="L15"><span class="lineNum">      15</span>              : </span>
@@ -88,7 +88,7 @@
 <span id="L26"><span class="lineNum">      26</span> <span class="tlaGNC">           1 :     delete bus1;</span></span>
 <span id="L27"><span class="lineNum">      27</span> <span class="tlaGNC">           1 : }</span></span>
 <span id="L28"><span class="lineNum">      28</span>              : </span>
-<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">         127 : TEST_F(TestCapacitor, TestConstructorMultiPhase) {</span></span>
+<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">         147 : TEST_F(TestCapacitor, TestConstructorMultiPhase) {</span></span>
 <span id="L30"><span class="lineNum">      30</span> <span class="tlaGNC">           1 :     Bus* a1 = new Bus(&quot;a1&quot;, &quot;AC1&quot;, 3);</span></span>
 <span id="L31"><span class="lineNum">      31</span> <span class="tlaGNC">           1 :     Bus* a2 = new Bus(&quot;a2&quot;, &quot;AC1&quot;, 3);</span></span>
 <span id="L32"><span class="lineNum">      32</span>              : </span>
@@ -101,9 +101,20 @@
 <span id="L39"><span class="lineNum">      39</span> <span class="tlaGNC">           1 :     EXPECT_EQ(C3.getOutputPins(), 3);</span></span>
 <span id="L40"><span class="lineNum">      40</span> <span class="tlaGNC">           1 :     EXPECT_EQ(C3.getElementSymbol(), &quot;C3&quot;);</span></span>
 <span id="L41"><span class="lineNum">      41</span>              : </span>
-<span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">           1 :     delete a1; delete a2; </span></span>
-<span id="L43"><span class="lineNum">      43</span> <span class="tlaGNC">           1 : }</span></span>
-<span id="L44"><span class="lineNum">      44</span>              : </span>
+<span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">           1 :     C3.setTransformation(false);</span></span>
+<span id="L43"><span class="lineNum">      43</span> <span class="tlaGNC">           1 :     const auto Y = C3.compute_y_parameters(50.0);</span></span>
+<span id="L44"><span class="lineNum">      44</span> <span class="tlaGNC">           1 :     ASSERT_EQ(Y.size(), 6u);</span></span>
+<span id="L45"><span class="lineNum">      45</span> <span class="tlaGNC">           1 :     ASSERT_EQ(Y[0].size(), 6u);</span></span>
+<span id="L46"><span class="lineNum">      46</span> <span class="tlaGNC">           1 :     const double wC = 2.0 * M_PI * 50.0 * 2e-6;</span></span>
+<span id="L47"><span class="lineNum">      47</span> <span class="tlaGNC">           1 :     EXPECT_NEAR(Y[0][0].imag(), wC, 1e-12);</span></span>
+<span id="L48"><span class="lineNum">      48</span> <span class="tlaGNC">           1 :     EXPECT_NEAR(Y[0][3].imag(), -wC, 1e-12);</span></span>
+<span id="L49"><span class="lineNum">      49</span> <span class="tlaGNC">           1 :     EXPECT_NEAR(Y[3][0].imag(), -wC, 1e-12);</span></span>
+<span id="L50"><span class="lineNum">      50</span> <span class="tlaGNC">           1 :     EXPECT_NEAR(Y[3][3].imag(), wC, 1e-12);</span></span>
+<span id="L51"><span class="lineNum">      51</span> <span class="tlaGNC">           1 :     EXPECT_NEAR(std::abs(Y[0][1]), 0.0, 1e-12);</span></span>
+<span id="L52"><span class="lineNum">      52</span>              : </span>
+<span id="L53"><span class="lineNum">      53</span> <span class="tlaGNC">           1 :     delete a1; delete a2; </span></span>
+<span id="L54"><span class="lineNum">      54</span> <span class="tlaGNC">           1 : }</span></span>
+<span id="L55"><span class="lineNum">      55</span>              : </span>
         </pre>
               </td>
             </tr>
@@ -112,7 +123,7 @@
 
           <table width="100%" border=0 cellspacing=0 cellpadding=0>
             <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
-            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.5-0</a></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-0</a></td></tr>
           </table>
           <br>
 

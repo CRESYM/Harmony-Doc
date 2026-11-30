@@ -60,6 +60,10 @@ var annotated_dup =
     [ "PowerFlow", "classPowerFlow.html", "classPowerFlow" ],
     [ "ProportionalController", "classProportionalController.html", "classProportionalController" ],
     [ "ProportionalIntegralController", "classProportionalIntegralController.html", "classProportionalIntegralController" ],
+    [ "PVarray", "classPVarray.html", "classPVarray" ],
+    [ "PVarrayParameters", "structPVarrayParameters.html", "structPVarrayParameters" ],
+    [ "PVgeneric", "classPVgeneric.html", "classPVgeneric" ],
+    [ "PVgenericParameters", "structPVgenericParameters.html", "structPVgenericParameters" ],
     [ "PVplant", "classPVplant.html", "classPVplant" ],
     [ "RES_base", "classRES__base.html", "classRES__base" ],
     [ "Resistor", "classResistor.html", "classResistor" ],
@@ -83,6 +87,7 @@ var annotated_dup =
     [ "TransformerYY", "classTransformerYY.html", "classTransformerYY" ],
     [ "TransformerYY_real", "classTransformerYY__real.html", "classTransformerYY__real" ],
     [ "TransmissionLine", "classTransmissionLine.html", "classTransmissionLine" ],
+    [ "TwoLC", "classTwoLC.html", "classTwoLC" ],
     [ "WPplant", "classWPplant.html", "classWPplant" ],
     [ "WTtype3", "classWTtype3.html", "classWTtype3" ],
     [ "WTtype4", "classWTtype4.html", "classWTtype4" ]

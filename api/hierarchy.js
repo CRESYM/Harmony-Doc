@@ -29,7 +29,8 @@ var hierarchy =
       [ "Cable", "classCable.html", null ],
       [ "Capacitor", "classCapacitor.html", null ],
       [ "Converter", "classConverter.html", [
-        [ "MMC", "classMMC.html", null ]
+        [ "MMC", "classMMC.html", null ],
+        [ "TwoLC", "classTwoLC.html", null ]
       ] ],
       [ "Impedance_base", "classImpedance__base.html", [
         [ "Admittance", "classAdmittance.html", null ],
@@ -42,6 +43,7 @@ var hierarchy =
       ] ],
       [ "Overhead_Line", "classOverhead__Line.html", null ],
       [ "RES_base", "classRES__base.html", [
+        [ "PVgeneric", "classPVgeneric.html", null ],
         [ "PVplant", "classPVplant.html", null ],
         [ "WPplant", "classWPplant.html", null ],
         [ "WTtype3", "classWTtype3.html", null ],
@@ -87,6 +89,7 @@ var hierarchy =
       [ "SubNetwork", "classSubNetwork.html", null ]
     ] ],
     [ "NumericalRangeCertificate", "structNumericalRangeCertificate.html", null ],
+    [ "PVgeneric::OperatingPoint", "structPVgeneric_1_1OperatingPoint.html", null ],
     [ "OperatingRegionGrid", "structOperatingRegionGrid.html", null ],
     [ "OperatingRegionResult", "structOperatingRegionResult.html", null ],
     [ "OperatingRegionSample", "structOperatingRegionSample.html", null ],
@@ -95,6 +98,9 @@ var hierarchy =
     [ "PnPCertificateLibrary", "classPnPCertificateLibrary.html", null ],
     [ "PnPDeviceRecord", "structPnPDeviceRecord.html", null ],
     [ "PowerFlow", "classPowerFlow.html", null ],
+    [ "PVarray", "classPVarray.html", null ],
+    [ "PVarrayParameters", "structPVarrayParameters.html", null ],
+    [ "PVgenericParameters", "structPVgenericParameters.html", null ],
     [ "SimulationBuilder", "classSimulationBuilder.html", null ],
     [ "StabilityEstimate", "classStabilityEstimate.html", null ],
     [ "StateMapping", "structStateMapping.html", null ],

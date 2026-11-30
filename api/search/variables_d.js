@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['n_0',['n',['../structKINSOLUserData.html#a2ea93edc03ab7af6e1b94d16189c12d5',1,'KINSOLUserData']]],
+  ['n_0',['n',['../structPVarrayParameters.html#a560c3f5fd49657321ce7f839332c6092',1,'PVarrayParameters::n'],['../structKINSOLUserData.html#a2ea93edc03ab7af6e1b94d16189c12d5',1,'KINSOLUserData::n']]],
   ['n_5fcertified_1',['n_certified',['../structOperatingRegionResult.html#a98e8f3eab19d0369020084b34ce219db',1,'OperatingRegionResult']]],
   ['n_5fp_2',['n_P',['../structOperatingRegionGrid.html#ada9accc9bb041bee9b5c31fa6de63a03',1,'OperatingRegionGrid::n_P'],['../structGfmTuningBounds.html#aeecbe2a814bb5e757b5e726f75ef8e87',1,'GfmTuningBounds::n_P']]],
   ['n_5fpoints_3',['n_points',['../structCertificateSpec.html#a98796be1df907684dd0270e891062978',1,'CertificateSpec']]],
@@ -15,10 +15,12 @@ var searchData=
   ['note_12',['note',['../structOperatingRegionSample.html#a1aef036764a73eda1051969dbdb538e8',1,'OperatingRegionSample']]],
   ['notes_13',['notes',['../structPnPDeviceRecord.html#a4122df391109a8c5be1bf6244335bfa2',1,'PnPDeviceRecord']]],
   ['noutputs_14',['nOutputs',['../structDSSState.html#a3c8a55a3e3b0c77d9581fea2d7567d37',1,'DSSState']]],
-  ['nr_15',['nr',['../structDwShellCertificate.html#ad8b35af99004449543c9d14ac32d2616',1,'DwShellCertificate']]],
-  ['nr_5fphase_5fdeg_16',['nr_phase_deg',['../structCertificateSweep.html#a3cc47ff938dd829d7788b0385bbe4930',1,'CertificateSweep']]],
-  ['nr_5ftheta_17',['nr_theta',['../structCertificateSpec.html#aa62d36a80d434482d5f2b87f576968bf',1,'CertificateSpec']]],
-  ['nr_5fzero_5fmargin_18',['nr_zero_margin',['../structCertificateSweep.html#a3f9350837364631efc346fe6f7e83614',1,'CertificateSweep']]],
-  ['nstates_19',['nStates',['../structDSSState.html#a9958331afddcf43c6ea8ca16a3295389',1,'DSSState']]],
-  ['nswitches_20',['nSwitches',['../structDSSState.html#a1826ea9f42742e49cc15b29e4553cf8c',1,'DSSState']]]
+  ['np_15',['Np',['../structPVarrayParameters.html#af261d881894d54176a15b7a976b20f61',1,'PVarrayParameters']]],
+  ['nr_16',['nr',['../structDwShellCertificate.html#ad8b35af99004449543c9d14ac32d2616',1,'DwShellCertificate']]],
+  ['nr_5fphase_5fdeg_17',['nr_phase_deg',['../structCertificateSweep.html#a3cc47ff938dd829d7788b0385bbe4930',1,'CertificateSweep']]],
+  ['nr_5ftheta_18',['nr_theta',['../structCertificateSpec.html#aa62d36a80d434482d5f2b87f576968bf',1,'CertificateSpec']]],
+  ['nr_5fzero_5fmargin_19',['nr_zero_margin',['../structCertificateSweep.html#a3f9350837364631efc346fe6f7e83614',1,'CertificateSweep']]],
+  ['ns_20',['Ns',['../structPVarrayParameters.html#a8153a0ad9ef3ab1af5b1bcf24b190d61',1,'PVarrayParameters']]],
+  ['nstates_21',['nStates',['../structDSSState.html#a9958331afddcf43c6ea8ca16a3295389',1,'DSSState']]],
+  ['nswitches_22',['nSwitches',['../structDSSState.html#a1826ea9f42742e49cc15b29e4553cf8c',1,'DSSState']]]
 ];

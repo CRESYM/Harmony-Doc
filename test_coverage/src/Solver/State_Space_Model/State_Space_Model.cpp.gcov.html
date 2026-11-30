@@ -31,17 +31,17 @@
             <td class="headerValue">coverage.info</td>
             <td></td>
             <td class="headerItem">Lines:</td>
-            <td class="headerCovTableEntryMed">87.2&nbsp;%</td>
-            <td class="headerCovTableEntry">524</td>
-            <td class="headerCovTableEntry">457</td>
+            <td class="headerCovTableEntryMed">86.4&nbsp;%</td>
+            <td class="headerCovTableEntry">530</td>
+            <td class="headerCovTableEntry">458</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-12 08:33:33</td>
+            <td class="headerValue">2026-11-24 17:34:27</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryMed">82.6&nbsp;%</td>
-            <td class="headerCovTableEntry">23</td>
+            <td class="headerCovTableEntryMed">79.2&nbsp;%</td>
+            <td class="headerCovTableEntry">24</td>
             <td class="headerCovTableEntry">19</td>
           </tr>
                   <tr><td><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
@@ -65,8 +65,8 @@
 <span id="L3"><span class="lineNum">       3</span>              :  * @brief Implementation of State-space model assembly from network MNA formulation.</span>
 <span id="L4"><span class="lineNum">       4</span>              :  */</span>
 <span id="L5"><span class="lineNum">       5</span>              : #include &quot;State_Space_Model.h&quot;</span>
-<span id="L6"><span class="lineNum">       6</span>              : #include &quot;../../network.h&quot;      </span>
-<span id="L7"><span class="lineNum">       7</span>              : #include &quot;../../Include_components.h&quot;</span>
+<span id="L6"><span class="lineNum">       6</span>              : #include &quot;network/network.h&quot;      </span>
+<span id="L7"><span class="lineNum">       7</span>              : #include &quot;core/Include_components.h&quot;</span>
 <span id="L8"><span class="lineNum">       8</span>              : </span>
 <span id="L9"><span class="lineNum">       9</span> <span class="tlaGNC">          45 : static int getStateCount(Element* e) {</span></span>
 <span id="L10"><span class="lineNum">      10</span> <span class="tlaGNC">          45 :     int n = e-&gt;getNumberOfPlantStates();</span></span>
@@ -427,7 +427,7 @@
 <span id="L365"><span class="lineNum">     365</span> <span class="tlaGNC">           6 :             for (int p = 0; p &lt; g.rawCols; ++p) {</span></span>
 <span id="L366"><span class="lineNum">     366</span> <span class="tlaGNC">           4 :                 int group_base = g.dqsymStartCol + p * 3;</span></span>
 <span id="L367"><span class="lineNum">     367</span> <span class="tlaGNC">           4 :                 Eigen::VectorXd raw_col = B.col(g.rawStartCol + p);</span></span>
-<span id="L368"><span class="lineNum">     368</span> <span class="tlaGNC">           4 :                 int nx = B.rows();</span></span>
+<span id="L368"><span class="lineNum">     368</span> <span class="tlaGNC">           4 :                 Eigen::Index nx = B.rows();</span></span>
 <span id="L369"><span class="lineNum">     369</span> <span class="tlaGNC">          16 :                 for (int ph = 0; ph &lt; 3; ++ph) {</span></span>
 <span id="L370"><span class="lineNum">     370</span> <span class="tlaGNC">          12 :                     if (group_base + ph &lt; nu_dqsym) {</span></span>
 <span id="L371"><span class="lineNum">     371</span> <span class="tlaGNC">          12 :                         Eigen::VectorXd diag_col = Eigen::VectorXd::Zero(nx);</span></span>
@@ -443,7 +443,7 @@
 <span id="L381"><span class="lineNum">     381</span>              : </span>
 <span id="L382"><span class="lineNum">     382</span>              :     // D_dqsym: same expansion pattern applied to D</span>
 <span id="L383"><span class="lineNum">     383</span> <span class="tlaGNC">           2 :     if (D.cols() &gt; 0) {</span></span>
-<span id="L384"><span class="lineNum">     384</span> <span class="tlaGNC">           2 :         int ny = D.rows();</span></span>
+<span id="L384"><span class="lineNum">     384</span> <span class="tlaGNC">           2 :         Eigen::Index ny = D.rows();</span></span>
 <span id="L385"><span class="lineNum">     385</span> <span class="tlaGNC">           2 :         D_dqsym = Eigen::MatrixXd::Zero(ny, nu_dqsym);</span></span>
 <span id="L386"><span class="lineNum">     386</span> <span class="tlaGNC">           8 :         for (const auto&amp; g : input_groups) {</span></span>
 <span id="L387"><span class="lineNum">     387</span> <span class="tlaGNC">           6 :             if (g.rawCols == g.dqsymCols) {</span></span>
@@ -531,320 +531,324 @@
 <span id="L469"><span class="lineNum">     469</span>              :     }</span>
 <span id="L470"><span class="lineNum">     470</span> <span class="tlaGNC">           9 : }</span></span>
 <span id="L471"><span class="lineNum">     471</span>              : </span>
-<span id="L472"><span class="lineNum">     472</span> <span class="tlaGNC">      201000 : MatrixXcd StateSpaceModel::buildInputVector(</span></span>
+<span id="L472"><span class="lineNum">     472</span> <span class="tlaUNC">           0 : MatrixXcd StateSpaceModel::buildInputVector(</span></span>
 <span id="L473"><span class="lineNum">     473</span>              :     int nKeep,</span>
 <span id="L474"><span class="lineNum">     474</span>              :     const std::map&lt;std::string, std::vector&lt;MatrixXcd&gt;&gt;&amp; elementStates) const</span>
 <span id="L475"><span class="lineNum">     475</span>              : {</span>
-<span id="L476"><span class="lineNum">     476</span> <span class="tlaGNC">      201000 :     int nu = (mode_ == SSMMode::DQsym) ? B_dqsym.cols() : B.cols();</span></span>
-<span id="L477"><span class="lineNum">     477</span> <span class="tlaGNC">      201000 :     MatrixXcd u = MatrixXcd::Zero(nu, nKeep);</span></span>
-<span id="L478"><span class="lineNum">     478</span>              : </span>
-<span id="L479"><span class="lineNum">     479</span> <span class="tlaGNC">      804000 :     for (const auto&amp; g : input_groups) {</span></span>
-<span id="L480"><span class="lineNum">     480</span> <span class="tlaGNC">      603000 :         std::string name = g.element-&gt;getElementSymbol();</span></span>
-<span id="L481"><span class="lineNum">     481</span>              : </span>
-<span id="L482"><span class="lineNum">     482</span> <span class="tlaGNC">      603000 :         if (!g.isVirtual) {</span></span>
-<span id="L483"><span class="lineNum">     483</span>              :             // ===== Source element: call simulateInputStep({}) =====</span>
-<span id="L484"><span class="lineNum">     484</span> <span class="tlaGNC">      402000 :             auto vals = g.element-&gt;simulateInputStep({}, nKeep);</span></span>
-<span id="L485"><span class="lineNum">     485</span> <span class="tlaGNC">      402000 :             if (vals.empty()) continue;</span></span>
-<span id="L486"><span class="lineNum">     486</span> <span class="tlaGNC">      402000 :             const MatrixXcd&amp; V = vals[0];</span></span>
-<span id="L487"><span class="lineNum">     487</span>              : </span>
-<span id="L488"><span class="lineNum">     488</span> <span class="tlaGNC">      402000 :             if (mode_ == SSMMode::DQsym) {</span></span>
-<span id="L489"><span class="lineNum">     489</span>              :                 // Each source's V may have different row count:</span>
-<span id="L490"><span class="lineNum">     490</span>              :                 //  - DC source: V.rows() = pins * 3 (pre-expanded layout)</span>
-<span id="L491"><span class="lineNum">     491</span>              :                 //  - AC source: V.rows() = 3 (sequence components)</span>
-<span id="L492"><span class="lineNum">     492</span>              :                 // Place V's rows into u, skipping out-of-bounds reads</span>
-<span id="L493"><span class="lineNum">     493</span> <span class="tlaGNC">     1407000 :                 for (int p = 0; p &lt; g.rawCols; ++p) {</span></span>
-<span id="L494"><span class="lineNum">     494</span> <span class="tlaGNC">     1005000 :                     int base = g.dqsymStartCol + p * 3;</span></span>
-<span id="L495"><span class="lineNum">     495</span> <span class="tlaGNC">     4020000 :                     for (int ph = 0; ph &lt; 3; ++ph) {</span></span>
-<span id="L496"><span class="lineNum">     496</span> <span class="tlaGNC">     3015000 :                         int v_row = 3 * p + ph;</span></span>
-<span id="L497"><span class="lineNum">     497</span> <span class="tlaGNC">     3015000 :                         if (v_row &gt;= V.rows()) continue;   // source's V exhausted</span></span>
-<span id="L498"><span class="lineNum">     498</span> <span class="tlaGNC">     1809000 :                         if (base + ph &lt; nu)</span></span>
-<span id="L499"><span class="lineNum">     499</span> <span class="tlaGNC">     1809000 :                             u.row(base + ph) = V.row(v_row);</span></span>
-<span id="L500"><span class="lineNum">     500</span> <span class="tlaGNC">     1809000 :                     }</span></span>
-<span id="L501"><span class="lineNum">     501</span> <span class="tlaGNC">     1005000 :                 }</span></span>
-<span id="L502"><span class="lineNum">     502</span> <span class="tlaGNC">      402000 :             }</span></span>
-<span id="L503"><span class="lineNum">     503</span>              :             else {</span>
-<span id="L504"><span class="lineNum">     504</span>              :                 // Standard mode: direct placement</span>
-<span id="L505"><span class="lineNum">     505</span> <span class="tlaUNC">           0 :                 for (int p = 0; p &lt; g.rawCols &amp;&amp; p &lt; V.rows(); ++p) {</span></span>
-<span id="L506"><span class="lineNum">     506</span> <span class="tlaUNC">           0 :                     int col = g.rawStartCol + p;</span></span>
-<span id="L507"><span class="lineNum">     507</span> <span class="tlaUNC">           0 :                     if (col &lt; nu)</span></span>
-<span id="L508"><span class="lineNum">     508</span> <span class="tlaUNC">           0 :                         u.row(col) = V.row(p);</span></span>
-<span id="L509"><span class="lineNum">     509</span> <span class="tlaUNC">           0 :                 }</span></span>
-<span id="L510"><span class="lineNum">     510</span>              :             }</span>
-<span id="L511"><span class="lineNum">     511</span> <span class="tlaGNC">      402000 :         }</span></span>
-<span id="L512"><span class="lineNum">     512</span>              :         else {</span>
-<span id="L513"><span class="lineNum">     513</span>              :             // ===== Virtual input: call simulateInputStep(states) =====</span>
-<span id="L514"><span class="lineNum">     514</span> <span class="tlaGNC">      201000 :             std::vector&lt;MatrixXcd&gt; states;</span></span>
-<span id="L515"><span class="lineNum">     515</span> <span class="tlaGNC">      201000 :             auto it = elementStates.find(name);</span></span>
-<span id="L516"><span class="lineNum">     516</span> <span class="tlaGNC">      201000 :             if (it != elementStates.end())</span></span>
-<span id="L517"><span class="lineNum">     517</span> <span class="tlaGNC">      201000 :                 states = it-&gt;second;</span></span>
-<span id="L518"><span class="lineNum">     518</span>              : </span>
-<span id="L519"><span class="lineNum">     519</span> <span class="tlaGNC">      201000 :             auto feedback = g.element-&gt;simulateInputStep(states, nKeep);</span></span>
-<span id="L520"><span class="lineNum">     520</span>              :             // feedback = [u_vMΔ(3×nKeep), u_vMΣ(3×nKeep), u_PΔ(3×nKeep), u_PΣ(3×nKeep)]</span>
-<span id="L521"><span class="lineNum">     521</span>              :             // Already in groups of 3 — place directly</span>
-<span id="L522"><span class="lineNum">     522</span>              : </span>
-<span id="L523"><span class="lineNum">     523</span> <span class="tlaGNC">      201000 :             int col = (mode_ == SSMMode::DQsym) ? g.dqsymStartCol : g.rawStartCol;</span></span>
-<span id="L524"><span class="lineNum">     524</span> <span class="tlaGNC">     1005000 :             for (const auto&amp; fb : feedback) {</span></span>
-<span id="L525"><span class="lineNum">     525</span> <span class="tlaGNC">     3216000 :                 for (int ph = 0; ph &lt; fb.rows() &amp;&amp; ph &lt; 3; ++ph) {</span></span>
-<span id="L526"><span class="lineNum">     526</span> <span class="tlaGNC">     2412000 :                     if (col &lt; nu)</span></span>
-<span id="L527"><span class="lineNum">     527</span> <span class="tlaGNC">     2412000 :                         u.row(col) = fb.row(ph);</span></span>
-<span id="L528"><span class="lineNum">     528</span> <span class="tlaGNC">     2412000 :                     ++col;</span></span>
-<span id="L529"><span class="lineNum">     529</span> <span class="tlaGNC">     2412000 :                 }</span></span>
-<span id="L530"><span class="lineNum">     530</span>              :             }</span>
-<span id="L531"><span class="lineNum">     531</span> <span class="tlaGNC">      201000 :         }</span></span>
-<span id="L532"><span class="lineNum">     532</span> <span class="tlaGNC">      603000 :     }</span></span>
-<span id="L533"><span class="lineNum">     533</span>              : </span>
-<span id="L534"><span class="lineNum">     534</span> <span class="tlaGNC">      201000 :     return u;</span></span>
-<span id="L535"><span class="lineNum">     535</span> <span class="tlaGNC">      201000 : }</span></span>
-<span id="L536"><span class="lineNum">     536</span>              : </span>
-<span id="L537"><span class="lineNum">     537</span>              : // ===================================================================</span>
-<span id="L538"><span class="lineNum">     538</span>              : //  printMapping</span>
-<span id="L539"><span class="lineNum">     539</span>              : // ===================================================================</span>
+<span id="L476"><span class="lineNum">     476</span> <span class="tlaUNC">           0 :     MatrixXcd u;</span></span>
+<span id="L477"><span class="lineNum">     477</span> <span class="tlaUNC">           0 :     buildInputVector(nKeep, elementStates, u);</span></span>
+<span id="L478"><span class="lineNum">     478</span> <span class="tlaUNC">           0 :     return u;</span></span>
+<span id="L479"><span class="lineNum">     479</span> <span class="tlaUNC">           0 : }</span></span>
+<span id="L480"><span class="lineNum">     480</span>              : </span>
+<span id="L481"><span class="lineNum">     481</span> <span class="tlaGNC">      201000 : void StateSpaceModel::buildInputVector(</span></span>
+<span id="L482"><span class="lineNum">     482</span>              :     int nKeep,</span>
+<span id="L483"><span class="lineNum">     483</span>              :     const std::map&lt;std::string, std::vector&lt;MatrixXcd&gt;&gt;&amp; elementStates,</span>
+<span id="L484"><span class="lineNum">     484</span>              :     MatrixXcd&amp; u) const</span>
+<span id="L485"><span class="lineNum">     485</span>              : {</span>
+<span id="L486"><span class="lineNum">     486</span> <span class="tlaGNC">      201000 :     int nu = (mode_ == SSMMode::DQsym) ? static_cast&lt;int&gt;(B_dqsym.cols()) : static_cast&lt;int&gt;(B.cols());</span></span>
+<span id="L487"><span class="lineNum">     487</span> <span class="tlaGNC">      201000 :     if (u.rows() != nu || u.cols() != nKeep)</span></span>
+<span id="L488"><span class="lineNum">     488</span> <span class="tlaGNC">           2 :         u = MatrixXcd::Zero(nu, nKeep);</span></span>
+<span id="L489"><span class="lineNum">     489</span>              :     else</span>
+<span id="L490"><span class="lineNum">     490</span> <span class="tlaGNC">      200998 :         u.setZero();</span></span>
+<span id="L491"><span class="lineNum">     491</span>              : </span>
+<span id="L492"><span class="lineNum">     492</span> <span class="tlaGNC">      201000 :     static const std::vector&lt;MatrixXcd&gt; kNoStates;</span></span>
+<span id="L493"><span class="lineNum">     493</span>              : </span>
+<span id="L494"><span class="lineNum">     494</span> <span class="tlaGNC">      804000 :     for (const auto&amp; g : input_groups) {</span></span>
+<span id="L495"><span class="lineNum">     495</span> <span class="tlaGNC">      603000 :         std::string name = g.element-&gt;getElementSymbol();</span></span>
+<span id="L496"><span class="lineNum">     496</span>              : </span>
+<span id="L497"><span class="lineNum">     497</span> <span class="tlaGNC">      603000 :         if (!g.isVirtual) {</span></span>
+<span id="L498"><span class="lineNum">     498</span> <span class="tlaGNC">      402000 :             g.element-&gt;simulateInputStep(kNoStates, nKeep, input_step_scratch_);</span></span>
+<span id="L499"><span class="lineNum">     499</span> <span class="tlaGNC">      402000 :             if (input_step_scratch_.empty()) continue;</span></span>
+<span id="L500"><span class="lineNum">     500</span> <span class="tlaGNC">      402000 :             const MatrixXcd&amp; V = input_step_scratch_[0];</span></span>
+<span id="L501"><span class="lineNum">     501</span>              : </span>
+<span id="L502"><span class="lineNum">     502</span> <span class="tlaGNC">      402000 :             if (mode_ == SSMMode::DQsym) {</span></span>
+<span id="L503"><span class="lineNum">     503</span> <span class="tlaGNC">     1407000 :                 for (int p = 0; p &lt; g.rawCols; ++p) {</span></span>
+<span id="L504"><span class="lineNum">     504</span> <span class="tlaGNC">     1005000 :                     int base = g.dqsymStartCol + p * 3;</span></span>
+<span id="L505"><span class="lineNum">     505</span> <span class="tlaGNC">     4020000 :                     for (int ph = 0; ph &lt; 3; ++ph) {</span></span>
+<span id="L506"><span class="lineNum">     506</span> <span class="tlaGNC">     3015000 :                         int v_row = 3 * p + ph;</span></span>
+<span id="L507"><span class="lineNum">     507</span> <span class="tlaGNC">     3015000 :                         if (v_row &gt;= V.rows()) continue;</span></span>
+<span id="L508"><span class="lineNum">     508</span> <span class="tlaGNC">     1809000 :                         if (base + ph &lt; nu)</span></span>
+<span id="L509"><span class="lineNum">     509</span> <span class="tlaGNC">     1809000 :                             u.row(base + ph) = V.row(v_row);</span></span>
+<span id="L510"><span class="lineNum">     510</span> <span class="tlaGNC">     1809000 :                     }</span></span>
+<span id="L511"><span class="lineNum">     511</span> <span class="tlaGNC">     1005000 :                 }</span></span>
+<span id="L512"><span class="lineNum">     512</span> <span class="tlaGNC">      402000 :             }</span></span>
+<span id="L513"><span class="lineNum">     513</span>              :             else {</span>
+<span id="L514"><span class="lineNum">     514</span> <span class="tlaUNC">           0 :                 for (int p = 0; p &lt; g.rawCols &amp;&amp; p &lt; V.rows(); ++p) {</span></span>
+<span id="L515"><span class="lineNum">     515</span> <span class="tlaUNC">           0 :                     int col = g.rawStartCol + p;</span></span>
+<span id="L516"><span class="lineNum">     516</span> <span class="tlaUNC">           0 :                     if (col &lt; nu)</span></span>
+<span id="L517"><span class="lineNum">     517</span> <span class="tlaUNC">           0 :                         u.row(col) = V.row(p);</span></span>
+<span id="L518"><span class="lineNum">     518</span> <span class="tlaUNC">           0 :                 }</span></span>
+<span id="L519"><span class="lineNum">     519</span>              :             }</span>
+<span id="L520"><span class="lineNum">     520</span> <span class="tlaGNC">      402000 :         }</span></span>
+<span id="L521"><span class="lineNum">     521</span>              :         else {</span>
+<span id="L522"><span class="lineNum">     522</span> <span class="tlaGNC">      201000 :             const std::vector&lt;MatrixXcd&gt;* states = &amp;kNoStates;</span></span>
+<span id="L523"><span class="lineNum">     523</span> <span class="tlaGNC">      201000 :             auto it = elementStates.find(name);</span></span>
+<span id="L524"><span class="lineNum">     524</span> <span class="tlaGNC">      201000 :             if (it != elementStates.end())</span></span>
+<span id="L525"><span class="lineNum">     525</span> <span class="tlaGNC">      201000 :                 states = &amp;it-&gt;second;</span></span>
+<span id="L526"><span class="lineNum">     526</span>              : </span>
+<span id="L527"><span class="lineNum">     527</span> <span class="tlaGNC">      201000 :             g.element-&gt;simulateInputStep(*states, nKeep, input_step_scratch_);</span></span>
+<span id="L528"><span class="lineNum">     528</span>              : </span>
+<span id="L529"><span class="lineNum">     529</span> <span class="tlaGNC">      201000 :             int col = (mode_ == SSMMode::DQsym) ? g.dqsymStartCol : g.rawStartCol;</span></span>
+<span id="L530"><span class="lineNum">     530</span> <span class="tlaGNC">     1005000 :             for (const auto&amp; fb : input_step_scratch_) {</span></span>
+<span id="L531"><span class="lineNum">     531</span> <span class="tlaGNC">     3216000 :                 for (int ph = 0; ph &lt; fb.rows() &amp;&amp; ph &lt; 3; ++ph) {</span></span>
+<span id="L532"><span class="lineNum">     532</span> <span class="tlaGNC">     2412000 :                     if (col &lt; nu)</span></span>
+<span id="L533"><span class="lineNum">     533</span> <span class="tlaGNC">     2412000 :                         u.row(col) = fb.row(ph);</span></span>
+<span id="L534"><span class="lineNum">     534</span> <span class="tlaGNC">     2412000 :                     ++col;</span></span>
+<span id="L535"><span class="lineNum">     535</span> <span class="tlaGNC">     2412000 :                 }</span></span>
+<span id="L536"><span class="lineNum">     536</span>              :             }</span>
+<span id="L537"><span class="lineNum">     537</span>              :         }</span>
+<span id="L538"><span class="lineNum">     538</span> <span class="tlaGNC">      603000 :     }</span></span>
+<span id="L539"><span class="lineNum">     539</span> <span class="tlaGNC">      201000 : }</span></span>
 <span id="L540"><span class="lineNum">     540</span>              : </span>
-<span id="L541"><span class="lineNum">     541</span> <span class="tlaUNC">           0 : void StateSpaceModel::printMapping() const</span></span>
-<span id="L542"><span class="lineNum">     542</span>              : {</span>
-<span id="L543"><span class="lineNum">     543</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; &quot;\n[SSM] Mode: &quot; &lt;&lt; (mode_ == SSMMode::DQsym ? &quot;DQsym&quot; : &quot;Standard&quot;) &lt;&lt; &quot;\n&quot;;</span></span>
+<span id="L541"><span class="lineNum">     541</span>              : // ===================================================================</span>
+<span id="L542"><span class="lineNum">     542</span>              : //  printMapping</span>
+<span id="L543"><span class="lineNum">     543</span>              : // ===================================================================</span>
 <span id="L544"><span class="lineNum">     544</span>              : </span>
-<span id="L545"><span class="lineNum">     545</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; &quot;[SSM] Input groups:\n&quot;;</span></span>
-<span id="L546"><span class="lineNum">     546</span> <span class="tlaUNC">           0 :     for (const auto&amp; g : input_groups)</span></span>
-<span id="L547"><span class="lineNum">     547</span> <span class="tlaUNC">           0 :         std::cout &lt;&lt; &quot;  &quot; &lt;&lt; g.element-&gt;getElementSymbol()</span></span>
-<span id="L548"><span class="lineNum">     548</span> <span class="tlaUNC">           0 :         &lt;&lt; &quot;: raw=&quot; &lt;&lt; g.rawCols &lt;&lt; &quot; cols&quot;</span></span>
-<span id="L549"><span class="lineNum">     549</span> <span class="tlaUNC">           0 :         &lt;&lt; (mode_ == SSMMode::DQsym ?</span></span>
-<span id="L550"><span class="lineNum">     550</span> <span class="tlaUNC">           0 :             &quot; -&gt; dqsym=&quot; + std::to_string(g.dqsymCols) + &quot; cols (start=&quot; +</span></span>
-<span id="L551"><span class="lineNum">     551</span> <span class="tlaUNC">           0 :             std::to_string(g.dqsymStartCol) + &quot;)&quot; :</span></span>
-<span id="L552"><span class="lineNum">     552</span> <span class="tlaUNC">           0 :             &quot; (start=&quot; + std::to_string(g.rawStartCol) + &quot;)&quot;)</span></span>
-<span id="L553"><span class="lineNum">     553</span> <span class="tlaUNC">           0 :         &lt;&lt; (g.isVirtual ? &quot; [virtual]&quot; : &quot; [source]&quot;) &lt;&lt; &quot;\n&quot;;</span></span>
-<span id="L554"><span class="lineNum">     554</span>              : </span>
-<span id="L555"><span class="lineNum">     555</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; &quot;[SSM] State mapping:\n&quot;;</span></span>
-<span id="L556"><span class="lineNum">     556</span> <span class="tlaUNC">           0 :     for (const auto&amp; m : state_map)</span></span>
-<span id="L557"><span class="lineNum">     557</span> <span class="tlaUNC">           0 :         std::cout &lt;&lt; &quot;  A[&quot; &lt;&lt; m.aRowIndex &lt;&lt; &quot;] = &quot; &lt;&lt; m.elementName</span></span>
-<span id="L558"><span class="lineNum">     558</span> <span class="tlaUNC">           0 :         &lt;&lt; &quot; state &quot; &lt;&lt; m.stateIndex &lt;&lt; &quot;\n&quot;;</span></span>
-<span id="L559"><span class="lineNum">     559</span>              : </span>
-<span id="L560"><span class="lineNum">     560</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; std::endl;</span></span>
-<span id="L561"><span class="lineNum">     561</span> <span class="tlaUNC">           0 : }</span></span>
-<span id="L562"><span class="lineNum">     562</span>              : </span>
+<span id="L545"><span class="lineNum">     545</span> <span class="tlaUNC">           0 : void StateSpaceModel::printMapping() const</span></span>
+<span id="L546"><span class="lineNum">     546</span>              : {</span>
+<span id="L547"><span class="lineNum">     547</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; &quot;\n[SSM] Mode: &quot; &lt;&lt; (mode_ == SSMMode::DQsym ? &quot;DQsym&quot; : &quot;Standard&quot;) &lt;&lt; &quot;\n&quot;;</span></span>
+<span id="L548"><span class="lineNum">     548</span>              : </span>
+<span id="L549"><span class="lineNum">     549</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; &quot;[SSM] Input groups:\n&quot;;</span></span>
+<span id="L550"><span class="lineNum">     550</span> <span class="tlaUNC">           0 :     for (const auto&amp; g : input_groups)</span></span>
+<span id="L551"><span class="lineNum">     551</span> <span class="tlaUNC">           0 :         std::cout &lt;&lt; &quot;  &quot; &lt;&lt; g.element-&gt;getElementSymbol()</span></span>
+<span id="L552"><span class="lineNum">     552</span> <span class="tlaUNC">           0 :         &lt;&lt; &quot;: raw=&quot; &lt;&lt; g.rawCols &lt;&lt; &quot; cols&quot;</span></span>
+<span id="L553"><span class="lineNum">     553</span> <span class="tlaUNC">           0 :         &lt;&lt; (mode_ == SSMMode::DQsym ?</span></span>
+<span id="L554"><span class="lineNum">     554</span> <span class="tlaUNC">           0 :             &quot; -&gt; dqsym=&quot; + std::to_string(g.dqsymCols) + &quot; cols (start=&quot; +</span></span>
+<span id="L555"><span class="lineNum">     555</span> <span class="tlaUNC">           0 :             std::to_string(g.dqsymStartCol) + &quot;)&quot; :</span></span>
+<span id="L556"><span class="lineNum">     556</span> <span class="tlaUNC">           0 :             &quot; (start=&quot; + std::to_string(g.rawStartCol) + &quot;)&quot;)</span></span>
+<span id="L557"><span class="lineNum">     557</span> <span class="tlaUNC">           0 :         &lt;&lt; (g.isVirtual ? &quot; [virtual]&quot; : &quot; [source]&quot;) &lt;&lt; &quot;\n&quot;;</span></span>
+<span id="L558"><span class="lineNum">     558</span>              : </span>
+<span id="L559"><span class="lineNum">     559</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; &quot;[SSM] State mapping:\n&quot;;</span></span>
+<span id="L560"><span class="lineNum">     560</span> <span class="tlaUNC">           0 :     for (const auto&amp; m : state_map)</span></span>
+<span id="L561"><span class="lineNum">     561</span> <span class="tlaUNC">           0 :         std::cout &lt;&lt; &quot;  A[&quot; &lt;&lt; m.aRowIndex &lt;&lt; &quot;] = &quot; &lt;&lt; m.elementName</span></span>
+<span id="L562"><span class="lineNum">     562</span> <span class="tlaUNC">           0 :         &lt;&lt; &quot; state &quot; &lt;&lt; m.stateIndex &lt;&lt; &quot;\n&quot;;</span></span>
 <span id="L563"><span class="lineNum">     563</span>              : </span>
-<span id="L564"><span class="lineNum">     564</span>              : </span>
-<span id="L565"><span class="lineNum">     565</span>              : // LOOPS AND CUTSETS</span>
-<span id="L566"><span class="lineNum">     566</span> <span class="tlaGNC">           1 : std::vector&lt;std::vector&lt;Bus*&gt;&gt; StateSpaceModel::form_cutset_nodes(</span></span>
-<span id="L567"><span class="lineNum">     567</span>              :     const std::vector&lt;Bus*&gt;&amp; buses,</span>
-<span id="L568"><span class="lineNum">     568</span>              :     const std::vector&lt;std::pair&lt;Bus*, Bus*&gt;&gt;&amp; connections)</span>
-<span id="L569"><span class="lineNum">     569</span>              : {</span>
-<span id="L570"><span class="lineNum">     570</span> <span class="tlaGNC">           1 :     std::vector&lt;std::vector&lt;Bus*&gt;&gt; result;</span></span>
-<span id="L571"><span class="lineNum">     571</span>              : </span>
-<span id="L572"><span class="lineNum">     572</span> <span class="tlaGNC">           4 :     for (size_t i = 0; i &lt; buses.size(); ++i) {</span></span>
-<span id="L573"><span class="lineNum">     573</span>              :         // Start with the current node</span>
-<span id="L574"><span class="lineNum">     574</span> <span class="tlaGNC">           3 :         std::vector&lt;Bus*&gt; single_node = { buses[i] };</span></span>
-<span id="L575"><span class="lineNum">     575</span> <span class="tlaGNC">           3 :         result.push_back(single_node);</span></span>
-<span id="L576"><span class="lineNum">     576</span>              : </span>
-<span id="L577"><span class="lineNum">     577</span> <span class="tlaGNC">           3 :         std::vector&lt;std::vector&lt;Bus*&gt;&gt; temp;</span></span>
-<span id="L578"><span class="lineNum">     578</span>              : </span>
-<span id="L579"><span class="lineNum">     579</span>              :         // Build new combinations by adding the next node to existing ones</span>
-<span id="L580"><span class="lineNum">     580</span> <span class="tlaGNC">          14 :         for (const auto&amp; sublist : result) {</span></span>
-<span id="L581"><span class="lineNum">     581</span> <span class="tlaGNC">          11 :             if (i &lt; buses.size() - 1) {</span></span>
-<span id="L582"><span class="lineNum">     582</span> <span class="tlaGNC">           4 :                 std::vector&lt;Bus*&gt; newlist = sublist;</span></span>
-<span id="L583"><span class="lineNum">     583</span> <span class="tlaGNC">           4 :                 newlist.push_back(buses[i + 1]);</span></span>
-<span id="L584"><span class="lineNum">     584</span>              : </span>
-<span id="L585"><span class="lineNum">     585</span>              :                 // Sort by bus index</span>
-<span id="L586"><span class="lineNum">     586</span> <span class="tlaGNC">           9 :                 std::sort(newlist.begin(), newlist.end(), [](Bus* a, Bus* b) {</span></span>
-<span id="L587"><span class="lineNum">     587</span> <span class="tlaGNC">           5 :                     return a-&gt;getBusName() &lt; b-&gt;getBusName();</span></span>
-<span id="L588"><span class="lineNum">     588</span> <span class="tlaUNC">           0 :                     });</span></span>
-<span id="L589"><span class="lineNum">     589</span>              : </span>
-<span id="L590"><span class="lineNum">     590</span> <span class="tlaGNC">           4 :                 temp.push_back(newlist);</span></span>
-<span id="L591"><span class="lineNum">     591</span> <span class="tlaGNC">           4 :             }</span></span>
-<span id="L592"><span class="lineNum">     592</span>              :         }</span>
+<span id="L564"><span class="lineNum">     564</span> <span class="tlaUNC">           0 :     std::cout &lt;&lt; std::endl;</span></span>
+<span id="L565"><span class="lineNum">     565</span> <span class="tlaUNC">           0 : }</span></span>
+<span id="L566"><span class="lineNum">     566</span>              : </span>
+<span id="L567"><span class="lineNum">     567</span>              : </span>
+<span id="L568"><span class="lineNum">     568</span>              : </span>
+<span id="L569"><span class="lineNum">     569</span>              : // LOOPS AND CUTSETS</span>
+<span id="L570"><span class="lineNum">     570</span> <span class="tlaGNC">           1 : std::vector&lt;std::vector&lt;Bus*&gt;&gt; StateSpaceModel::form_cutset_nodes(</span></span>
+<span id="L571"><span class="lineNum">     571</span>              :     const std::vector&lt;Bus*&gt;&amp; buses,</span>
+<span id="L572"><span class="lineNum">     572</span>              :     const std::vector&lt;std::pair&lt;Bus*, Bus*&gt;&gt;&amp; connections)</span>
+<span id="L573"><span class="lineNum">     573</span>              : {</span>
+<span id="L574"><span class="lineNum">     574</span> <span class="tlaGNC">           1 :     std::vector&lt;std::vector&lt;Bus*&gt;&gt; result;</span></span>
+<span id="L575"><span class="lineNum">     575</span>              : </span>
+<span id="L576"><span class="lineNum">     576</span> <span class="tlaGNC">           4 :     for (size_t i = 0; i &lt; buses.size(); ++i) {</span></span>
+<span id="L577"><span class="lineNum">     577</span>              :         // Start with the current node</span>
+<span id="L578"><span class="lineNum">     578</span> <span class="tlaGNC">           3 :         std::vector&lt;Bus*&gt; single_node = { buses[i] };</span></span>
+<span id="L579"><span class="lineNum">     579</span> <span class="tlaGNC">           3 :         result.push_back(single_node);</span></span>
+<span id="L580"><span class="lineNum">     580</span>              : </span>
+<span id="L581"><span class="lineNum">     581</span> <span class="tlaGNC">           3 :         std::vector&lt;std::vector&lt;Bus*&gt;&gt; temp;</span></span>
+<span id="L582"><span class="lineNum">     582</span>              : </span>
+<span id="L583"><span class="lineNum">     583</span>              :         // Build new combinations by adding the next node to existing ones</span>
+<span id="L584"><span class="lineNum">     584</span> <span class="tlaGNC">          14 :         for (const auto&amp; sublist : result) {</span></span>
+<span id="L585"><span class="lineNum">     585</span> <span class="tlaGNC">          11 :             if (i &lt; buses.size() - 1) {</span></span>
+<span id="L586"><span class="lineNum">     586</span> <span class="tlaGNC">           4 :                 std::vector&lt;Bus*&gt; newlist = sublist;</span></span>
+<span id="L587"><span class="lineNum">     587</span> <span class="tlaGNC">           4 :                 newlist.push_back(buses[i + 1]);</span></span>
+<span id="L588"><span class="lineNum">     588</span>              : </span>
+<span id="L589"><span class="lineNum">     589</span>              :                 // Sort by bus index</span>
+<span id="L590"><span class="lineNum">     590</span> <span class="tlaGNC">           9 :                 std::sort(newlist.begin(), newlist.end(), [](Bus* a, Bus* b) {</span></span>
+<span id="L591"><span class="lineNum">     591</span> <span class="tlaGNC">           5 :                     return a-&gt;getBusName() &lt; b-&gt;getBusName();</span></span>
+<span id="L592"><span class="lineNum">     592</span> <span class="tlaUNC">           0 :                     });</span></span>
 <span id="L593"><span class="lineNum">     593</span>              : </span>
-<span id="L594"><span class="lineNum">     594</span>              :         // Add the new combinations to the result</span>
-<span id="L595"><span class="lineNum">     595</span> <span class="tlaGNC">           7 :         for (const auto&amp; sublist : temp) {</span></span>
-<span id="L596"><span class="lineNum">     596</span> <span class="tlaGNC">           4 :             result.push_back(sublist);</span></span>
-<span id="L597"><span class="lineNum">     597</span>              :         }</span>
-<span id="L598"><span class="lineNum">     598</span>              : </span>
-<span id="L599"><span class="lineNum">     599</span>              :         // Debug print </span>
-<span id="L600"><span class="lineNum">     600</span> <span class="tlaGNC">           3 :         std::cout &lt;&lt; &quot;All cutset node combinations:&quot; &lt;&lt; std::endl;</span></span>
-<span id="L601"><span class="lineNum">     601</span> <span class="tlaGNC">          18 :         for (const auto&amp; cutset : result) {</span></span>
-<span id="L602"><span class="lineNum">     602</span> <span class="tlaGNC">          15 :             std::cout &lt;&lt; &quot;[&quot;;</span></span>
-<span id="L603"><span class="lineNum">     603</span> <span class="tlaGNC">          41 :             for (size_t j = 0; j &lt; cutset.size(); ++j) {</span></span>
-<span id="L604"><span class="lineNum">     604</span> <span class="tlaGNC">          26 :                 std::cout &lt;&lt; cutset[j]-&gt;getBusName();</span></span>
-<span id="L605"><span class="lineNum">     605</span> <span class="tlaGNC">          26 :                 if (j != cutset.size() - 1) std::cout &lt;&lt; &quot;, &quot;;</span></span>
-<span id="L606"><span class="lineNum">     606</span> <span class="tlaGNC">          26 :             }</span></span>
-<span id="L607"><span class="lineNum">     607</span> <span class="tlaGNC">          15 :             std::cout &lt;&lt; &quot;]&quot; &lt;&lt; std::endl;</span></span>
-<span id="L608"><span class="lineNum">     608</span>              :         }</span>
-<span id="L609"><span class="lineNum">     609</span> <span class="tlaGNC">           3 :     }</span></span>
-<span id="L610"><span class="lineNum">     610</span>              : </span>
-<span id="L611"><span class="lineNum">     611</span> <span class="tlaGNC">           1 :     return result;</span></span>
-<span id="L612"><span class="lineNum">     612</span> <span class="tlaGNC">           1 : }</span></span>
-<span id="L613"><span class="lineNum">     613</span>              : </span>
-<span id="L614"><span class="lineNum">     614</span> <span class="tlaGNC">           1 : std::vector&lt;std::vector&lt;Element*&gt;&gt; StateSpaceModel::form_cutsets(</span></span>
-<span id="L615"><span class="lineNum">     615</span>              :     const std::vector&lt;std::vector&lt;Bus*&gt;&gt;&amp; cutset_nodes,</span>
-<span id="L616"><span class="lineNum">     616</span>              :     const std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt;&amp; busToElementsMap)</span>
-<span id="L617"><span class="lineNum">     617</span>              : {</span>
-<span id="L618"><span class="lineNum">     618</span> <span class="tlaGNC">           1 :     std::vector&lt;std::vector&lt;Element*&gt;&gt; cutset_collection;</span></span>
-<span id="L619"><span class="lineNum">     619</span>              : </span>
-<span id="L620"><span class="lineNum">     620</span> <span class="tlaGNC">          48 :     auto bus_in_cutset = [](Bus* bus, const std::vector&lt;Bus*&gt;&amp; cutset) -&gt; bool {</span></span>
-<span id="L621"><span class="lineNum">     621</span> <span class="tlaGNC">          48 :         return std::find(cutset.begin(), cutset.end(), bus) != cutset.end();</span></span>
-<span id="L622"><span class="lineNum">     622</span>              :         };</span>
+<span id="L594"><span class="lineNum">     594</span> <span class="tlaGNC">           4 :                 temp.push_back(newlist);</span></span>
+<span id="L595"><span class="lineNum">     595</span> <span class="tlaGNC">           4 :             }</span></span>
+<span id="L596"><span class="lineNum">     596</span>              :         }</span>
+<span id="L597"><span class="lineNum">     597</span>              : </span>
+<span id="L598"><span class="lineNum">     598</span>              :         // Add the new combinations to the result</span>
+<span id="L599"><span class="lineNum">     599</span> <span class="tlaGNC">           7 :         for (const auto&amp; sublist : temp) {</span></span>
+<span id="L600"><span class="lineNum">     600</span> <span class="tlaGNC">           4 :             result.push_back(sublist);</span></span>
+<span id="L601"><span class="lineNum">     601</span>              :         }</span>
+<span id="L602"><span class="lineNum">     602</span>              : </span>
+<span id="L603"><span class="lineNum">     603</span>              :         // Debug print </span>
+<span id="L604"><span class="lineNum">     604</span> <span class="tlaGNC">           3 :         std::cout &lt;&lt; &quot;All cutset node combinations:&quot; &lt;&lt; std::endl;</span></span>
+<span id="L605"><span class="lineNum">     605</span> <span class="tlaGNC">          18 :         for (const auto&amp; cutset : result) {</span></span>
+<span id="L606"><span class="lineNum">     606</span> <span class="tlaGNC">          15 :             std::cout &lt;&lt; &quot;[&quot;;</span></span>
+<span id="L607"><span class="lineNum">     607</span> <span class="tlaGNC">          41 :             for (size_t j = 0; j &lt; cutset.size(); ++j) {</span></span>
+<span id="L608"><span class="lineNum">     608</span> <span class="tlaGNC">          26 :                 std::cout &lt;&lt; cutset[j]-&gt;getBusName();</span></span>
+<span id="L609"><span class="lineNum">     609</span> <span class="tlaGNC">          26 :                 if (j != cutset.size() - 1) std::cout &lt;&lt; &quot;, &quot;;</span></span>
+<span id="L610"><span class="lineNum">     610</span> <span class="tlaGNC">          26 :             }</span></span>
+<span id="L611"><span class="lineNum">     611</span> <span class="tlaGNC">          15 :             std::cout &lt;&lt; &quot;]&quot; &lt;&lt; std::endl;</span></span>
+<span id="L612"><span class="lineNum">     612</span>              :         }</span>
+<span id="L613"><span class="lineNum">     613</span> <span class="tlaGNC">           3 :     }</span></span>
+<span id="L614"><span class="lineNum">     614</span>              : </span>
+<span id="L615"><span class="lineNum">     615</span> <span class="tlaGNC">           1 :     return result;</span></span>
+<span id="L616"><span class="lineNum">     616</span> <span class="tlaGNC">           1 : }</span></span>
+<span id="L617"><span class="lineNum">     617</span>              : </span>
+<span id="L618"><span class="lineNum">     618</span> <span class="tlaGNC">           1 : std::vector&lt;std::vector&lt;Element*&gt;&gt; StateSpaceModel::form_cutsets(</span></span>
+<span id="L619"><span class="lineNum">     619</span>              :     const std::vector&lt;std::vector&lt;Bus*&gt;&gt;&amp; cutset_nodes,</span>
+<span id="L620"><span class="lineNum">     620</span>              :     const std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt;&amp; busToElementsMap)</span>
+<span id="L621"><span class="lineNum">     621</span>              : {</span>
+<span id="L622"><span class="lineNum">     622</span> <span class="tlaGNC">           1 :     std::vector&lt;std::vector&lt;Element*&gt;&gt; cutset_collection;</span></span>
 <span id="L623"><span class="lineNum">     623</span>              : </span>
-<span id="L624"><span class="lineNum">     624</span> <span class="tlaGNC">           8 :     for (const auto&amp; cutset : cutset_nodes) {</span></span>
-<span id="L625"><span class="lineNum">     625</span> <span class="tlaGNC">           7 :         std::set&lt;Element*&gt; all_elements;</span></span>
-<span id="L626"><span class="lineNum">     626</span>              : </span>
-<span id="L627"><span class="lineNum">     627</span> <span class="tlaGNC">          19 :         for (Bus* bus : cutset) {</span></span>
-<span id="L628"><span class="lineNum">     628</span> <span class="tlaGNC">          12 :             auto it = busToElementsMap.find(bus);</span></span>
-<span id="L629"><span class="lineNum">     629</span>              :             //if (it == busToElementsMap.end()) continue;</span>
-<span id="L630"><span class="lineNum">     630</span> <span class="tlaGNC">          12 :             if (it != busToElementsMap.end()) {</span></span>
-<span id="L631"><span class="lineNum">     631</span> <span class="tlaGNC">          12 :                 all_elements.insert(it-&gt;second.begin(), it-&gt;second.end());</span></span>
-<span id="L632"><span class="lineNum">     632</span> <span class="tlaGNC">          12 :             }</span></span>
-<span id="L633"><span class="lineNum">     633</span>              :         }</span>
-<span id="L634"><span class="lineNum">     634</span> <span class="tlaGNC">           7 :         std::set&lt;Element*&gt; unique_elements;</span></span>
-<span id="L635"><span class="lineNum">     635</span>              :         // Filter elements that connect cutset to outside</span>
-<span id="L636"><span class="lineNum">     636</span> <span class="tlaGNC">          31 :         for (Element* element : all_elements) {</span></span>
-<span id="L637"><span class="lineNum">     637</span> <span class="tlaGNC">          24 :             std::vector&lt;Bus*&gt; connected_buses = element-&gt;getBuses();</span></span>
-<span id="L638"><span class="lineNum">     638</span>              : </span>
-<span id="L639"><span class="lineNum">     639</span> <span class="tlaGNC">          24 :             bool in = false;</span></span>
-<span id="L640"><span class="lineNum">     640</span> <span class="tlaGNC">          24 :             bool out = false;</span></span>
-<span id="L641"><span class="lineNum">     641</span> <span class="tlaGNC">          72 :             for (Bus* b : connected_buses) {</span></span>
-<span id="L642"><span class="lineNum">     642</span> <span class="tlaGNC">          48 :                 if (bus_in_cutset(b, cutset)) in = true;</span></span>
-<span id="L643"><span class="lineNum">     643</span> <span class="tlaGNC">          16 :                 else out = true;</span></span>
-<span id="L644"><span class="lineNum">     644</span>              :             }</span>
-<span id="L645"><span class="lineNum">     645</span>              : </span>
-<span id="L646"><span class="lineNum">     646</span> <span class="tlaGNC">          24 :             if (in &amp;&amp; out) {</span></span>
-<span id="L647"><span class="lineNum">     647</span> <span class="tlaGNC">          16 :                 unique_elements.insert(element);</span></span>
-<span id="L648"><span class="lineNum">     648</span> <span class="tlaGNC">          16 :             }</span></span>
-<span id="L649"><span class="lineNum">     649</span> <span class="tlaGNC">          24 :         }</span></span>
-<span id="L650"><span class="lineNum">     650</span>              : </span>
-<span id="L651"><span class="lineNum">     651</span> <span class="tlaGNC">           7 :         cutset_collection.emplace_back(unique_elements.begin(), unique_elements.end());</span></span>
-<span id="L652"><span class="lineNum">     652</span> <span class="tlaGNC">           7 :     }</span></span>
-<span id="L653"><span class="lineNum">     653</span> <span class="tlaGNC">           1 :     return cutset_collection;</span></span>
-<span id="L654"><span class="lineNum">     654</span> <span class="tlaGNC">           1 : }</span></span>
-<span id="L655"><span class="lineNum">     655</span>              : </span>
-<span id="L656"><span class="lineNum">     656</span> <span class="tlaGNC">           2 : std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt; StateSpaceModel::generateBusToElementsMap(</span></span>
-<span id="L657"><span class="lineNum">     657</span>              :     const std::vector&lt;Element*&gt;&amp; elements) {</span>
-<span id="L658"><span class="lineNum">     658</span>              : </span>
-<span id="L659"><span class="lineNum">     659</span> <span class="tlaGNC">           2 :     std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt; map;</span></span>
-<span id="L660"><span class="lineNum">     660</span> <span class="tlaGNC">          10 :     for (Element* e : elements) {</span></span>
-<span id="L661"><span class="lineNum">     661</span> <span class="tlaGNC">          24 :         for (Bus* b : e-&gt;getBuses()) {</span></span>
-<span id="L662"><span class="lineNum">     662</span> <span class="tlaGNC">          16 :             map[b].push_back(e);</span></span>
-<span id="L663"><span class="lineNum">     663</span>              :         }</span>
-<span id="L664"><span class="lineNum">     664</span>              :     }</span>
-<span id="L665"><span class="lineNum">     665</span> <span class="tlaGNC">           2 :     return map;</span></span>
-<span id="L666"><span class="lineNum">     666</span> <span class="tlaGNC">           2 : }</span></span>
-<span id="L667"><span class="lineNum">     667</span>              : // Finds all loops in the given set of buses and their connected elements</span>
-<span id="L668"><span class="lineNum">     668</span> <span class="tlaGNC">           1 : std::vector&lt;std::vector&lt;Element*&gt;&gt; StateSpaceModel::findLoops(</span></span>
-<span id="L669"><span class="lineNum">     669</span>              :     const std::vector&lt;Bus*&gt;&amp; nodes,</span>
-<span id="L670"><span class="lineNum">     670</span>              :     const std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt;&amp; node_collection)</span>
-<span id="L671"><span class="lineNum">     671</span>              : {</span>
-<span id="L672"><span class="lineNum">     672</span> <span class="tlaGNC">           1 :     std::vector&lt;std::vector&lt;Element*&gt;&gt; loop_collection;</span></span>
-<span id="L673"><span class="lineNum">     673</span>              : </span>
-<span id="L674"><span class="lineNum">     674</span>              :     // Create bus index mapping</span>
-<span id="L675"><span class="lineNum">     675</span> <span class="tlaGNC">           1 :     std::map&lt;Bus*, int&gt; busIndices;</span></span>
-<span id="L676"><span class="lineNum">     676</span> <span class="tlaGNC">           4 :     for (size_t i = 0; i &lt; nodes.size(); ++i) {</span></span>
-<span id="L677"><span class="lineNum">     677</span> <span class="tlaGNC">           3 :         busIndices[nodes[i]] = static_cast&lt;int&gt;(i);</span></span>
-<span id="L678"><span class="lineNum">     678</span> <span class="tlaGNC">           3 :     }</span></span>
-<span id="L679"><span class="lineNum">     679</span>              : </span>
-<span id="L680"><span class="lineNum">     680</span> <span class="tlaGNC">           4 :     for (Bus* node : nodes) {</span></span>
-<span id="L681"><span class="lineNum">     681</span> <span class="tlaGNC">           3 :         traverseForLoops(node, node, nodes, loop_collection, node_collection, nullptr, busIndices);</span></span>
-<span id="L682"><span class="lineNum">     682</span>              :     }</span>
+<span id="L624"><span class="lineNum">     624</span> <span class="tlaGNC">          48 :     auto bus_in_cutset = [](Bus* bus, const std::vector&lt;Bus*&gt;&amp; cutset) -&gt; bool {</span></span>
+<span id="L625"><span class="lineNum">     625</span> <span class="tlaGNC">          48 :         return std::find(cutset.begin(), cutset.end(), bus) != cutset.end();</span></span>
+<span id="L626"><span class="lineNum">     626</span>              :         };</span>
+<span id="L627"><span class="lineNum">     627</span>              : </span>
+<span id="L628"><span class="lineNum">     628</span> <span class="tlaGNC">           8 :     for (const auto&amp; cutset : cutset_nodes) {</span></span>
+<span id="L629"><span class="lineNum">     629</span> <span class="tlaGNC">           7 :         std::set&lt;Element*&gt; all_elements;</span></span>
+<span id="L630"><span class="lineNum">     630</span>              : </span>
+<span id="L631"><span class="lineNum">     631</span> <span class="tlaGNC">          19 :         for (Bus* bus : cutset) {</span></span>
+<span id="L632"><span class="lineNum">     632</span> <span class="tlaGNC">          12 :             auto it = busToElementsMap.find(bus);</span></span>
+<span id="L633"><span class="lineNum">     633</span>              :             //if (it == busToElementsMap.end()) continue;</span>
+<span id="L634"><span class="lineNum">     634</span> <span class="tlaGNC">          12 :             if (it != busToElementsMap.end()) {</span></span>
+<span id="L635"><span class="lineNum">     635</span> <span class="tlaGNC">          12 :                 all_elements.insert(it-&gt;second.begin(), it-&gt;second.end());</span></span>
+<span id="L636"><span class="lineNum">     636</span> <span class="tlaGNC">          12 :             }</span></span>
+<span id="L637"><span class="lineNum">     637</span>              :         }</span>
+<span id="L638"><span class="lineNum">     638</span> <span class="tlaGNC">           7 :         std::set&lt;Element*&gt; unique_elements;</span></span>
+<span id="L639"><span class="lineNum">     639</span>              :         // Filter elements that connect cutset to outside</span>
+<span id="L640"><span class="lineNum">     640</span> <span class="tlaGNC">          31 :         for (Element* element : all_elements) {</span></span>
+<span id="L641"><span class="lineNum">     641</span> <span class="tlaGNC">          24 :             std::vector&lt;Bus*&gt; connected_buses = element-&gt;getBuses();</span></span>
+<span id="L642"><span class="lineNum">     642</span>              : </span>
+<span id="L643"><span class="lineNum">     643</span> <span class="tlaGNC">          24 :             bool in = false;</span></span>
+<span id="L644"><span class="lineNum">     644</span> <span class="tlaGNC">          24 :             bool out = false;</span></span>
+<span id="L645"><span class="lineNum">     645</span> <span class="tlaGNC">          72 :             for (Bus* b : connected_buses) {</span></span>
+<span id="L646"><span class="lineNum">     646</span> <span class="tlaGNC">          48 :                 if (bus_in_cutset(b, cutset)) in = true;</span></span>
+<span id="L647"><span class="lineNum">     647</span> <span class="tlaGNC">          16 :                 else out = true;</span></span>
+<span id="L648"><span class="lineNum">     648</span>              :             }</span>
+<span id="L649"><span class="lineNum">     649</span>              : </span>
+<span id="L650"><span class="lineNum">     650</span> <span class="tlaGNC">          24 :             if (in &amp;&amp; out) {</span></span>
+<span id="L651"><span class="lineNum">     651</span> <span class="tlaGNC">          16 :                 unique_elements.insert(element);</span></span>
+<span id="L652"><span class="lineNum">     652</span> <span class="tlaGNC">          16 :             }</span></span>
+<span id="L653"><span class="lineNum">     653</span> <span class="tlaGNC">          24 :         }</span></span>
+<span id="L654"><span class="lineNum">     654</span>              : </span>
+<span id="L655"><span class="lineNum">     655</span> <span class="tlaGNC">           7 :         cutset_collection.emplace_back(unique_elements.begin(), unique_elements.end());</span></span>
+<span id="L656"><span class="lineNum">     656</span> <span class="tlaGNC">           7 :     }</span></span>
+<span id="L657"><span class="lineNum">     657</span> <span class="tlaGNC">           1 :     return cutset_collection;</span></span>
+<span id="L658"><span class="lineNum">     658</span> <span class="tlaGNC">           1 : }</span></span>
+<span id="L659"><span class="lineNum">     659</span>              : </span>
+<span id="L660"><span class="lineNum">     660</span> <span class="tlaGNC">           2 : std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt; StateSpaceModel::generateBusToElementsMap(</span></span>
+<span id="L661"><span class="lineNum">     661</span>              :     const std::vector&lt;Element*&gt;&amp; elements) {</span>
+<span id="L662"><span class="lineNum">     662</span>              : </span>
+<span id="L663"><span class="lineNum">     663</span> <span class="tlaGNC">           2 :     std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt; map;</span></span>
+<span id="L664"><span class="lineNum">     664</span> <span class="tlaGNC">          10 :     for (Element* e : elements) {</span></span>
+<span id="L665"><span class="lineNum">     665</span> <span class="tlaGNC">          24 :         for (Bus* b : e-&gt;getBuses()) {</span></span>
+<span id="L666"><span class="lineNum">     666</span> <span class="tlaGNC">          16 :             map[b].push_back(e);</span></span>
+<span id="L667"><span class="lineNum">     667</span>              :         }</span>
+<span id="L668"><span class="lineNum">     668</span>              :     }</span>
+<span id="L669"><span class="lineNum">     669</span> <span class="tlaGNC">           2 :     return map;</span></span>
+<span id="L670"><span class="lineNum">     670</span> <span class="tlaGNC">           2 : }</span></span>
+<span id="L671"><span class="lineNum">     671</span>              : // Finds all loops in the given set of buses and their connected elements</span>
+<span id="L672"><span class="lineNum">     672</span> <span class="tlaGNC">           1 : std::vector&lt;std::vector&lt;Element*&gt;&gt; StateSpaceModel::findLoops(</span></span>
+<span id="L673"><span class="lineNum">     673</span>              :     const std::vector&lt;Bus*&gt;&amp; nodes,</span>
+<span id="L674"><span class="lineNum">     674</span>              :     const std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt;&amp; node_collection)</span>
+<span id="L675"><span class="lineNum">     675</span>              : {</span>
+<span id="L676"><span class="lineNum">     676</span> <span class="tlaGNC">           1 :     std::vector&lt;std::vector&lt;Element*&gt;&gt; loop_collection;</span></span>
+<span id="L677"><span class="lineNum">     677</span>              : </span>
+<span id="L678"><span class="lineNum">     678</span>              :     // Create bus index mapping</span>
+<span id="L679"><span class="lineNum">     679</span> <span class="tlaGNC">           1 :     std::map&lt;Bus*, int&gt; busIndices;</span></span>
+<span id="L680"><span class="lineNum">     680</span> <span class="tlaGNC">           4 :     for (size_t i = 0; i &lt; nodes.size(); ++i) {</span></span>
+<span id="L681"><span class="lineNum">     681</span> <span class="tlaGNC">           3 :         busIndices[nodes[i]] = static_cast&lt;int&gt;(i);</span></span>
+<span id="L682"><span class="lineNum">     682</span> <span class="tlaGNC">           3 :     }</span></span>
 <span id="L683"><span class="lineNum">     683</span>              : </span>
-<span id="L684"><span class="lineNum">     684</span> <span class="tlaGNC">           1 :     return loop_collection;</span></span>
-<span id="L685"><span class="lineNum">     685</span> <span class="tlaGNC">           1 : }</span></span>
-<span id="L686"><span class="lineNum">     686</span>              : </span>
-<span id="L687"><span class="lineNum">     687</span>              : //builds the path (vector of elements) from the root to this node</span>
-<span id="L688"><span class="lineNum">     688</span> <span class="tlaUNC">           0 : std::vector&lt;Element*&gt; StateSpaceModel::Tree::getPath() const {</span></span>
-<span id="L689"><span class="lineNum">     689</span> <span class="tlaUNC">           0 :     std::vector&lt;Element*&gt; path;</span></span>
-<span id="L690"><span class="lineNum">     690</span> <span class="tlaUNC">           0 :     if (parent) path = parent-&gt;getPath();</span></span>
-<span id="L691"><span class="lineNum">     691</span> <span class="tlaUNC">           0 :     if (element) path.push_back(element);</span></span>
-<span id="L692"><span class="lineNum">     692</span> <span class="tlaUNC">           0 :     return path;</span></span>
-<span id="L693"><span class="lineNum">     693</span> <span class="tlaUNC">           0 : }</span></span>
-<span id="L694"><span class="lineNum">     694</span>              : </span>
-<span id="L695"><span class="lineNum">     695</span>              : // Checks if the given Bus* is already in the current branch</span>
-<span id="L696"><span class="lineNum">     696</span> <span class="tlaUNC">           0 : bool StateSpaceModel::Tree::containsNode(Bus* node) const {</span></span>
-<span id="L697"><span class="lineNum">     697</span> <span class="tlaUNC">           0 :     if (current_node == node) return true;</span></span>
-<span id="L698"><span class="lineNum">     698</span> <span class="tlaUNC">           0 :     if (parent) return parent-&gt;containsNode(node);</span></span>
-<span id="L699"><span class="lineNum">     699</span> <span class="tlaUNC">           0 :     return false;</span></span>
-<span id="L700"><span class="lineNum">     700</span> <span class="tlaUNC">           0 : }</span></span>
-<span id="L701"><span class="lineNum">     701</span>              : </span>
-<span id="L702"><span class="lineNum">     702</span> <span class="tlaUNC">           0 : std::string StateSpaceModel::Tree::toString() const {</span></span>
-<span id="L703"><span class="lineNum">     703</span> <span class="tlaUNC">           0 :     std::string str = &quot;Root: &quot; + (root ? root-&gt;getBusName() : &quot;null&quot;) +</span></span>
-<span id="L704"><span class="lineNum">     704</span> <span class="tlaUNC">           0 :         &quot;, Current: &quot; + (current_node ? current_node-&gt;getBusName() : &quot;null&quot;) +</span></span>
-<span id="L705"><span class="lineNum">     705</span> <span class="tlaUNC">           0 :         &quot;, Element: &quot; + (element ? element-&gt;getElementSymbol() : &quot;None&quot;) +</span></span>
-<span id="L706"><span class="lineNum">     706</span>              :         &quot;, Subelements: [&quot;;</span>
-<span id="L707"><span class="lineNum">     707</span>              : </span>
-<span id="L708"><span class="lineNum">     708</span> <span class="tlaUNC">           0 :     for (size_t i = 0; i &lt; subelements.size(); ++i) {</span></span>
-<span id="L709"><span class="lineNum">     709</span> <span class="tlaUNC">           0 :         str += subelements[i]-&gt;getElementSymbol();</span></span>
-<span id="L710"><span class="lineNum">     710</span> <span class="tlaUNC">           0 :         if (i != subelements.size() - 1) str += &quot;, &quot;;</span></span>
-<span id="L711"><span class="lineNum">     711</span> <span class="tlaUNC">           0 :     }</span></span>
-<span id="L712"><span class="lineNum">     712</span> <span class="tlaUNC">           0 :     str += &quot;]&quot;;</span></span>
-<span id="L713"><span class="lineNum">     713</span> <span class="tlaUNC">           0 :     return str;</span></span>
-<span id="L714"><span class="lineNum">     714</span> <span class="tlaUNC">           0 : }</span></span>
-<span id="L715"><span class="lineNum">     715</span>              : </span>
-<span id="L716"><span class="lineNum">     716</span>              : //Compares two loops (vectors of Element*) for strict order-based equality</span>
-<span id="L717"><span class="lineNum">     717</span> <span class="tlaGNC">           6 : bool equalLoops(const std::vector&lt;Element*&gt;&amp; a, const std::vector&lt;Element*&gt;&amp; b) {</span></span>
-<span id="L718"><span class="lineNum">     718</span> <span class="tlaGNC">           6 :     if (a.size() != b.size()) return false;</span></span>
-<span id="L719"><span class="lineNum">     719</span> <span class="tlaGNC">           2 :     for (size_t i = 0; i &lt; a.size(); ++i) {</span></span>
-<span id="L720"><span class="lineNum">     720</span> <span class="tlaGNC">           2 :         if (a[i] != b[i]) return false;</span></span>
-<span id="L721"><span class="lineNum">     721</span> <span class="tlaUNC">           0 :     }</span></span>
-<span id="L722"><span class="lineNum">     722</span> <span class="tlaUNC">           0 :     return true;</span></span>
-<span id="L723"><span class="lineNum">     723</span> <span class="tlaGNC">           6 : }</span></span>
-<span id="L724"><span class="lineNum">     724</span>              : </span>
-<span id="L725"><span class="lineNum">     725</span> <span class="tlaGNC">           9 : void StateSpaceModel::traverseForLoops(</span></span>
-<span id="L726"><span class="lineNum">     726</span>              :     Bus* current_node,</span>
-<span id="L727"><span class="lineNum">     727</span>              :     Bus* start_node,</span>
-<span id="L728"><span class="lineNum">     728</span>              :     const std::vector&lt;Bus*&gt;&amp; nodes,</span>
-<span id="L729"><span class="lineNum">     729</span>              :     std::vector&lt;std::vector&lt;Element*&gt;&gt;&amp; loop_collection,</span>
-<span id="L730"><span class="lineNum">     730</span>              :     const std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt;&amp; node_collection,</span>
-<span id="L731"><span class="lineNum">     731</span>              :     std::shared_ptr&lt;Tree&gt; current_branch,</span>
-<span id="L732"><span class="lineNum">     732</span>              :     const std::map&lt;Bus*, int&gt;&amp; busIndices)</span>
-<span id="L733"><span class="lineNum">     733</span>              : {</span>
-<span id="L734"><span class="lineNum">     734</span> <span class="tlaGNC">           9 :     auto it = node_collection.find(current_node);</span></span>
-<span id="L735"><span class="lineNum">     735</span> <span class="tlaGNC">           9 :     if (it == node_collection.end()) return;  // No elements connected to this bus</span></span>
-<span id="L736"><span class="lineNum">     736</span>              : </span>
-<span id="L737"><span class="lineNum">     737</span> <span class="tlaGNC">           9 :     const std::vector&lt;Element*&gt;&amp; connected_elements = it-&gt;second;</span></span>
-<span id="L738"><span class="lineNum">     738</span>              : </span>
-<span id="L739"><span class="lineNum">     739</span> <span class="tlaGNC">          31 :     for (Element* element : connected_elements) {</span></span>
-<span id="L740"><span class="lineNum">     740</span> <span class="tlaGNC">          22 :         Bus* other_node = element-&gt;getOtherBus(current_node); // The bus on the other side of the element</span></span>
-<span id="L741"><span class="lineNum">     741</span> <span class="tlaGNC">          22 :         if (!other_node) continue;</span></span>
+<span id="L684"><span class="lineNum">     684</span> <span class="tlaGNC">           4 :     for (Bus* node : nodes) {</span></span>
+<span id="L685"><span class="lineNum">     685</span> <span class="tlaGNC">           3 :         traverseForLoops(node, node, nodes, loop_collection, node_collection, nullptr, busIndices);</span></span>
+<span id="L686"><span class="lineNum">     686</span>              :     }</span>
+<span id="L687"><span class="lineNum">     687</span>              : </span>
+<span id="L688"><span class="lineNum">     688</span> <span class="tlaGNC">           1 :     return loop_collection;</span></span>
+<span id="L689"><span class="lineNum">     689</span> <span class="tlaGNC">           1 : }</span></span>
+<span id="L690"><span class="lineNum">     690</span>              : </span>
+<span id="L691"><span class="lineNum">     691</span>              : //builds the path (vector of elements) from the root to this node</span>
+<span id="L692"><span class="lineNum">     692</span> <span class="tlaUNC">           0 : std::vector&lt;Element*&gt; StateSpaceModel::Tree::getPath() const {</span></span>
+<span id="L693"><span class="lineNum">     693</span> <span class="tlaUNC">           0 :     std::vector&lt;Element*&gt; path;</span></span>
+<span id="L694"><span class="lineNum">     694</span> <span class="tlaUNC">           0 :     if (parent) path = parent-&gt;getPath();</span></span>
+<span id="L695"><span class="lineNum">     695</span> <span class="tlaUNC">           0 :     if (element) path.push_back(element);</span></span>
+<span id="L696"><span class="lineNum">     696</span> <span class="tlaUNC">           0 :     return path;</span></span>
+<span id="L697"><span class="lineNum">     697</span> <span class="tlaUNC">           0 : }</span></span>
+<span id="L698"><span class="lineNum">     698</span>              : </span>
+<span id="L699"><span class="lineNum">     699</span>              : // Checks if the given Bus* is already in the current branch</span>
+<span id="L700"><span class="lineNum">     700</span> <span class="tlaUNC">           0 : bool StateSpaceModel::Tree::containsNode(Bus* node) const {</span></span>
+<span id="L701"><span class="lineNum">     701</span> <span class="tlaUNC">           0 :     if (current_node == node) return true;</span></span>
+<span id="L702"><span class="lineNum">     702</span> <span class="tlaUNC">           0 :     if (parent) return parent-&gt;containsNode(node);</span></span>
+<span id="L703"><span class="lineNum">     703</span> <span class="tlaUNC">           0 :     return false;</span></span>
+<span id="L704"><span class="lineNum">     704</span> <span class="tlaUNC">           0 : }</span></span>
+<span id="L705"><span class="lineNum">     705</span>              : </span>
+<span id="L706"><span class="lineNum">     706</span> <span class="tlaUNC">           0 : std::string StateSpaceModel::Tree::toString() const {</span></span>
+<span id="L707"><span class="lineNum">     707</span> <span class="tlaUNC">           0 :     std::string str = &quot;Root: &quot; + (root ? root-&gt;getBusName() : &quot;null&quot;) +</span></span>
+<span id="L708"><span class="lineNum">     708</span> <span class="tlaUNC">           0 :         &quot;, Current: &quot; + (current_node ? current_node-&gt;getBusName() : &quot;null&quot;) +</span></span>
+<span id="L709"><span class="lineNum">     709</span> <span class="tlaUNC">           0 :         &quot;, Element: &quot; + (element ? element-&gt;getElementSymbol() : &quot;None&quot;) +</span></span>
+<span id="L710"><span class="lineNum">     710</span>              :         &quot;, Subelements: [&quot;;</span>
+<span id="L711"><span class="lineNum">     711</span>              : </span>
+<span id="L712"><span class="lineNum">     712</span> <span class="tlaUNC">           0 :     for (size_t i = 0; i &lt; subelements.size(); ++i) {</span></span>
+<span id="L713"><span class="lineNum">     713</span> <span class="tlaUNC">           0 :         str += subelements[i]-&gt;getElementSymbol();</span></span>
+<span id="L714"><span class="lineNum">     714</span> <span class="tlaUNC">           0 :         if (i != subelements.size() - 1) str += &quot;, &quot;;</span></span>
+<span id="L715"><span class="lineNum">     715</span> <span class="tlaUNC">           0 :     }</span></span>
+<span id="L716"><span class="lineNum">     716</span> <span class="tlaUNC">           0 :     str += &quot;]&quot;;</span></span>
+<span id="L717"><span class="lineNum">     717</span> <span class="tlaUNC">           0 :     return str;</span></span>
+<span id="L718"><span class="lineNum">     718</span> <span class="tlaUNC">           0 : }</span></span>
+<span id="L719"><span class="lineNum">     719</span>              : </span>
+<span id="L720"><span class="lineNum">     720</span>              : //Compares two loops (vectors of Element*) for strict order-based equality</span>
+<span id="L721"><span class="lineNum">     721</span> <span class="tlaGNC">           6 : bool equalLoops(const std::vector&lt;Element*&gt;&amp; a, const std::vector&lt;Element*&gt;&amp; b) {</span></span>
+<span id="L722"><span class="lineNum">     722</span> <span class="tlaGNC">           6 :     if (a.size() != b.size()) return false;</span></span>
+<span id="L723"><span class="lineNum">     723</span> <span class="tlaGNC">           2 :     for (size_t i = 0; i &lt; a.size(); ++i) {</span></span>
+<span id="L724"><span class="lineNum">     724</span> <span class="tlaGNC">           2 :         if (a[i] != b[i]) return false;</span></span>
+<span id="L725"><span class="lineNum">     725</span> <span class="tlaUNC">           0 :     }</span></span>
+<span id="L726"><span class="lineNum">     726</span> <span class="tlaUNC">           0 :     return true;</span></span>
+<span id="L727"><span class="lineNum">     727</span> <span class="tlaGNC">           6 : }</span></span>
+<span id="L728"><span class="lineNum">     728</span>              : </span>
+<span id="L729"><span class="lineNum">     729</span> <span class="tlaGNC">           9 : void StateSpaceModel::traverseForLoops(</span></span>
+<span id="L730"><span class="lineNum">     730</span>              :     Bus* current_node,</span>
+<span id="L731"><span class="lineNum">     731</span>              :     Bus* start_node,</span>
+<span id="L732"><span class="lineNum">     732</span>              :     const std::vector&lt;Bus*&gt;&amp; nodes,</span>
+<span id="L733"><span class="lineNum">     733</span>              :     std::vector&lt;std::vector&lt;Element*&gt;&gt;&amp; loop_collection,</span>
+<span id="L734"><span class="lineNum">     734</span>              :     const std::map&lt;Bus*, std::vector&lt;Element*&gt;&gt;&amp; node_collection,</span>
+<span id="L735"><span class="lineNum">     735</span>              :     std::shared_ptr&lt;Tree&gt; current_branch,</span>
+<span id="L736"><span class="lineNum">     736</span>              :     const std::map&lt;Bus*, int&gt;&amp; busIndices)</span>
+<span id="L737"><span class="lineNum">     737</span>              : {</span>
+<span id="L738"><span class="lineNum">     738</span> <span class="tlaGNC">           9 :     auto it = node_collection.find(current_node);</span></span>
+<span id="L739"><span class="lineNum">     739</span> <span class="tlaGNC">           9 :     if (it == node_collection.end()) return;  // No elements connected to this bus</span></span>
+<span id="L740"><span class="lineNum">     740</span>              : </span>
+<span id="L741"><span class="lineNum">     741</span> <span class="tlaGNC">           9 :     const std::vector&lt;Element*&gt;&amp; connected_elements = it-&gt;second;</span></span>
 <span id="L742"><span class="lineNum">     742</span>              : </span>
-<span id="L743"><span class="lineNum">     743</span> <span class="tlaGNC">          22 :         auto new_branch = std::make_shared&lt;Tree&gt;(element, current_node, start_node, current_branch);</span></span>
-<span id="L744"><span class="lineNum">     744</span>              : </span>
-<span id="L745"><span class="lineNum">     745</span> <span class="tlaGNC">          22 :         if (busIndices.at(other_node) &gt; busIndices.at(current_node)) {</span></span>
-<span id="L746"><span class="lineNum">     746</span> <span class="tlaGNC">           6 :             if (current_branch) current_branch-&gt;addPathElement(element);</span></span>
-<span id="L747"><span class="lineNum">     747</span> <span class="tlaGNC">           6 :             traverseForLoops(other_node, start_node, nodes, loop_collection, node_collection, new_branch, busIndices);</span></span>
-<span id="L748"><span class="lineNum">     748</span> <span class="tlaGNC">           6 :         }</span></span>
-<span id="L749"><span class="lineNum">     749</span> <span class="tlaGNC">          16 :         else if (other_node == start_node) {</span></span>
-<span id="L750"><span class="lineNum">     750</span> <span class="tlaGNC">           8 :             if (!current_branch || !current_branch-&gt;getElement() || element != current_branch-&gt;getElement()) {</span></span>
-<span id="L751"><span class="lineNum">     751</span>              : </span>
-<span id="L752"><span class="lineNum">     752</span> <span class="tlaGNC">           4 :                 std::shared_ptr&lt;Tree&gt; iter = new_branch;</span></span>
-<span id="L753"><span class="lineNum">     753</span> <span class="tlaGNC">           4 :                 std::vector&lt;Element*&gt; loop;</span></span>
-<span id="L754"><span class="lineNum">     754</span> <span class="tlaGNC">           4 :                 std::vector&lt;Bus*&gt; loop_nodes;</span></span>
-<span id="L755"><span class="lineNum">     755</span> <span class="tlaGNC">           4 :                 loop_nodes.push_back(start_node);</span></span>
-<span id="L756"><span class="lineNum">     756</span>              : </span>
-<span id="L757"><span class="lineNum">     757</span> <span class="tlaGNC">          14 :                 while (iter) {</span></span>
-<span id="L758"><span class="lineNum">     758</span> <span class="tlaGNC">          10 :                     Element* e = iter-&gt;getElement();</span></span>
-<span id="L759"><span class="lineNum">     759</span> <span class="tlaGNC">          10 :                     if (e) loop.push_back(e);</span></span>
-<span id="L760"><span class="lineNum">     760</span> <span class="tlaGNC">          10 :                     Bus* n = iter-&gt;getCurrentNode();</span></span>
-<span id="L761"><span class="lineNum">     761</span> <span class="tlaGNC">          10 :                     if (n) loop_nodes.push_back(n);</span></span>
-<span id="L762"><span class="lineNum">     762</span> <span class="tlaGNC">          10 :                     iter = iter-&gt;getParent();</span></span>
-<span id="L763"><span class="lineNum">     763</span>              :                 }</span>
-<span id="L764"><span class="lineNum">     764</span>              : </span>
-<span id="L765"><span class="lineNum">     765</span> <span class="tlaGNC">           4 :                 std::reverse(loop.begin(), loop.end());</span></span>
-<span id="L766"><span class="lineNum">     766</span> <span class="tlaGNC">           4 :                 std::reverse(loop_nodes.begin(), loop_nodes.end());</span></span>
-<span id="L767"><span class="lineNum">     767</span>              : </span>
-<span id="L768"><span class="lineNum">     768</span>              :                 // compare by ordered vector equality instead of set</span>
-<span id="L769"><span class="lineNum">     769</span> <span class="tlaGNC">           4 :                 bool duplicate = false;</span></span>
-<span id="L770"><span class="lineNum">     770</span> <span class="tlaGNC">          10 :                 for (const auto&amp; existing_loop : loop_collection) {</span></span>
-<span id="L771"><span class="lineNum">     771</span> <span class="tlaGNC">           6 :                     if (equalLoops(existing_loop, loop)) {</span></span>
-<span id="L772"><span class="lineNum">     772</span> <span class="tlaUNC">           0 :                         duplicate = true;</span></span>
-<span id="L773"><span class="lineNum">     773</span> <span class="tlaUNC">           0 :                         break;</span></span>
-<span id="L774"><span class="lineNum">     774</span>              :                     }</span>
-<span id="L775"><span class="lineNum">     775</span>              :                 }</span>
-<span id="L776"><span class="lineNum">     776</span>              : </span>
-<span id="L777"><span class="lineNum">     777</span> <span class="tlaGNC">           4 :                 if (!duplicate) {</span></span>
-<span id="L778"><span class="lineNum">     778</span> <span class="tlaGNC">           4 :                     loop_collection.push_back(loop);</span></span>
-<span id="L779"><span class="lineNum">     779</span> <span class="tlaGNC">           4 :                 }</span></span>
-<span id="L780"><span class="lineNum">     780</span>              :                 continue;</span>
-<span id="L781"><span class="lineNum">     781</span> <span class="tlaGNC">           4 :             }</span></span>
-<span id="L782"><span class="lineNum">     782</span> <span class="tlaGNC">           4 :         }</span></span>
-<span id="L783"><span class="lineNum">     783</span>              : </span>
-<span id="L784"><span class="lineNum">     784</span> <span class="tlaGNC">          22 :     }</span></span>
-<span id="L785"><span class="lineNum">     785</span> <span class="tlaGNC">           9 : }</span></span>
+<span id="L743"><span class="lineNum">     743</span> <span class="tlaGNC">          31 :     for (Element* element : connected_elements) {</span></span>
+<span id="L744"><span class="lineNum">     744</span> <span class="tlaGNC">          22 :         Bus* other_node = element-&gt;getOtherBus(current_node); // The bus on the other side of the element</span></span>
+<span id="L745"><span class="lineNum">     745</span> <span class="tlaGNC">          22 :         if (!other_node) continue;</span></span>
+<span id="L746"><span class="lineNum">     746</span>              : </span>
+<span id="L747"><span class="lineNum">     747</span> <span class="tlaGNC">          22 :         auto new_branch = std::make_shared&lt;Tree&gt;(element, current_node, start_node, current_branch);</span></span>
+<span id="L748"><span class="lineNum">     748</span>              : </span>
+<span id="L749"><span class="lineNum">     749</span> <span class="tlaGNC">          22 :         if (busIndices.at(other_node) &gt; busIndices.at(current_node)) {</span></span>
+<span id="L750"><span class="lineNum">     750</span> <span class="tlaGNC">           6 :             if (current_branch) current_branch-&gt;addPathElement(element);</span></span>
+<span id="L751"><span class="lineNum">     751</span> <span class="tlaGNC">           6 :             traverseForLoops(other_node, start_node, nodes, loop_collection, node_collection, new_branch, busIndices);</span></span>
+<span id="L752"><span class="lineNum">     752</span> <span class="tlaGNC">           6 :         }</span></span>
+<span id="L753"><span class="lineNum">     753</span> <span class="tlaGNC">          16 :         else if (other_node == start_node) {</span></span>
+<span id="L754"><span class="lineNum">     754</span> <span class="tlaGNC">           8 :             if (!current_branch || !current_branch-&gt;getElement() || element != current_branch-&gt;getElement()) {</span></span>
+<span id="L755"><span class="lineNum">     755</span>              : </span>
+<span id="L756"><span class="lineNum">     756</span> <span class="tlaGNC">           4 :                 std::shared_ptr&lt;Tree&gt; iter = new_branch;</span></span>
+<span id="L757"><span class="lineNum">     757</span> <span class="tlaGNC">           4 :                 std::vector&lt;Element*&gt; loop;</span></span>
+<span id="L758"><span class="lineNum">     758</span> <span class="tlaGNC">           4 :                 std::vector&lt;Bus*&gt; loop_nodes;</span></span>
+<span id="L759"><span class="lineNum">     759</span> <span class="tlaGNC">           4 :                 loop_nodes.push_back(start_node);</span></span>
+<span id="L760"><span class="lineNum">     760</span>              : </span>
+<span id="L761"><span class="lineNum">     761</span> <span class="tlaGNC">          14 :                 while (iter) {</span></span>
+<span id="L762"><span class="lineNum">     762</span> <span class="tlaGNC">          10 :                     Element* e = iter-&gt;getElement();</span></span>
+<span id="L763"><span class="lineNum">     763</span> <span class="tlaGNC">          10 :                     if (e) loop.push_back(e);</span></span>
+<span id="L764"><span class="lineNum">     764</span> <span class="tlaGNC">          10 :                     Bus* n = iter-&gt;getCurrentNode();</span></span>
+<span id="L765"><span class="lineNum">     765</span> <span class="tlaGNC">          10 :                     if (n) loop_nodes.push_back(n);</span></span>
+<span id="L766"><span class="lineNum">     766</span> <span class="tlaGNC">          10 :                     iter = iter-&gt;getParent();</span></span>
+<span id="L767"><span class="lineNum">     767</span>              :                 }</span>
+<span id="L768"><span class="lineNum">     768</span>              : </span>
+<span id="L769"><span class="lineNum">     769</span> <span class="tlaGNC">           4 :                 std::reverse(loop.begin(), loop.end());</span></span>
+<span id="L770"><span class="lineNum">     770</span> <span class="tlaGNC">           4 :                 std::reverse(loop_nodes.begin(), loop_nodes.end());</span></span>
+<span id="L771"><span class="lineNum">     771</span>              : </span>
+<span id="L772"><span class="lineNum">     772</span>              :                 // compare by ordered vector equality instead of set</span>
+<span id="L773"><span class="lineNum">     773</span> <span class="tlaGNC">           4 :                 bool duplicate = false;</span></span>
+<span id="L774"><span class="lineNum">     774</span> <span class="tlaGNC">          10 :                 for (const auto&amp; existing_loop : loop_collection) {</span></span>
+<span id="L775"><span class="lineNum">     775</span> <span class="tlaGNC">           6 :                     if (equalLoops(existing_loop, loop)) {</span></span>
+<span id="L776"><span class="lineNum">     776</span> <span class="tlaUNC">           0 :                         duplicate = true;</span></span>
+<span id="L777"><span class="lineNum">     777</span> <span class="tlaUNC">           0 :                         break;</span></span>
+<span id="L778"><span class="lineNum">     778</span>              :                     }</span>
+<span id="L779"><span class="lineNum">     779</span>              :                 }</span>
+<span id="L780"><span class="lineNum">     780</span>              : </span>
+<span id="L781"><span class="lineNum">     781</span> <span class="tlaGNC">           4 :                 if (!duplicate) {</span></span>
+<span id="L782"><span class="lineNum">     782</span> <span class="tlaGNC">           4 :                     loop_collection.push_back(loop);</span></span>
+<span id="L783"><span class="lineNum">     783</span> <span class="tlaGNC">           4 :                 }</span></span>
+<span id="L784"><span class="lineNum">     784</span>              :                 continue;</span>
+<span id="L785"><span class="lineNum">     785</span> <span class="tlaGNC">           4 :             }</span></span>
+<span id="L786"><span class="lineNum">     786</span> <span class="tlaGNC">           4 :         }</span></span>
+<span id="L787"><span class="lineNum">     787</span>              : </span>
+<span id="L788"><span class="lineNum">     788</span> <span class="tlaGNC">          22 :     }</span></span>
+<span id="L789"><span class="lineNum">     789</span> <span class="tlaGNC">           9 : }</span></span>
         </pre>
               </td>
             </tr>
@@ -853,7 +857,7 @@
 
           <table width="100%" border=0 cellspacing=0 cellpadding=0>
             <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
-            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.5-0</a></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-0</a></td></tr>
           </table>
           <br>
 

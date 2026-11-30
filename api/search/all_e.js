@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['n_0',['n',['../structKINSOLUserData.html#a2ea93edc03ab7af6e1b94d16189c12d5',1,'KINSOLUserData']]],
+  ['n_0',['n',['../structPVarrayParameters.html#a560c3f5fd49657321ce7f839332c6092',1,'PVarrayParameters::n'],['../structKINSOLUserData.html#a2ea93edc03ab7af6e1b94d16189c12d5',1,'KINSOLUserData::n']]],
   ['n_5fcertified_1',['n_certified',['../structOperatingRegionResult.html#a98e8f3eab19d0369020084b34ce219db',1,'OperatingRegionResult']]],
   ['n_5fp_2',['n_P',['../structOperatingRegionGrid.html#ada9accc9bb041bee9b5c31fa6de63a03',1,'OperatingRegionGrid::n_P'],['../structGfmTuningBounds.html#aeecbe2a814bb5e757b5e726f75ef8e87',1,'GfmTuningBounds::n_P']]],
   ['n_5fpoints_3',['n_points',['../structCertificateSpec.html#a98796be1df907684dd0270e891062978',1,'CertificateSpec']]],
@@ -23,15 +23,18 @@ var searchData=
   ['note_20',['note',['../structOperatingRegionSample.html#a1aef036764a73eda1051969dbdb538e8',1,'OperatingRegionSample']]],
   ['notes_21',['notes',['../structPnPDeviceRecord.html#a4122df391109a8c5be1bf6244335bfa2',1,'PnPDeviceRecord']]],
   ['noutputs_22',['nOutputs',['../structDSSState.html#a3c8a55a3e3b0c77d9581fea2d7567d37',1,'DSSState']]],
-  ['nr_23',['nr',['../structDwShellCertificate.html#ad8b35af99004449543c9d14ac32d2616',1,'DwShellCertificate']]],
-  ['nr_5fphase_5fdeg_24',['nr_phase_deg',['../structCertificateSweep.html#a3cc47ff938dd829d7788b0385bbe4930',1,'CertificateSweep']]],
-  ['nr_5ftheta_25',['nr_theta',['../structCertificateSpec.html#aa62d36a80d434482d5f2b87f576968bf',1,'CertificateSpec']]],
-  ['nr_5fzero_5fmargin_26',['nr_zero_margin',['../structCertificateSweep.html#a3f9350837364631efc346fe6f7e83614',1,'CertificateSweep']]],
-  ['nstates_27',['nStates',['../structDSSState.html#a9958331afddcf43c6ea8ca16a3295389',1,'DSSState']]],
-  ['nswitches_28',['nSwitches',['../structDSSState.html#a1826ea9f42742e49cc15b29e4553cf8c',1,'DSSState']]],
-  ['numericalrangeboundary_29',['numericalRangeBoundary',['../Geometric__certificates_8cpp.html#aea348f2f1d58f8dfbb38f13b348d5f84',1,'numericalRangeBoundary(const Eigen::MatrixXcd &amp;A, int n_theta):&#160;Geometric_certificates.cpp'],['../Geometric__certificates_8h.html#a54cca04502ee77dbf7c32b606459b8cd',1,'numericalRangeBoundary(const Eigen::MatrixXcd &amp;A, int n_theta=180):&#160;Geometric_certificates.cpp']]],
-  ['numericalrangecertificate_30',['NumericalRangeCertificate',['../structNumericalRangeCertificate.html',1,'']]],
-  ['nv2eigen_31',['nv2eigen',['../Differential__equations_8cpp.html#a2153494c2a1f77423f6942264ea08d9e',1,'Differential_equations.cpp']]],
-  ['nyquist_5fplot_5fimplot_32',['nyquist_plot_implot',['../Visualization_8cpp.html#a949c13c101f64f6d8afff8ce89a525f7',1,'nyquist_plot_implot(const std::vector&lt; std::vector&lt; std::complex&lt; double &gt; &gt; &gt; &amp;H_data, const std::vector&lt; std::string &gt; &amp;labels, const std::string &amp;title):&#160;Visualization.cpp'],['../Visualization_8h.html#a949c13c101f64f6d8afff8ce89a525f7',1,'nyquist_plot_implot(const std::vector&lt; std::vector&lt; std::complex&lt; double &gt; &gt; &gt; &amp;H_data, const std::vector&lt; std::string &gt; &amp;labels, const std::string &amp;title):&#160;Visualization.cpp']]],
-  ['nyquistplottf_33',['nyquistplotTF',['../classStabilityEstimate.html#a50ef603d61ec6564705f4b16f7a5e8e7',1,'StabilityEstimate']]]
+  ['np_23',['Np',['../structPVarrayParameters.html#af261d881894d54176a15b7a976b20f61',1,'PVarrayParameters']]],
+  ['nr_24',['nr',['../structDwShellCertificate.html#ad8b35af99004449543c9d14ac32d2616',1,'DwShellCertificate']]],
+  ['nr_5fphase_5fdeg_25',['nr_phase_deg',['../structCertificateSweep.html#a3cc47ff938dd829d7788b0385bbe4930',1,'CertificateSweep']]],
+  ['nr_5ftheta_26',['nr_theta',['../structCertificateSpec.html#aa62d36a80d434482d5f2b87f576968bf',1,'CertificateSpec']]],
+  ['nr_5fzero_5fmargin_27',['nr_zero_margin',['../structCertificateSweep.html#a3f9350837364631efc346fe6f7e83614',1,'CertificateSweep']]],
+  ['ns_28',['Ns',['../structPVarrayParameters.html#a8153a0ad9ef3ab1af5b1bcf24b190d61',1,'PVarrayParameters']]],
+  ['nstates_29',['nStates',['../structDSSState.html#a9958331afddcf43c6ea8ca16a3295389',1,'DSSState']]],
+  ['nswitches_30',['nSwitches',['../structDSSState.html#a1826ea9f42742e49cc15b29e4553cf8c',1,'DSSState']]],
+  ['numberofstates_31',['numberOfStates',['../classPVgeneric.html#aecb3efd4164cd684b5da081b8d40bf15',1,'PVgeneric']]],
+  ['numericalrangeboundary_32',['numericalRangeBoundary',['../Geometric__certificates_8cpp.html#aea348f2f1d58f8dfbb38f13b348d5f84',1,'numericalRangeBoundary(const Eigen::MatrixXcd &amp;A, int n_theta):&#160;Geometric_certificates.cpp'],['../Geometric__certificates_8h.html#a54cca04502ee77dbf7c32b606459b8cd',1,'numericalRangeBoundary(const Eigen::MatrixXcd &amp;A, int n_theta=180):&#160;Geometric_certificates.cpp']]],
+  ['numericalrangecertificate_33',['NumericalRangeCertificate',['../structNumericalRangeCertificate.html',1,'']]],
+  ['nv2eigen_34',['nv2eigen',['../Differential__equations_8cpp.html#a2153494c2a1f77423f6942264ea08d9e',1,'Differential_equations.cpp']]],
+  ['nyquist_5fplot_5fimplot_35',['nyquist_plot_implot',['../Visualization_8cpp.html#a949c13c101f64f6d8afff8ce89a525f7',1,'nyquist_plot_implot(const std::vector&lt; std::vector&lt; std::complex&lt; double &gt; &gt; &gt; &amp;H_data, const std::vector&lt; std::string &gt; &amp;labels, const std::string &amp;title):&#160;Visualization.cpp'],['../Visualization_8h.html#a949c13c101f64f6d8afff8ce89a525f7',1,'nyquist_plot_implot(const std::vector&lt; std::vector&lt; std::complex&lt; double &gt; &gt; &gt; &amp;H_data, const std::vector&lt; std::string &gt; &amp;labels, const std::string &amp;title):&#160;Visualization.cpp']]],
+  ['nyquistplottf_36',['nyquistplotTF',['../classStabilityEstimate.html#a50ef603d61ec6564705f4b16f7a5e8e7',1,'StabilityEstimate']]]
 ];
