@@ -1,9 +1,11 @@
 var Stability__certificate_8cpp =
 [
+    [ "deviceOpenLoopRhpPoles", "Stability__certificate_8cpp.html#aaaa96d92faa1a98ed41f3cf8cda095a0", null ],
     [ "dwHermitianMargin", "Stability__certificate_8cpp.html#a791ed24fea807cc228debbb18922e9af", null ],
     [ "elementAdmittance", "Stability__certificate_8cpp.html#ae4a54aa2c6cf8af997fa70c43888f42c", null ],
     [ "extractAcDqBlock", "Stability__certificate_8cpp.html#a60724f9c87f91cdb9532213ba6c1ccc5", null ],
     [ "finalizeCertificateSweep", "Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069", null ],
+    [ "loadConventionAdmittance", "Stability__certificate_8cpp.html#a7a42d106bffa2797e37b8f4c02b537d1", null ],
     [ "maxEigenPhaseDeg", "Stability__certificate_8cpp.html#a071c2a378f44f5d3ee528d75e83f9141", null ],
     [ "passivityIndex", "Stability__certificate_8cpp.html#a896b79a06c4e87a742403db3eecfdf14", null ],
     [ "plot_certificate_dw_shell", "Stability__certificate_8cpp.html#a1864124ceb31aeb3c3eb269301d70973", null ],

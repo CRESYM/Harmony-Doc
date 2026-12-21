@@ -102,13 +102,17 @@ Collaboration diagram for CertificateSweep:</div>
 <div class="dyncontent">
 <div class="center"><img src="structCertificateSweep__coll__graph.png" border="0" usemap="#aCertificateSweep_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="aCertificateSweep_coll__map" id="aCertificateSweep_coll__map">
-<area shape="rect" title="Frequency&#45;domain certificate sweep for one device (or one H)." alt="" coords="22,531,153,558"/>
-<area shape="rect" title=" " alt="" coords="5,207,170,234"/>
-<area shape="poly" title=" " alt="" coords="90,249,90,530,85,530,85,250"/>
-<area shape="rect" title=" " alt="" coords="23,106,152,134"/>
-<area shape="poly" title=" " alt="" coords="88,147,90,206,85,206,87,152"/>
+<area shape="rect" title="Frequency&#45;domain certificate sweep for one device (or one H)." alt="" coords="102,548,233,575"/>
+<area shape="rect" title=" " alt="" coords="5,224,170,251"/>
+<area shape="poly" title=" " alt="" coords="78,269,69,318,61,385,61,421,65,456,75,491,91,522,103,535,120,547,115,547,100,539,86,525,70,492,60,457,56,421,56,384,64,317,79,263"/>
+<area shape="rect" title=" " alt="" coords="23,114,152,142"/>
+<area shape="poly" title=" " alt="" coords="88,155,90,223,85,223,87,160"/>
 <area shape="rect" title=" " alt="" coords="68,5,107,33"/>
-<area shape="poly" title=" " alt="" coords="88,46,90,106,85,105,87,51"/>
+<area shape="poly" title=" " alt="" coords="88,46,90,114,85,114,87,51"/>
+<area shape="rect" title=" " alt="" coords="206,224,292,251"/>
+<area shape="poly" title=" " alt="" coords="254,265,260,318,260,385,249,457,238,492,222,525,210,539,196,550,193,545,207,535,217,522,233,490,244,456,254,384,255,318,252,269"/>
+<area shape="rect" title=" " alt="" coords="180,106,318,151"/>
+<area shape="poly" title=" " alt="" coords="250,164,251,224,246,223,248,169"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -152,6 +156,16 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a7c66ff8a91aa279170655e8d68f292e4" id="r_a7c66ff8a91aa279170655e8d68f292e4"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c66ff8a91aa279170655e8d68f292e4">phase_limit_deg</a> = 90.0</td></tr>
 <tr class="memitem:a76851fb6c4bac9616132b41c2f3fa63e" id="r_a76851fb6c4bac9616132b41c2f3fa63e"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76851fb6c4bac9616132b41c2f3fa63e">shift_delta</a> = 0.0</td></tr>
 <tr class="memitem:a71df46fe7f0706b58558d73fc42d31cb" id="r_a71df46fe7f0706b58558d73fc42d31cb"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71df46fe7f0706b58558d73fc42d31cb">gain_limit</a> = 1.0</td></tr>
+<tr class="memitem:a34993249e7ca4d7a12ed7bada35018fd" id="r_a34993249e7ca4d7a12ed7bada35018fd"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34993249e7ca4d7a12ed7bada35018fd">n_refined</a> = 0</td></tr>
+<tr class="memdesc:a34993249e7ca4d7a12ed7bada35018fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Worst values above include the points of the adaptive refinement between grid points (device sweep), so they can be below/above every entry of the per-point vectors.  <br /></td></tr>
+<tr class="memitem:a07c87b2fe8ae8d4cb1e7d4d13eb58b6c" id="r_a07c87b2fe8ae8d4cb1e7d4d13eb58b6c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07c87b2fe8ae8d4cb1e7d4d13eb58b6c">n_nonfinite</a> = 0</td></tr>
+<tr class="memdesc:a07c87b2fe8ae8d4cb1e7d4d13eb58b6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">grid/refinement points with a non-finite matrix (counted as failing)  <br /></td></tr>
+<tr class="memitem:a7be22ee61a93b11883b79cf185b75c5b" id="r_a7be22ee61a93b11883b79cf185b75c5b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7be22ee61a93b11883b79cf185b75c5b">open_loop_rhp_poles</a> = -1</td></tr>
+<tr class="memdesc:a7be22ee61a93b11883b79cf185b75c5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">RHP eigenvalues of the device state matrix (-1: no state matrix).  <br /></td></tr>
+<tr class="memitem:a20a8c2dfd7e69de9461bb7a49ef7a490" id="r_a20a8c2dfd7e69de9461bb7a49ef7a490"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20a8c2dfd7e69de9461bb7a49ef7a490">max_gain_seen</a> = 0.0</td></tr>
+<tr class="memdesc:a20a8c2dfd7e69de9461bb7a49ef7a490"><td class="mdescLeft">&#160;</td><td class="mdescRight">max σ_max over the sweep, scale for the relative tolerances  <br /></td></tr>
+<tr class="memitem:a4a8d38fdafa7a8edb21317a3a78d8522" id="r_a4a8d38fdafa7a8edb21317a3a78d8522"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a8d38fdafa7a8edb21317a3a78d8522">note</a></td></tr>
+<tr class="memdesc:a4a8d38fdafa7a8edb21317a3a78d8522"><td class="mdescLeft">&#160;</td><td class="mdescRight">why a check failed beyond the metrics (non-finite, RHP poles)  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Frequency-domain certificate sweep for one device (or one H). </p>
@@ -186,7 +200,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a70152149b7758c3d42ecb6a13e03c12d">plot_certificate_gate()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a2b5b17a8787c8fce7b0cf154c498f110">plot_certificate_local_vs_system()</a>, <a class="el" href="Stability__certificate_8cpp.html#af55843332344694685f201f86c54ace6">plot_certificate_passivity()</a>, <a class="el" href="Stability__certificate_8cpp.html#a7169c5e7b1e9b0af30b2964a82dc9526">plot_certificate_phase()</a>, <a class="el" href="Stability__certificate_8cpp.html#aeca49190e97fbcf2ffd856b775431d54">plot_certificate_tuning_compare()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a25192baaed698b0951e9f194bc4a7f6c">writeCertificateSweepCsv()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a70152149b7758c3d42ecb6a13e03c12d">plot_certificate_gate()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a2b5b17a8787c8fce7b0cf154c498f110">plot_certificate_local_vs_system()</a>, <a class="el" href="Stability__certificate_8cpp.html#af55843332344694685f201f86c54ace6">plot_certificate_passivity()</a>, <a class="el" href="Stability__certificate_8cpp.html#a7169c5e7b1e9b0af30b2964a82dc9526">plot_certificate_phase()</a>, <a class="el" href="Stability__certificate_8cpp.html#aeca49190e97fbcf2ffd856b775431d54">plot_certificate_tuning_compare()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a25192baaed698b0951e9f194bc4a7f6c">writeCertificateSweepCsv()</a>.</p>
 
 </div>
 </div>
@@ -203,6 +217,24 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">Referenced by <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>.</p>
+
+</div>
+</div>
+<a id="a20a8c2dfd7e69de9461bb7a49ef7a490" name="a20a8c2dfd7e69de9461bb7a49ef7a490"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20a8c2dfd7e69de9461bb7a49ef7a490">&#9670;&#160;</a></span>max_gain_seen</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double CertificateSweep::max_gain_seen = 0.0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>max σ_max over the sweep, scale for the relative tolerances </p>
+
+<p class="reference">Referenced by <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>.</p>
 
 </div>
 </div>
@@ -242,6 +274,61 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a07c87b2fe8ae8d4cb1e7d4d13eb58b6c" name="a07c87b2fe8ae8d4cb1e7d4d13eb58b6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07c87b2fe8ae8d4cb1e7d4d13eb58b6c">&#9670;&#160;</a></span>n_nonfinite</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int CertificateSweep::n_nonfinite = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>grid/refinement points with a non-finite matrix (counted as failing) </p>
+
+<p class="reference">Referenced by <a class="el" href="Local__vs__system_8cpp.html#a85d6f09aa14f633629d52da27a7cc6f2">compareLocalVsSystem()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+
+</div>
+</div>
+<a id="a34993249e7ca4d7a12ed7bada35018fd" name="a34993249e7ca4d7a12ed7bada35018fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34993249e7ca4d7a12ed7bada35018fd">&#9670;&#160;</a></span>n_refined</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int CertificateSweep::n_refined = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Worst values above include the points of the adaptive refinement between grid points (device sweep), so they can be below/above every entry of the per-point vectors. </p>
+<p>extra evaluations of the refinement </p>
+
+<p class="reference">Referenced by <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
+
+</div>
+</div>
+<a id="a4a8d38fdafa7a8edb21317a3a78d8522" name="a4a8d38fdafa7a8edb21317a3a78d8522"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a8d38fdafa7a8edb21317a3a78d8522">&#9670;&#160;</a></span>note</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string CertificateSweep::note</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>why a check failed beyond the metrics (non-finite, RHP poles) </p>
+
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
+
+</div>
+</div>
 <a id="a3cc47ff938dd829d7788b0385bbe4930" name="a3cc47ff938dd829d7788b0385bbe4930"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3cc47ff938dd829d7788b0385bbe4930">&#9670;&#160;</a></span>nr_phase_deg</h2>
 
@@ -278,6 +365,24 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a7be22ee61a93b11883b79cf185b75c5b" name="a7be22ee61a93b11883b79cf185b75c5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7be22ee61a93b11883b79cf185b75c5b">&#9670;&#160;</a></span>open_loop_rhp_poles</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int CertificateSweep::open_loop_rhp_poles = -1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>RHP eigenvalues of the device state matrix (-1: no state matrix). </p>
+
+<p class="reference">Referenced by <a class="el" href="Local__vs__system_8cpp.html#a85d6f09aa14f633629d52da27a7cc6f2">compareLocalVsSystem()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+
+</div>
+</div>
 <a id="a27320f9b67174dfcf84874827c9550d6" name="a27320f9b67174dfcf84874827c9550d6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a27320f9b67174dfcf84874827c9550d6">&#9670;&#160;</a></span>pass_dw</h2>
 
@@ -290,7 +395,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -306,7 +411,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -322,7 +427,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -338,7 +443,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Local__vs__system_8cpp.html#a85d6f09aa14f633629d52da27a7cc6f2">compareLocalVsSystem()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a70152149b7758c3d42ecb6a13e03c12d">plot_certificate_gate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a2b5b17a8787c8fce7b0cf154c498f110">plot_certificate_local_vs_system()</a>, <a class="el" href="Stability__certificate_8cpp.html#af55843332344694685f201f86c54ace6">plot_certificate_passivity()</a>, <a class="el" href="Stability__certificate_8cpp.html#aeca49190e97fbcf2ffd856b775431d54">plot_certificate_tuning_compare()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Local__vs__system_8cpp.html#a85d6f09aa14f633629d52da27a7cc6f2">compareLocalVsSystem()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a70152149b7758c3d42ecb6a13e03c12d">plot_certificate_gate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a2b5b17a8787c8fce7b0cf154c498f110">plot_certificate_local_vs_system()</a>, <a class="el" href="Stability__certificate_8cpp.html#af55843332344694685f201f86c54ace6">plot_certificate_passivity()</a>, <a class="el" href="Stability__certificate_8cpp.html#aeca49190e97fbcf2ffd856b775431d54">plot_certificate_tuning_compare()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -354,7 +459,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Local__vs__system_8cpp.html#a85d6f09aa14f633629d52da27a7cc6f2">compareLocalVsSystem()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a70152149b7758c3d42ecb6a13e03c12d">plot_certificate_gate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a7169c5e7b1e9b0af30b2964a82dc9526">plot_certificate_phase()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a70152149b7758c3d42ecb6a13e03c12d">plot_certificate_gate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a7169c5e7b1e9b0af30b2964a82dc9526">plot_certificate_phase()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -370,7 +475,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -386,7 +491,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -402,7 +507,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a6fd984aad752eaf63236b256411246dd">sweepPassesSpec()</a>.</p>
 
 </div>
 </div>
@@ -522,6 +627,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p class="reference">Referenced by <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
+
 </div>
 </div>
 <a id="a144c1fd28f5345a8c6388f08ff6a20fd" name="a144c1fd28f5345a8c6388f08ff6a20fd"></a>
@@ -536,7 +643,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, and <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
 
 </div>
 </div>
@@ -552,7 +659,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, and <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
 
 </div>
 </div>
@@ -568,7 +675,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Local__vs__system_8cpp.html#a85d6f09aa14f633629d52da27a7cc6f2">compareLocalVsSystem()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#af55843332344694685f201f86c54ace6">plot_certificate_passivity()</a>, <a class="el" href="Stability__certificate_8cpp.html#aeca49190e97fbcf2ffd856b775431d54">plot_certificate_tuning_compare()</a>, <a class="el" href="Tuning__assistant_8cpp.html#a2221ea554d5cae75e324206958448f76">reportGfmTuning()</a>, and <a class="el" href="Tuning__assistant_8cpp.html#a870f2215acf507605f2ef791d3cefd7e">tuneGfmDroops()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Local__vs__system_8cpp.html#a85d6f09aa14f633629d52da27a7cc6f2">compareLocalVsSystem()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#af55843332344694685f201f86c54ace6">plot_certificate_passivity()</a>, <a class="el" href="Stability__certificate_8cpp.html#aeca49190e97fbcf2ffd856b775431d54">plot_certificate_tuning_compare()</a>, <a class="el" href="Tuning__assistant_8cpp.html#a2221ea554d5cae75e324206958448f76">reportGfmTuning()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Tuning__assistant_8cpp.html#a870f2215acf507605f2ef791d3cefd7e">tuneGfmDroops()</a>.</p>
 
 </div>
 </div>
@@ -584,7 +691,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a7169c5e7b1e9b0af30b2964a82dc9526">plot_certificate_phase()</a>, and <a class="el" href="Tuning__assistant_8cpp.html#a870f2215acf507605f2ef791d3cefd7e">tuneGfmDroops()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#a7169c5e7b1e9b0af30b2964a82dc9526">plot_certificate_phase()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="Tuning__assistant_8cpp.html#a870f2215acf507605f2ef791d3cefd7e">tuneGfmDroops()</a>.</p>
 
 </div>
 </div>
@@ -600,7 +707,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, and <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPnPCertificateLibrary.html#a540dd826bad4346b06b9267bf9c1e167">PnPCertificateLibrary::addFromGate()</a>, <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
 
 </div>
 </div>
@@ -632,7 +739,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, and <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device__gate_8cpp.html#a398da10f988298307b0502700c5e1b89">evaluateDeviceGate()</a>, <a class="el" href="Stability__certificate_8cpp.html#a5dfd2af6318c5db4b18230bd0d6ed069">finalizeCertificateSweep()</a>, <a class="el" href="Stability__certificate_8cpp.html#ad15fa63c0e96bb7664e31a100b0ea2b8">plot_certificate_geometric_sweep()</a>, and <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
 
 </div>
 </div>

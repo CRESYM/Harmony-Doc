@@ -92,33 +92,35 @@ $(function(){initNavTree('Admittance_8h_source.html','',''); });
   <div class="headertitle"><div class="title">Admittance.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="Admittance_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef _ADMITTANCE_H_</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define _ADMITTANCE_H_</span></div>
+<a href="Admittance_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef HARMONY_ELEMENTS_IMPEDANCE_ADMITTANCE_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define HARMONY_ELEMENTS_IMPEDANCE_ADMITTANCE_H</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span></div>
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="Impedance__base_8h.html">Impedance_base.h</a>&quot;</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
 <div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classAdmittance.html">   20</a></span><span class="keyword">class </span><a class="code hl_function" href="classAdmittance.html#a138e830b9e3766db879767ebbe07c5b1">Admittance</a> : <span class="keyword">public</span> <a class="code hl_function" href="classImpedance__base.html#ae3c704e4c56c33394f1170e6f5122cf2">Impedance_base</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classAdmittance.html">   20</a></span><span class="keyword">class </span><a class="code hl_function" href="classAdmittance.html#a138e830b9e3766db879767ebbe07c5b1">Admittance</a> : <span class="keyword">public</span> <a class="code hl_function" href="classImpedance__base.html#a8b736f01602f3dd66b8b68bd56f2dc20">Impedance_base</a> {</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_function" href="classAdmittance.html#a138e830b9e3766db879767ebbe07c5b1">Admittance</a>(<span class="keyword">const</span> std::string&amp; symbol, <span class="keyword">const</span> std::string&amp; location, <span class="keywordtype">int</span> pins, DenseMatrix values);</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="comment">// Destructor to handle clean-up tasks</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_function" href="classAdmittance.html#ac205056ab02a971f1c14652d7e2c0d11">~Admittance</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="comment">// No additional private members; behavior is inherited from Element</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="comment">//DenseMatrix Y_matrix; // Admittance matrix</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>};</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classAdmittance.html#a84529a3dfafd19b8fec0df3a413701ef">   23</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classAdmittance.html#a84529a3dfafd19b8fec0df3a413701ef">hasTimeDomainModel</a>()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_function" href="classAdmittance.html#a138e830b9e3766db879767ebbe07c5b1">Admittance</a>(<span class="keyword">const</span> std::string&amp; symbol, <span class="keyword">const</span> std::string&amp; location, <span class="keywordtype">int</span> pins, DenseMatrix values);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="comment">// Destructor to handle clean-up tasks</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_function" href="classAdmittance.html#ac205056ab02a971f1c14652d7e2c0d11">~Admittance</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="comment">// No additional private members; behavior is inherited from Element</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="comment">//DenseMatrix Y_matrix; // Admittance matrix</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>};</div>
 </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#endif </span><span class="comment">// _ADMITTANCE_H_</span></div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#endif </span><span class="comment">// HARMONY_ELEMENTS_IMPEDANCE_ADMITTANCE_H</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
 <div class="ttc" id="aImpedance__base_8h_html"><div class="ttname"><a href="Impedance__base_8h.html">Impedance_base.h</a></div><div class="ttdoc">Base class for passive impedance-type network elements.</div></div>
-<div class="ttc" id="aclassAdmittance_html_a138e830b9e3766db879767ebbe07c5b1"><div class="ttname"><a href="classAdmittance.html#a138e830b9e3766db879767ebbe07c5b1">Admittance::Admittance</a></div><div class="ttdeci">Admittance(const std::string &amp;symbol, const std::string &amp;location, int pins, DenseMatrix values)</div><div class="ttdoc">Construct an admittance element from a dense value matrix.</div><div class="ttdef"><b>Definition</b> Admittance.cpp:17</div></div>
-<div class="ttc" id="aclassAdmittance_html_ac205056ab02a971f1c14652d7e2c0d11"><div class="ttname"><a href="classAdmittance.html#ac205056ab02a971f1c14652d7e2c0d11">Admittance::~Admittance</a></div><div class="ttdeci">~Admittance() override</div><div class="ttdef"><b>Definition</b> Admittance.cpp:57</div></div>
-<div class="ttc" id="aclassImpedance__base_html_ae3c704e4c56c33394f1170e6f5122cf2"><div class="ttname"><a href="classImpedance__base.html#ae3c704e4c56c33394f1170e6f5122cf2">Impedance_base::Impedance_base</a></div><div class="ttdeci">Impedance_base(const string &amp;symbol, const std::string &amp;location, int pins1, int pins2)</div><div class="ttdoc">Construct an impedance element with symmetric pin topology.</div><div class="ttdef"><b>Definition</b> Impedance_base.h:25</div></div>
+<div class="ttc" id="aclassAdmittance_html_a138e830b9e3766db879767ebbe07c5b1"><div class="ttname"><a href="classAdmittance.html#a138e830b9e3766db879767ebbe07c5b1">Admittance::Admittance</a></div><div class="ttdeci">Admittance(const std::string &amp;symbol, const std::string &amp;location, int pins, DenseMatrix values)</div><div class="ttdoc">Construct an admittance element from a dense value matrix.</div><div class="ttdef"><b>Definition</b> Admittance.cpp:21</div></div>
+<div class="ttc" id="aclassAdmittance_html_a84529a3dfafd19b8fec0df3a413701ef"><div class="ttname"><a href="classAdmittance.html#a84529a3dfafd19b8fec0df3a413701ef">Admittance::hasTimeDomainModel</a></div><div class="ttdeci">bool hasTimeDomainModel() const override</div><div class="ttdoc">A Y-matrix only (no state-space realisation).</div><div class="ttdef"><b>Definition</b> Admittance.h:23</div></div>
+<div class="ttc" id="aclassAdmittance_html_ac205056ab02a971f1c14652d7e2c0d11"><div class="ttname"><a href="classAdmittance.html#ac205056ab02a971f1c14652d7e2c0d11">Admittance::~Admittance</a></div><div class="ttdeci">~Admittance() override</div><div class="ttdef"><b>Definition</b> Admittance.cpp:61</div></div>
+<div class="ttc" id="aclassImpedance__base_html_a8b736f01602f3dd66b8b68bd56f2dc20"><div class="ttname"><a href="classImpedance__base.html#a8b736f01602f3dd66b8b68bd56f2dc20">Impedance_base::Impedance_base</a></div><div class="ttdeci">Impedance_base(const std::string &amp;symbol, const std::string &amp;location, int pins1, int pins2)</div><div class="ttdoc">Construct an impedance element with symmetric pin topology.</div><div class="ttdef"><b>Definition</b> Impedance_base.h:25</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

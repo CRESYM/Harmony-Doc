@@ -93,10 +93,7 @@ $(function(){initNavTree('classPVarray.html','','classPVarray-members'); });
 </div><!--header-->
 <div class="contents">
 
-<p>Single-diode array in the PSCAD form.  
- <a href="#details">More...</a></p>
-
-<p><code>#include &lt;<a class="el" href="PV__generic_8h_source.html">PV_generic.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="PV__plant_8h_source.html">PV_plant.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -106,20 +103,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a12b54728ff17e23c2c3c030ecaa0f48f" id="r_a12b54728ff17e23c2c3c030ecaa0f48f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12b54728ff17e23c2c3c030ecaa0f48f">saturationCurrent</a> () const</td></tr>
 <tr class="memitem:ae722596829ae021eaba0819ebf538960" id="r_ae722596829ae021eaba0819ebf538960"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae722596829ae021eaba0819ebf538960">terminalCurrent</a> (double voltage) const</td></tr>
 <tr class="memitem:a2c64d14a7db3cad41a749ac1cc41eed4" id="r_a2c64d14a7db3cad41a749ac1cc41eed4"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c64d14a7db3cad41a749ac1cc41eed4">incrementalConductance</a> (double voltage) const</td></tr>
-<tr class="memdesc:a2c64d14a7db3cad41a749ac1cc41eed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Positive incremental conductance -dI/dV at <code class="param">voltage</code>.  <br /></td></tr>
 <tr class="memitem:ab7c4495c8776233f7e671a307bc99934" id="r_ab7c4495c8776233f7e671a307bc99934"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7c4495c8776233f7e671a307bc99934">dCurrentDVoltage</a> (double voltage) const</td></tr>
-<tr class="memdesc:ab7c4495c8776233f7e671a307bc99934"><td class="mdescLeft">&#160;</td><td class="mdescRight">Diode slope dI/dV.  <br /></td></tr>
 <tr class="memitem:ab037ac605caed80bf58f443cc004b16b" id="r_ab037ac605caed80bf58f443cc004b16b"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab037ac605caed80bf58f443cc004b16b">openCircuitVoltage</a> () const</td></tr>
 <tr class="memitem:afe7376927f57a4831a5413ccd248f874" id="r_afe7376927f57a4831a5413ccd248f874"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe7376927f57a4831a5413ccd248f874">voltageForPower</a> (double power) const</td></tr>
-<tr class="memdesc:afe7376927f57a4831a5413ccd248f874"><td class="mdescLeft">&#160;</td><td class="mdescRight">High-voltage root of v I(v) = <code class="param">power</code> (right of the MPP).  <br /></td></tr>
 </table>
-<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Single-diode array in the PSCAD form. </p>
-<p>I = Np [ Ig - Io (exp(q (V/Ns + I Rsr/Np) / (n k Tc)) - 1)</p><ul>
-<li>(V/Ns + I Rsr/Np) / Rsh ] Ig = (G/Gref) [ Isc_ref + alpha_T (Tc - Tc_ref) ] Io = Io_ref (Tc/Tc_ref)^3 exp[ q Eg /(n k) (1/Tc_ref - 1/Tc) ]</li>
-</ul>
-<p>Incremental conductance (positive): g = -dI/dV = (Np/Ns) (Gd + 1/Rsh) / (1 + Rsr (Gd + 1/Rsh)) Gd = q Io /(n k Tc) exp(q VD /(n k Tc)), VD = V/Ns + I Rsr/Np. With Rsr = 0, Rsh open, G = Gref and Tc = Tc_ref this g equals -k_pv of <a class="el" href="classPVplant.html" title="Two-stage PV inverter plant with boost DC-DC stage and LCL-filtered VSC.">PVplant</a>. </p>
-</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a59fb4a5d092a4080d60e5fb49ebf7bbc" name="a59fb4a5d092a4080d60e5fb49ebf7bbc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a59fb4a5d092a4080d60e5fb49ebf7bbc">&#9670;&#160;</a></span>PVarray()</h2>
 
@@ -171,9 +159,6 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Diode slope dI/dV. </p>
-<p>Equals <a class="el" href="classPVplant.html" title="Two-stage PV inverter plant with boost DC-DC stage and LCL-filtered VSC.">PVplant</a>'s k_pv in the ideal-diode case. </p>
-
 <p class="reference">References <a class="el" href="#a2c64d14a7db3cad41a749ac1cc41eed4">incrementalConductance()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ab037ac605caed80bf58f443cc004b16b">openCircuitVoltage()</a>, and <a class="el" href="#afe7376927f57a4831a5413ccd248f874">voltageForPower()</a>.</p>
@@ -195,9 +180,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Positive incremental conductance -dI/dV at <code class="param">voltage</code>. </p>
-
-<p class="reference">References <a class="el" href="PV__generic_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, <a class="el" href="PV__generic_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>, <a class="el" href="#a12b54728ff17e23c2c3c030ecaa0f48f">saturationCurrent()</a>, and <a class="el" href="#ae722596829ae021eaba0819ebf538960">terminalCurrent()</a>.</p>
+<p class="reference">References <a class="el" href="PV__plant_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, <a class="el" href="PV__plant_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>, <a class="el" href="#a12b54728ff17e23c2c3c030ecaa0f48f">saturationCurrent()</a>, and <a class="el" href="#ae722596829ae021eaba0819ebf538960">terminalCurrent()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ab7c4495c8776233f7e671a307bc99934">dCurrentDVoltage()</a>.</p>
 
@@ -218,7 +201,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ab7c4495c8776233f7e671a307bc99934">dCurrentDVoltage()</a>, <a class="el" href="PV__generic_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, <a class="el" href="PV__generic_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>, <a class="el" href="#a5641960cd67c97ecc1efecdd833d8f9b">photoCurrent()</a>, <a class="el" href="#a12b54728ff17e23c2c3c030ecaa0f48f">saturationCurrent()</a>, and <a class="el" href="#ae722596829ae021eaba0819ebf538960">terminalCurrent()</a>.</p>
+<p class="reference">References <a class="el" href="#ab7c4495c8776233f7e671a307bc99934">dCurrentDVoltage()</a>, <a class="el" href="PV__plant_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, <a class="el" href="PV__plant_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>, <a class="el" href="#a5641960cd67c97ecc1efecdd833d8f9b">photoCurrent()</a>, <a class="el" href="#a12b54728ff17e23c2c3c030ecaa0f48f">saturationCurrent()</a>, and <a class="el" href="#ae722596829ae021eaba0819ebf538960">terminalCurrent()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#afe7376927f57a4831a5413ccd248f874">voltageForPower()</a>.</p>
 
@@ -285,7 +268,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="PV__generic_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, and <a class="el" href="PV__generic_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>.</p>
+<p class="reference">References <a class="el" href="PV__plant_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, and <a class="el" href="PV__plant_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a2c64d14a7db3cad41a749ac1cc41eed4">incrementalConductance()</a>, <a class="el" href="#ab037ac605caed80bf58f443cc004b16b">openCircuitVoltage()</a>, and <a class="el" href="#ae722596829ae021eaba0819ebf538960">terminalCurrent()</a>.</p>
 
@@ -306,7 +289,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="PV__generic_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, <a class="el" href="PV__generic_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>, <a class="el" href="#a5641960cd67c97ecc1efecdd833d8f9b">photoCurrent()</a>, and <a class="el" href="#a12b54728ff17e23c2c3c030ecaa0f48f">saturationCurrent()</a>.</p>
+<p class="reference">References <a class="el" href="PV__plant_8h.html#a0f13d988bec32a65bb4f283561429067">kPvBoltzmann</a>, <a class="el" href="PV__plant_8h.html#a7f7a7119973a129657ee699723d9c79d">kPvElectronCharge</a>, <a class="el" href="#a5641960cd67c97ecc1efecdd833d8f9b">photoCurrent()</a>, and <a class="el" href="#a12b54728ff17e23c2c3c030ecaa0f48f">saturationCurrent()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a2c64d14a7db3cad41a749ac1cc41eed4">incrementalConductance()</a>, <a class="el" href="#ab037ac605caed80bf58f443cc004b16b">openCircuitVoltage()</a>, and <a class="el" href="#afe7376927f57a4831a5413ccd248f874">voltageForPower()</a>.</p>
 
@@ -327,16 +310,13 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>High-voltage root of v I(v) = <code class="param">power</code> (right of the MPP). </p>
-<p>The power-mode boost is stable on this side of the curve. </p>
-
 <p class="reference">References <a class="el" href="#ab7c4495c8776233f7e671a307bc99934">dCurrentDVoltage()</a>, <a class="el" href="#ab037ac605caed80bf58f443cc004b16b">openCircuitVoltage()</a>, and <a class="el" href="#ae722596829ae021eaba0819ebf538960">terminalCurrent()</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
-<li>harmony/src/Elements/RES/<a class="el" href="PV__generic_8h_source.html">PV_generic.h</a></li>
-<li>harmony/src/Elements/RES/<a class="el" href="PV__generic_8cpp.html">PV_generic.cpp</a></li>
+<li>harmony/src/Elements/RES/<a class="el" href="PV__plant_8h_source.html">PV_plant.h</a></li>
+<li>harmony/src/Elements/RES/<a class="el" href="PV__plant_8cpp.html">PV_plant.cpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

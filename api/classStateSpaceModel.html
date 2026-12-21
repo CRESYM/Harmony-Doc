@@ -106,9 +106,8 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a610b17658142cde4490cb78c9ab62bd7" id="r_a610b17658142cde4490cb78c9ab62bd7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a610b17658142cde4490cb78c9ab62bd7">StateSpaceModel</a> ()=default</td></tr>
-<tr class="memdesc:a610b17658142cde4490cb78c9ab62bd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor; matrices are populated by <a class="el" href="#af23a6079c03a787553665ce2dbbb82f0" title="Assembles state-space matrices from a network.">formState()</a>.  <br /></td></tr>
+<tr class="memdesc:a610b17658142cde4490cb78c9ab62bd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor; matrices are populated by <a class="el" href="#af23a6079c03a787553665ce2dbbb82f0">formState()</a>.  <br /></td></tr>
 <tr class="memitem:af23a6079c03a787553665ce2dbbb82f0" id="r_af23a6079c03a787553665ce2dbbb82f0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af23a6079c03a787553665ce2dbbb82f0">formState</a> (<a class="el" href="classNetwork.html">Network</a> *net, const std::vector&lt; <a class="el" href="classBus.html">Bus</a> * &gt; &amp;out, <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1">SSMMode</a> mode=<a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aeb6d8ae6f20283755b339c0dc273988b">SSMMode::Standard</a>)</td></tr>
-<tr class="memdesc:af23a6079c03a787553665ce2dbbb82f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assembles state-space matrices from a network.  <br /></td></tr>
 <tr class="memitem:ac4aa0c2b2db01767466c115c24322165" id="r_ac4aa0c2b2db01767466c115c24322165"><td class="memItemLeft" align="right" valign="top">const Eigen::MatrixXd &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4aa0c2b2db01767466c115c24322165">getA</a> () const</td></tr>
 <tr class="memitem:a940eaf0b6e8499e5e2e2a12c5089b15b" id="r_a940eaf0b6e8499e5e2e2a12c5089b15b"><td class="memItemLeft" align="right" valign="top">const Eigen::MatrixXd &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a940eaf0b6e8499e5e2e2a12c5089b15b">getB</a> () const</td></tr>
 <tr class="memitem:ad649570f3eed8560a644b39869f3e22e" id="r_ad649570f3eed8560a644b39869f3e22e"><td class="memItemLeft" align="right" valign="top">const Eigen::MatrixXd &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad649570f3eed8560a644b39869f3e22e">getC</a> () const</td></tr>
@@ -123,12 +122,22 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa8a130982067592e751b01bfa524b050"><td class="mdescLeft">&#160;</td><td class="mdescRight">Looks up the B-matrix column index for an element input pin.  <br /></td></tr>
 <tr class="memitem:a93c6e2feb1838f13fc413ff4b12f7bbf" id="r_a93c6e2feb1838f13fc413ff4b12f7bbf"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93c6e2feb1838f13fc413ff4b12f7bbf">getStateIndex</a> (const std::string &amp;elementName, int stateIdx=0) const</td></tr>
 <tr class="memdesc:a93c6e2feb1838f13fc413ff4b12f7bbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Looks up the A-matrix row index for an element state.  <br /></td></tr>
-<tr class="memitem:ab7b99ff129db00fbbc744035a0133fef" id="r_ab7b99ff129db00fbbc744035a0133fef"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7b99ff129db00fbbc744035a0133fef">buildInputVector</a> (int nKeep, const std::map&lt; std::string, std::vector&lt; MatrixXcd &gt; &gt; &amp;elementStates) const</td></tr>
-<tr class="memdesc:ab7b99ff129db00fbbc744035a0133fef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the input vector u from per-element state contributions.  <br /></td></tr>
-<tr class="memitem:a309f7a6e942a85d69e6969c113190bee" id="r_a309f7a6e942a85d69e6969c113190bee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a309f7a6e942a85d69e6969c113190bee">buildInputVector</a> (int nKeep, const std::map&lt; std::string, std::vector&lt; MatrixXcd &gt; &gt; &amp;elementStates, MatrixXcd &amp;u) const</td></tr>
-<tr class="memdesc:a309f7a6e942a85d69e6969c113190bee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills a caller-owned input matrix (reuses <code class="param">u</code> when the shape matches).  <br /></td></tr>
+<tr class="memitem:a7d00d07d96d4e7ba67f4ac8a8f52772b" id="r_a7d00d07d96d4e7ba67f4ac8a8f52772b"><td class="memItemLeft" align="right" valign="top">Eigen::MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d00d07d96d4e7ba67f4ac8a8f52772b">buildInputVector</a> (int nKeep, const std::map&lt; std::string, std::vector&lt; Eigen::MatrixXcd &gt; &gt; &amp;elementStates) const</td></tr>
+<tr class="memdesc:a7d00d07d96d4e7ba67f4ac8a8f52772b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the input vector u from per-element state contributions.  <br /></td></tr>
+<tr class="memitem:aaf989fecb6eba947b5abcfa1f00a47e0" id="r_aaf989fecb6eba947b5abcfa1f00a47e0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf989fecb6eba947b5abcfa1f00a47e0">buildInputVector</a> (int nKeep, const std::map&lt; std::string, std::vector&lt; Eigen::MatrixXcd &gt; &gt; &amp;elementStates, Eigen::MatrixXcd &amp;u) const</td></tr>
+<tr class="memdesc:aaf989fecb6eba947b5abcfa1f00a47e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills a caller-owned input matrix (reuses <code class="param">u</code> when the shape matches).  <br /></td></tr>
+<tr class="memitem:a45890716db0e9970bb0af78bb091254d" id="r_a45890716db0e9970bb0af78bb091254d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45890716db0e9970bb0af78bb091254d">busVoltageRows</a> (<a class="el" href="classBus.html">Bus</a> *bus, Eigen::MatrixXd &amp;Cb, Eigen::MatrixXd &amp;Db) const</td></tr>
+<tr class="memdesc:a45890716db0e9970bb0af78bb091254d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Voltage of <code class="param">bus</code> as Cb x + Db u (rows = bus pins).  <br /></td></tr>
+<tr class="memitem:ade7f2217174971a9476dda2a5c4c0294" id="r_ade7f2217174971a9476dda2a5c4c0294"><td class="memItemLeft" align="right" valign="top">Eigen::VectorXd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade7f2217174971a9476dda2a5c4c0294">busVoltageStateScale</a> () const</td></tr>
+<tr class="memdesc:ade7f2217174971a9476dda2a5c4c0294"><td class="mdescLeft">&#160;</td><td class="mdescRight">Per state (<a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a> mode: expanded states), the largest coefficient with which it enters any node voltage.  <br /></td></tr>
+<tr class="memitem:acf93fb356d2050ad406083e3d0cbbf77" id="r_acf93fb356d2050ad406083e3d0cbbf77"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf93fb356d2050ad406083e3d0cbbf77">writeCSV</a> (const std::string &amp;prefix) const</td></tr>
+<tr class="memdesc:acf93fb356d2050ad406083e3d0cbbf77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write A, B, C, D as CSV files &lt;prefix&gt;_A.csv ... &lt;prefix&gt;_D.csv in the output folder (full precision, comma separated, no header).  <br /></td></tr>
 <tr class="memitem:af48a33902826b5c08054be4a564555fa" id="r_af48a33902826b5c08054be4a564555fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af48a33902826b5c08054be4a564555fa">printMapping</a> () const</td></tr>
 <tr class="memdesc:af48a33902826b5c08054be4a564555fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints input, state, and output index mappings to stdout.  <br /></td></tr>
+<tr class="memitem:a6dcf9c163f2b722ce4b816a483974367" id="r_a6dcf9c163f2b722ce4b816a483974367"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6dcf9c163f2b722ce4b816a483974367">numberOfScalarStates</a> () const</td></tr>
+<tr class="memitem:a4feb53e51216342ee40f6d1585d81800" id="r_a4feb53e51216342ee40f6d1585d81800"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4feb53e51216342ee40f6d1585d81800">setConstraintDecay</a> (double alpha)</td></tr>
+<tr class="memdesc:a4feb53e51216342ee40f6d1585d81800"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decay rate alpha [1/s] of a violated current constraint K x = 0 at nodes with only inductive branches (K dx/dt = -alpha K x).  <br /></td></tr>
+<tr class="memitem:a87dac00913a7b48996752ebf02430c86" id="r_a87dac00913a7b48996752ebf02430c86"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; int &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a87dac00913a7b48996752ebf02430c86">expandedRowOfRawState</a> () const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -140,6 +149,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a293a027ede98b245dc92afd883d8b2bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a bus-to-elements adjacency map.  <br /></td></tr>
 <tr class="memitem:a95992da5976007b9d458c9e7b4ee7489" id="r_a95992da5976007b9d458c9e7b4ee7489"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; std::vector&lt; <a class="el" href="classElement.html">Element</a> * &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95992da5976007b9d458c9e7b4ee7489">findLoops</a> (const std::vector&lt; <a class="el" href="classBus.html">Bus</a> * &gt; &amp;, const std::map&lt; <a class="el" href="classBus.html">Bus</a> *, std::vector&lt; <a class="el" href="classElement.html">Element</a> * &gt; &gt; &amp;)</td></tr>
 <tr class="memdesc:a95992da5976007b9d458c9e7b4ee7489"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds fundamental loops in the network graph.  <br /></td></tr>
+<tr class="memitem:abdf5c2ac54935d0efbce31fe948245f8" id="r_abdf5c2ac54935d0efbce31fe948245f8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdf5c2ac54935d0efbce31fe948245f8">requireTimeDomainModels</a> (<a class="el" href="classNetwork.html">Network</a> *net, const std::string &amp;who)</td></tr>
+<tr class="memdesc:abdf5c2ac54935d0efbce31fe948245f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assembles state-space matrices from a network.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Assembles and stores the linear state-space representation of a network. </p>
@@ -168,28 +179,28 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Default constructor; matrices are populated by <a class="el" href="#af23a6079c03a787553665ce2dbbb82f0" title="Assembles state-space matrices from a network.">formState()</a>. </p>
+<p>Default constructor; matrices are populated by <a class="el" href="#af23a6079c03a787553665ce2dbbb82f0">formState()</a>. </p>
 
 <p class="reference">References <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aeb6d8ae6f20283755b339c0dc273988b">Standard</a>.</p>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ab7b99ff129db00fbbc744035a0133fef" name="ab7b99ff129db00fbbc744035a0133fef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7b99ff129db00fbbc744035a0133fef">&#9670;&#160;</a></span>buildInputVector() <span class="overload">[1/2]</span></h2>
+<a id="a7d00d07d96d4e7ba67f4ac8a8f52772b" name="a7d00d07d96d4e7ba67f4ac8a8f52772b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d00d07d96d4e7ba67f4ac8a8f52772b">&#9670;&#160;</a></span>buildInputVector() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">MatrixXcd StateSpaceModel::buildInputVector </td>
+          <td class="memname">Eigen::MatrixXcd StateSpaceModel::buildInputVector </td>
           <td>(</td>
           <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nKeep</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const std::map&lt; std::string, std::vector&lt; MatrixXcd &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>elementStates</em></span>&#160;) const</td>
+          <td class="paramtype">const std::map&lt; std::string, std::vector&lt; Eigen::MatrixXcd &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>elementStates</em></span>&#160;) const</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -205,14 +216,12 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Complex input matrix (nu × nKeep). </dd></dl>
 
-<p class="reference">References <a class="el" href="#ab7b99ff129db00fbbc744035a0133fef">buildInputVector()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#ab7b99ff129db00fbbc744035a0133fef">buildInputVector()</a>, and <a class="el" href="classDQsym.html#aa85a3782e9dcda6a6b25b0fc4c502a8e">DQsym::run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a6fdfd931e9fac11318fe36b0368f88ec">dqsym_detail::resPowerFlow()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
-<a id="a309f7a6e942a85d69e6969c113190bee" name="a309f7a6e942a85d69e6969c113190bee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a309f7a6e942a85d69e6969c113190bee">&#9670;&#160;</a></span>buildInputVector() <span class="overload">[2/2]</span></h2>
+<a id="aaf989fecb6eba947b5abcfa1f00a47e0" name="aaf989fecb6eba947b5abcfa1f00a47e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf989fecb6eba947b5abcfa1f00a47e0">&#9670;&#160;</a></span>buildInputVector() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -225,19 +234,101 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const std::map&lt; std::string, std::vector&lt; MatrixXcd &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>elementStates</em></span>, </td>
+          <td class="paramtype">const std::map&lt; std::string, std::vector&lt; Eigen::MatrixXcd &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>elementStates</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;) const</td>
+          <td class="paramtype">Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>&#160;) const</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Fills a caller-owned input matrix (reuses <code class="param">u</code> when the shape matches). </p>
 
-<p class="reference">References <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0">DQsym</a>.</p>
+<p class="reference">References <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aeb6d8ae6f20283755b339c0dc273988b">Standard</a>.</p>
+
+</div>
+</div>
+<a id="a45890716db0e9970bb0af78bb091254d" name="a45890716db0e9970bb0af78bb091254d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45890716db0e9970bb0af78bb091254d">&#9670;&#160;</a></span>busVoltageRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool StateSpaceModel::busVoltageRows </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classBus.html">Bus</a> *</td>          <td class="paramname"><span class="paramname"><em>bus</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Eigen::MatrixXd &amp;</td>          <td class="paramname"><span class="paramname"><em>Cb</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Eigen::MatrixXd &amp;</td>          <td class="paramname"><span class="paramname"><em>Db</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Voltage of <code class="param">bus</code> as Cb x + Db u (rows = bus pins). </p>
+<p>In <a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a> mode the input columns of Db follow the expanded (groups of 3) layout of B_dqsym. </p><dl class="section return"><dt>Returns</dt><dd>false if the bus is ground or unknown. </dd></dl>
+
+<p class="reference">References <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, and <a class="el" href="classBus.html#a1065c5e116b1a771cf616f3bea62fe50">Bus::isGround()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
+
+</div>
+</div>
+<a id="ade7f2217174971a9476dda2a5c4c0294" name="ade7f2217174971a9476dda2a5c4c0294"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade7f2217174971a9476dda2a5c4c0294">&#9670;&#160;</a></span>busVoltageStateScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Eigen::VectorXd StateSpaceModel::busVoltageStateScale </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Per state (<a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a> mode: expanded states), the largest coefficient with which it enters any node voltage. </p>
+
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
+
+</div>
+</div>
+<a id="a87dac00913a7b48996752ebf02430c86" name="a87dac00913a7b48996752ebf02430c86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87dac00913a7b48996752ebf02430c86">&#9670;&#160;</a></span>expandedRowOfRawState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; int &gt; &amp; StateSpaceModel::expandedRowOfRawState </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>First expanded row of each raw state (<a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a>; empty without expansion). A raw state of a DC / single-phase element has three equal rows, the others one. </dd></dl>
+
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -384,19 +475,9 @@ Static Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Assembles state-space matrices from a network. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">net</td><td><a class="el" href="classNetwork.html" title="Root network model holding buses, elements, and AC/DC grid hierarchy.">Network</a> to linearize. </td></tr>
-    <tr><td class="paramname">out</td><td>Output buses whose voltages form the C/D outputs. </td></tr>
-    <tr><td class="paramname">mode</td><td>Column layout mode (Standard or <a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a>). </td></tr>
-  </table>
-  </dd>
-</dl>
+<p class="reference">References <a class="el" href="Symbolic__functions_8cpp.html#aa7f546b4f7fee477cd19b16d40865d5d">createZeroMatrix()</a>, <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0">DQsym</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="State__Space__Model_8cpp.html#abda37956eee38929537b9a52ed818934">getStateCount()</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, and <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>.</p>
 
-<p class="reference">References <a class="el" href="Symbolic__functions_8cpp.html#aa7f546b4f7fee477cd19b16d40865d5d">createZeroMatrix()</a>, <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0">DQsym</a>, <a class="el" href="State__Space__Model_8cpp.html#aa192b61cfd075244ebfae6982aaebfe6">extractCoefficient()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, <a class="el" href="State__Space__Model_8cpp.html#abda37956eee38929537b9a52ed818934">getStateCount()</a>, <a class="el" href="classBus.html#a1065c5e116b1a771cf616f3bea62fe50">Bus::isGround()</a>, and <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, and <a class="el" href="classDQsym.html#aa85a3782e9dcda6a6b25b0fc4c502a8e">DQsym::run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -458,7 +539,7 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>State matrix A (n_states × n_states). </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, and <a class="el" href="classDQsym.html#aa85a3782e9dcda6a6b25b0fc4c502a8e">DQsym::run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, <a class="el" href="namespacedqsym__detail.html#a6fdfd931e9fac11318fe36b0368f88ec">dqsym_detail::resPowerFlow()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -488,7 +569,7 @@ Static Public Member Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0">DQsym</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, and <a class="el" href="classDQsym.html#aa85a3782e9dcda6a6b25b0fc4c502a8e">DQsym::run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, <a class="el" href="namespacedqsym__detail.html#a6fdfd931e9fac11318fe36b0368f88ec">dqsym_detail::resPowerFlow()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -600,7 +681,7 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>Per-source column group metadata. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classDQsym.html#aa85a3782e9dcda6a6b25b0fc4c502a8e">DQsym::run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a6fdfd931e9fac11318fe36b0368f88ec">dqsym_detail::resPowerFlow()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -758,7 +839,7 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Row index in A, or -1 if not found. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classDQsym.html#aa85a3782e9dcda6a6b25b0fc4c502a8e">DQsym::run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -786,6 +867,36 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>State variable to A-row mappings. </dd></dl>
 
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a897931a87e26a66ed23df2e9f5bde616">dqsym_detail::abcGroupsForOutputs()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
+
+</div>
+</div>
+<a id="a6dcf9c163f2b722ce4b816a483974367" name="a6dcf9c163f2b722ce4b816a483974367"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dcf9c163f2b722ce4b816a483974367">&#9670;&#160;</a></span>numberOfScalarStates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int StateSpaceModel::numberOfScalarStates </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>Number of states that were expanded into three copies for <a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a> (0 if none). </dd></dl>
+
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
+
 </div>
 </div>
 <a id="af48a33902826b5c08054be4a564555fa" name="af48a33902826b5c08054be4a564555fa"></a>
@@ -806,6 +917,103 @@ Static Public Member Functions</h2></td></tr>
 <p>Prints input, state, and output index mappings to stdout. </p>
 
 <p class="reference">References <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0">DQsym</a>.</p>
+
+</div>
+</div>
+<a id="abdf5c2ac54935d0efbce31fe948245f8" name="abdf5c2ac54935d0efbce31fe948245f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdf5c2ac54935d0efbce31fe948245f8">&#9670;&#160;</a></span>requireTimeDomainModels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StateSpaceModel::requireTimeDomainModels </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classNetwork.html">Network</a> *</td>          <td class="paramname"><span class="paramname"><em>net</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>who</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Assembles state-space matrices from a network. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">net</td><td><a class="el" href="classNetwork.html" title="Root network model holding buses, elements, and AC/DC grid hierarchy.">Network</a> to linearize. </td></tr>
+    <tr><td class="paramname">out</td><td>Output buses whose voltages form the C/D outputs. </td></tr>
+    <tr><td class="paramname">mode</td><td>Column layout mode (Standard or <a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a>).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Stops with a message naming the enabled elements without a time-domain model (<a class="el" href="classElement.html#a529e123326ef46b035eabf77090b16f9" title="False for an element that the time-domain network model (DQsym, state_space) cannot represent; such a...">Element::hasTimeDomainModel</a>), instead of a network model that silently leaves them out. <code class="param">who</code> names the computation in the message. </p>
+
+<p class="reference">References <a class="el" href="classElement.html#acc1ef043c2919010234ee64fc112316c">Element::getConnections()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, and <a class="el" href="classElement.html#a529e123326ef46b035eabf77090b16f9">Element::hasTimeDomainModel()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
+
+</div>
+</div>
+<a id="a4feb53e51216342ee40f6d1585d81800" name="a4feb53e51216342ee40f6d1585d81800"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4feb53e51216342ee40f6d1585d81800">&#9670;&#160;</a></span>setConstraintDecay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StateSpaceModel::setConstraintDecay </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Decay rate alpha [1/s] of a violated current constraint K x = 0 at nodes with only inductive branches (K dx/dt = -alpha K x). </p>
+<p>K x is zero for a consistent state, so alpha has no effect on it; a start that violates Kirchhoff's current law at such a node returns to it at this rate. Default 1e3 (1 ms). </p>
+
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
+
+</div>
+</div>
+<a id="acf93fb356d2050ad406083e3d0cbbf77" name="acf93fb356d2050ad406083e3d0cbbf77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf93fb356d2050ad406083e3d0cbbf77">&#9670;&#160;</a></span>writeCSV()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StateSpaceModel::writeCSV </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>prefix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Write A, B, C, D as CSV files &lt;prefix&gt;_A.csv ... &lt;prefix&gt;_D.csv in the output folder (full precision, comma separated, no header). </p>
+
+<p class="reference">References <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>.</p>
 
 </div>
 </div>

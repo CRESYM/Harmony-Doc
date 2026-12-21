@@ -1,6 +1,28 @@
 var classPVplant =
 [
-    [ "PVplant", "classPVplant.html#ad429995fa9285c4f7b3b7f214bdaaffd", null ],
-    [ "~PVplant", "classPVplant.html#ab9593bebbbc1742cd4ac733afe6b3dcf", null ],
-    [ "PowerFlow", "classPVplant.html#ab4cde74ac7f8d0fd05d80671ded4f433", null ]
+    [ "OperatingPoint", "structPVplant_1_1OperatingPoint.html", "structPVplant_1_1OperatingPoint" ],
+    [ "PVplant", "classPVplant.html#a6f34ac5a35782a2dd6ac7cc63327a426", null ],
+    [ "admittanceBlock", "classPVplant.html#a979a5c52b289464e2f5a45e6fc291584", null ],
+    [ "boostCurrentIndex", "classPVplant.html#a43a1266624f0d496c194d25d7003cf00", null ],
+    [ "compute_y_parameters", "classPVplant.html#a1bbe8b65fed8644956df9a07c148895b", null ],
+    [ "computeABCD", "classPVplant.html#a13c73d9e412ab450d2cf8ab985e6b9a7", null ],
+    [ "computeStateDerivatives", "classPVplant.html#a42b7b74d6c628b93aa742961bed8dc55", null ],
+    [ "nominalPeakVoltage", "classPVplant.html#a3724735445ff78432cacc477db5fbc99", null ],
+    [ "numberOfStates", "classPVplant.html#a3ff7112226875248c77838cafbf8f23d", null ],
+    [ "operatingInput", "classPVplant.html#ab43e6d11829880786b5fa5aaa543b0b4", null ],
+    [ "operatingPoint", "classPVplant.html#ada42b4e568d55808d4009923a30ac409", null ],
+    [ "parameters", "classPVplant.html#a00110f85152114801b94d0a354418c23", null ],
+    [ "printElementValues", "classPVplant.html#a66d40dcbd188ffa507b4f0fe56633ac6", null ],
+    [ "pvArray", "classPVplant.html#a531b83d3881ce9a3de945e2f8a6a8d9a", null ],
+    [ "pvVoltageIndex", "classPVplant.html#ae62600fc619642220ff66b3407322308", null ],
+    [ "ratedPower", "classPVplant.html#aeb28db0834de53a498e93c5c9a436530", null ],
+    [ "resEvaluate", "classPVplant.html#a0c652639706eec143d8bf011f88035e7", null ],
+    [ "resOmega", "classPVplant.html#a0e9d6e025749ee8a3e79888650ed2882", null ],
+    [ "resReference", "classPVplant.html#a71bd5bdd048dd34a7c6258435e028874", null ],
+    [ "resSetpoint", "classPVplant.html#acee5876282f7dbfce0760439ae9e404a", null ],
+    [ "resSetReference", "classPVplant.html#a9a4adca57de9b26ecea6eaafbf7b5f7e", null ],
+    [ "setPowerReference", "classPVplant.html#a32de0ff4971ae539d49ad8142baa4085", null ],
+    [ "solveEquilibrium", "classPVplant.html#a6cc7889e306e0c256019acc8d4467fdb", null ],
+    [ "update_operating_point", "classPVplant.html#a041df4dbab90196bf224c642afceddb4", null ],
+    [ "controller_list", "classPVplant.html#ab341ebe4e7dba41fea62e77905e2783f", null ]
 ];

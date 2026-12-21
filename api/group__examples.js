@@ -34,6 +34,6 @@ var group__examples =
     [ "example_state_space", "group__examples.html#gad581e0cb1741b9696498beb1f506c8fa", null ],
     [ "example_transformer", "group__examples.html#ga3be68122843fb840d3f3d58b844549ea", null ],
     [ "example_visuals", "group__examples.html#ga9cac1c9c500a04a9dc90be5b1ffa2d67", null ],
-    [ "example_WT_type_3", "group__examples.html#gaea563d9a62f6ca9e858641b74dddf462", null ],
-    [ "example_WT_type_4", "group__examples.html#gad6fd7999f6d55fa2ed6dcc8f55d05b21", null ]
+    [ "example_WT3_plant", "group__examples.html#gaeb8a4b968d677abcff50b83672c9d442", null ],
+    [ "example_WT4_plant", "group__examples.html#ga1b3bced826a20e975354773651613253", null ]
 ];

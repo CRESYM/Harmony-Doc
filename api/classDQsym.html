@@ -104,12 +104,20 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:acda0714d8fb452c14f5eee608f549760"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <br /></td></tr>
 <tr class="memitem:a68f6bd14f1fc9201c12fb1cd13252ab0" id="r_a68f6bd14f1fc9201c12fb1cd13252ab0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68f6bd14f1fc9201c12fb1cd13252ab0">initialize</a> (<a class="el" href="classNetwork.html">Network</a> *net)</td></tr>
 <tr class="memdesc:a68f6bd14f1fc9201c12fb1cd13252ab0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads network topology and area metadata for simulation.  <br /></td></tr>
-<tr class="memitem:aa85a3782e9dcda6a6b25b0fc4c502a8e" id="r_aa85a3782e9dcda6a6b25b0fc4c502a8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structDQsymResult.html">DQsymResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa85a3782e9dcda6a6b25b0fc4c502a8e">run</a> (<a class="el" href="structConfig.html">Config</a> &amp;cfg)</td></tr>
-<tr class="memdesc:aa85a3782e9dcda6a6b25b0fc4c502a8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the full <a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a> time-domain simulation.  <br /></td></tr>
+<tr class="memitem:ad959023b3d9c78f9c829f2a9f64634af" id="r_ad959023b3d9c78f9c829f2a9f64634af"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structDQsymResult.html">DQsymResult</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af">run</a> (<a class="el" href="structConfig.html">Config</a> &amp;cfg)</td></tr>
+<tr class="memdesc:ad959023b3d9c78f9c829f2a9f64634af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the full <a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a> time-domain simulation.  <br /></td></tr>
+<tr class="memitem:ac4b3508c6800247385968372e405ee3f" id="r_ac4b3508c6800247385968372e405ee3f"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structDQsymResult.html">DQsymResult</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4b3508c6800247385968372e405ee3f">runImpl</a> (<a class="el" href="structConfig.html">Config</a> &amp;cfg)</td></tr>
+<tr class="memdesc:ac4b3508c6800247385968372e405ee3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">One run with the step of <code class="param">cfg</code> (<a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af" title="Runs the full DQsym time-domain simulation.">run()</a> repeats it with a smaller step after an early divergence).  <br /></td></tr>
 <tr class="memitem:a1f7597de48095c21afcf7b08489cccdd" id="r_a1f7597de48095c21afcf7b08489cccdd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f7597de48095c21afcf7b08489cccdd">reset</a> ()</td></tr>
 <tr class="memdesc:a1f7597de48095c21afcf7b08489cccdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resets internal DSSS state so a fresh run can be started.  <br /></td></tr>
 <tr class="memitem:a2501fc8a67bfc94c313836471c10dca9" id="r_a2501fc8a67bfc94c313836471c10dca9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2501fc8a67bfc94c313836471c10dca9">exportCSV</a> (const std::string &amp;filename) const</td></tr>
 <tr class="memdesc:a2501fc8a67bfc94c313836471c10dca9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes simulation results to a CSV file.  <br /></td></tr>
+<tr class="memitem:ab031b98ab453703059935c5aa53c88de" id="r_ab031b98ab453703059935c5aa53c88de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab031b98ab453703059935c5aa53c88de">exportInjectionCSV</a> () const</td></tr>
+<tr class="memdesc:ab031b98ab453703059935c5aa53c88de"><td class="mdescLeft">&#160;</td><td class="mdescRight">For each RES plant write files/&lt;id&gt;_injection.csv with t, v_re, v_im, i_re, i_im, P, Q (positive-sequence fundamental phasors).  <br /></td></tr>
+<tr class="memitem:a36e284b1a7a1a82df8b36bdc60aa32ae" id="r_a36e284b1a7a1a82df8b36bdc60aa32ae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36e284b1a7a1a82df8b36bdc60aa32ae">exportConverterCSV</a> () const</td></tr>
+<tr class="memdesc:a36e284b1a7a1a82df8b36bdc60aa32ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">One CSV per <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> with its terminal quantities (t, Vdc, vd, vq, id, iq, idc, P, Q) in the converter's own dq frame; P, Q delivered to the AC side, idc = 3 iSigma_z.  <br /></td></tr>
+<tr class="memitem:a1265dc10f70d8ae91ef9cb5b3e1ce108" id="r_a1265dc10f70d8ae91ef9cb5b3e1ce108"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1265dc10f70d8ae91ef9cb5b3e1ce108">exportPlantStatesCSV</a> () const</td></tr>
+<tr class="memdesc:a1265dc10f70d8ae91ef9cb5b3e1ce108"><td class="mdescLeft">&#160;</td><td class="mdescRight">One CSV per plant that is not an <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> (PV, wind, 2LC, generator, ...) with its packed dq state x and input u at each stored step: t, x0..x(n-1), u0..u(m-1), in the element's own layout.  <br /></td></tr>
 <tr class="memitem:abe957db3849736e7dc92a8d774d10f23" id="r_abe957db3849736e7dc92a8d774d10f23"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe957db3849736e7dc92a8d774d10f23">plot</a> () const</td></tr>
 <tr class="memdesc:abe957db3849736e7dc92a8d774d10f23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens an interactive plot of the most recent simulation results.  <br /></td></tr>
 <tr class="memitem:aac5379c9b02a4fa2d5bf162538c8607f" id="r_aac5379c9b02a4fa2d5bf162538c8607f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac5379c9b02a4fa2d5bf162538c8607f">analyzeAtTime</a> (double t, bool plotResults=true, double fStart=0.1, double fEnd=10000.0, int fPoints=500) const</td></tr>
@@ -120,10 +128,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae00ae8cf8b87a453aea01bc24765beb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the result of the last completed simulation.  <br /></td></tr>
 <tr class="memitem:a3d014886f50ee25191ecee364825ae1a" id="r_a3d014886f50ee25191ecee364825ae1a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d014886f50ee25191ecee364825ae1a">hasRun</a> () const</td></tr>
 <tr class="memdesc:a3d014886f50ee25191ecee364825ae1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether at least one simulation has completed.  <br /></td></tr>
-<tr class="memitem:aa34071635a70deb54633f90a9232866b" id="r_aa34071635a70deb54633f90a9232866b"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa34071635a70deb54633f90a9232866b">DSSS</a> (<a class="el" href="structDSSState.html">DSSState</a> &amp;, const MatrixXcd &amp;, const MatrixXcd &amp;, const MatrixXcd &amp;, const MatrixXcd &amp;, const VectorXd &amp;, const VectorXd &amp;, const VectorXi &amp;, const VectorXi &amp;, const MatrixXcd &amp;, const VectorXcd &amp;, double dt=2e-5, double f0=50.0)</td></tr>
-<tr class="memdesc:aa34071635a70deb54633f90a9232866b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advances the discrete-time phasor-domain state-space system one step at a time.  <br /></td></tr>
-<tr class="memitem:af217347086b064a13e8414cb684e7c3a" id="r_af217347086b064a13e8414cb684e7c3a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af217347086b064a13e8414cb684e7c3a">buildMatricesForState</a> (const MatrixXcd &amp;, const MatrixXcd &amp;, const MatrixXcd &amp;, const MatrixXcd &amp;, const VectorXi &amp;, const VectorXi &amp;, const VectorXd &amp;, const VectorXd &amp;, MatrixXcd &amp;, MatrixXcd &amp;, MatrixXcd &amp;, MatrixXcd &amp;)</td></tr>
-<tr class="memdesc:af217347086b064a13e8414cb684e7c3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds switch-modified discrete-time matrices for the current breaker state.  <br /></td></tr>
+<tr class="memitem:ac8cb4f894299043c4089c2b5c226d372" id="r_ac8cb4f894299043c4089c2b5c226d372"><td class="memItemLeft" align="right" valign="top">Eigen::MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8cb4f894299043c4089c2b5c226d372">DSSS</a> (<a class="el" href="structDSSState.html">DSSState</a> &amp;, const Eigen::MatrixXcd &amp;, const Eigen::MatrixXcd &amp;, const Eigen::MatrixXcd &amp;, const Eigen::MatrixXcd &amp;, const Eigen::VectorXd &amp;, const Eigen::VectorXd &amp;, const Eigen::VectorXi &amp;, const Eigen::VectorXi &amp;, const Eigen::MatrixXcd &amp;, const Eigen::VectorXcd &amp;, double dt=2e-5, double f0=50.0)</td></tr>
+<tr class="memdesc:ac8cb4f894299043c4089c2b5c226d372"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advances the discrete-time phasor-domain state-space system one step at a time.  <br /></td></tr>
+<tr class="memitem:a3729ace64441ca5de58cceb20afd2ab6" id="r_a3729ace64441ca5de58cceb20afd2ab6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3729ace64441ca5de58cceb20afd2ab6">buildMatricesForState</a> (const Eigen::MatrixXcd &amp;, const Eigen::MatrixXcd &amp;, const Eigen::MatrixXcd &amp;, const Eigen::MatrixXcd &amp;, const Eigen::VectorXi &amp;, const Eigen::VectorXi &amp;, const Eigen::VectorXd &amp;, const Eigen::VectorXd &amp;, Eigen::MatrixXcd &amp;, Eigen::MatrixXcd &amp;, Eigen::MatrixXcd &amp;, Eigen::MatrixXcd &amp;)</td></tr>
+<tr class="memdesc:a3729ace64441ca5de58cceb20afd2ab6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds switch-modified discrete-time matrices for the current breaker state.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public Attributes</h2></td></tr>
+<tr class="memitem:a8361baa93d2f1b61325a1f2223e637f6" id="r_a8361baa93d2f1b61325a1f2223e637f6"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8361baa93d2f1b61325a1f2223e637f6">lastStepTime_</a> = 0.0</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Orchestrates phasor-domain dynamic simulation of an AC/DC network. </p>
@@ -206,12 +218,14 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
+<p class="reference">References <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>.</p>
+
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, and <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>.</p>
 
 </div>
 </div>
-<a id="af217347086b064a13e8414cb684e7c3a" name="af217347086b064a13e8414cb684e7c3a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af217347086b064a13e8414cb684e7c3a">&#9670;&#160;</a></span>buildMatricesForState()</h2>
+<a id="a3729ace64441ca5de58cceb20afd2ab6" name="a3729ace64441ca5de58cceb20afd2ab6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3729ace64441ca5de58cceb20afd2ab6">&#9670;&#160;</a></span>buildMatricesForState()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -219,62 +233,62 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void DQsym::buildMatricesForState </td>
           <td>(</td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>A0</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>B0</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>C0</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>D0</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em>swVec_in</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em>swType</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em>swOnRes</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em>swOffRes</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Ao</em></span>, </td>
+          <td class="paramtype">Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Bo</em></span>, </td>
+          <td class="paramtype">Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Co</em></span>, </td>
+          <td class="paramtype">Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Do</em></span>&#160;)</td>
+          <td class="paramtype">Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -300,12 +314,12 @@ Public Member Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#aa34071635a70deb54633f90a9232866b">DSSS()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ac8cb4f894299043c4089c2b5c226d372">DSSS()</a>.</p>
 
 </div>
 </div>
-<a id="aa34071635a70deb54633f90a9232866b" name="aa34071635a70deb54633f90a9232866b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa34071635a70deb54633f90a9232866b">&#9670;&#160;</a></span>DSSS()</h2>
+<a id="ac8cb4f894299043c4089c2b5c226d372" name="ac8cb4f894299043c4089c2b5c226d372"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8cb4f894299043c4089c2b5c226d372">&#9670;&#160;</a></span>DSSS()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -313,57 +327,57 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">MatrixXcd DQsym::DSSS </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="structDSSState.html">DSSState</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>st</em></span>, </td>
+          <td class="paramtype"><a class="el" href="structDSSState.html">DSSState</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Ad</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Bd</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Cd</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>Dd</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em>swOnRes</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em>swOffRes</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em>swType</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em>brkVec</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXi &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+          <td class="paramtype">const Eigen::MatrixXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const VectorXcd &amp;</td>          <td class="paramname"><span class="paramname"><em>xo</em></span>, </td>
+          <td class="paramtype">const Eigen::VectorXcd &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -379,7 +393,6 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Advances the discrete-time phasor-domain state-space system one step at a time. </p>
-<p>Solves the discrete-time state-space system with switch-dependent matrices.</p>
 <p>Rebuilds switch-modified matrices only when the breaker configuration changes. Converts A,B,C,D to the phasor domain once and caches them on <code class="param">st</code>. Uses sparse Ads*x when the discrete matrices are large and sparse enough. Operates directly on the supplied <code class="param">st</code>, updating it in place.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -399,32 +412,32 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Output matrix (n_outputs × T).</dd></dl>
-<p>This function computes the output of a discrete-time state-space system for a given sequence of inputs. It supports dynamic changes in the system matrices based on the state of switches (breakers). The state-space model is updated whenever the switch configuration changes.</p>
-<p>The core calculation is performed in the phasor domain. The state vector is rotated at each time step to account for the system's fundamental frequency, and the final output is computed based on the updated state.</p>
-<dl class="section note"><dt>Note</dt><dd>This implementation does not include a half-step predictor/corrector.</dd></dl>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">Ad</td><td>The discrete-time state matrix. </td></tr>
-    <tr><td class="paramname">Bd</td><td>The discrete-time input matrix. </td></tr>
-    <tr><td class="paramname">Cd</td><td>The discrete-time output matrix. </td></tr>
-    <tr><td class="paramname">Dd</td><td>The discrete-time feed-through matrix. </td></tr>
-    <tr><td class="paramname">swOnRes</td><td>A vector of ON-resistances for the switches. </td></tr>
-    <tr><td class="paramname">swOffRes</td><td>A vector of OFF-resistances for the switches. </td></tr>
-    <tr><td class="paramname">swType</td><td>A vector indicating the type of each switch. </td></tr>
-    <tr><td class="paramname">brkVec</td><td>A vector representing the current state of the breakers (switches). </td></tr>
-    <tr><td class="paramname">u</td><td>The input matrix over the simulation time. </td></tr>
-    <tr><td class="paramname">xo</td><td>The initial state vector. </td></tr>
-    <tr><td class="paramname">dt</td><td>The time step for the simulation. </td></tr>
-    <tr><td class="paramname">f0</td><td>The fundamental frequency of the system. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>A matrix representing the system's output over the simulation time. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Output matrix (n_outputs × T). </dd></dl>
 
-<p class="reference">References <a class="el" href="structDSSState.html#a97d085b9a16e79890f67bdb6e77e6e88">DSSState::A0</a>, <a class="el" href="structDSSState.html#a6ddcaa64b88b98d3715794c6c7e180f2">DSSState::Ads</a>, <a class="el" href="structDSSState.html#a5b1751756984e0815edd667f168f2d68">DSSState::Ads_sp</a>, <a class="el" href="structDSSState.html#a6024329abfbdbfd9ca7211723ce4c534">DSSState::B0</a>, <a class="el" href="structDSSState.html#a5febb1a687e21f97c61a59c9d6e6d935">DSSState::Bds</a>, <a class="el" href="structDSSState.html#a7aed8659744efbce08e7e58a22e14a82">DSSState::Bds_sp</a>, <a class="el" href="#af217347086b064a13e8414cb684e7c3a">buildMatricesForState()</a>, <a class="el" href="structDSSState.html#a8fa2831d51c16ca9b2b93fa07ec47825">DSSState::C0</a>, <a class="el" href="structDSSState.html#a0a0fcbe01a14aff84092369af431e805">DSSState::Cds</a>, <a class="el" href="structDSSState.html#a4fe225c92a4484315df79e02fcf60ed0">DSSState::Cds_sp</a>, <a class="el" href="DQsym__Conversion__Functions_8cpp.html#a4e0a79b596bc0b283103cb01eec28c65">convertToPhasor()</a>, <a class="el" href="structDSSState.html#ae3c2c1bd03719ed8dc039707b9e686af">DSSState::D0</a>, <a class="el" href="structDSSState.html#a27900cc8e5d5e80480cfec1d002434bc">DSSState::Dds</a>, <a class="el" href="structDSSState.html#a1426de91425e8f675ec9f53d1300873b">DSSState::Dds_sp</a>, <a class="el" href="structDSSState.html#ac7df53a9155325805fc32bbeb1b89342">DSSState::expDt</a>, <a class="el" href="structDSSState.html#a9dee3ea47a11a40918efd9dc3415af11">DSSState::expF0</a>, <a class="el" href="structDSSState.html#a1d9c9444c6769d9739cf2a6e1570c018">DSSState::expT</a>, <a class="el" href="structDSSState.html#a566958eb95d2f136c95eccd1b4fc445d">DSSState::expVec</a>, <a class="el" href="structDSSState.html#a42eb0e351dbf0fc228ff3d43a480ff53">DSSState::hasPhasorBase</a>, <a class="el" href="structDSSState.html#afdeb27e20a06585a9189fdc4f1ca18f4">DSSState::initialized</a>, <a class="el" href="structDSSState.html#a9d0da9ceb57bd89ac8844aac376322a8">DSSState::nInputs</a>, <a class="el" href="structDSSState.html#a3c8a55a3e3b0c77d9581fea2d7567d37">DSSState::nOutputs</a>, <a class="el" href="structDSSState.html#a9958331afddcf43c6ea8ca16a3295389">DSSState::nStates</a>, <a class="el" href="structDSSState.html#a1826ea9f42742e49cc15b29e4553cf8c">DSSState::nSwitches</a>, <a class="el" href="structDSSState.html#af57f45c91e856be92f95e169b4ccae19">DSSState::swVec</a>, <a class="el" href="structDSSState.html#a4c3c6c7e4668e45ea8c662223379543b">DSSState::swVecOld</a>, <a class="el" href="structDSSState.html#ad96a8a556a6d43b0a50d3ccbe384391f">DSSState::useSparseA</a>, <a class="el" href="structDSSState.html#a4e0b457b72b863703f008a41506649a0">DSSState::useSparseB</a>, <a class="el" href="structDSSState.html#ad128b5de5577711ef30c6145e1851203">DSSState::useSparseC</a>, <a class="el" href="structDSSState.html#afacfcb3735a53bf79ca01fe162ae36a0">DSSState::useSparseD</a>, <a class="el" href="structDSSState.html#a45b784b9417087e08c21464834d2a44a">DSSState::x_buf</a>, <a class="el" href="structDSSState.html#a0c13d21a1392bd8446fa445fafaf09fb">DSSState::x_old</a>, <a class="el" href="structDSSState.html#a9f273427e24bd8b05fbb96ce97e9f60c">DSSState::y_buf</a>, and <a class="el" href="structDSSState.html#af614428bfc0805502033b482eabed8b4">DSSState::yswitch</a>.</p>
+<p class="reference">References <a class="el" href="structDSSState.html#a8a68e330fc867800d41e858e22235369">DSSState::A0</a>, <a class="el" href="structDSSState.html#ae74f86bf2265416a892e4000ed957ea7">DSSState::Ads</a>, <a class="el" href="structDSSState.html#a5b1751756984e0815edd667f168f2d68">DSSState::Ads_sp</a>, <a class="el" href="structDSSState.html#af62f930fe5d15f7bb6d2ba245a39f5e1">DSSState::B0</a>, <a class="el" href="structDSSState.html#adfb9b5836c100751c4693c7cf84c8527">DSSState::Bds</a>, <a class="el" href="structDSSState.html#a7aed8659744efbce08e7e58a22e14a82">DSSState::Bds_sp</a>, <a class="el" href="#a3729ace64441ca5de58cceb20afd2ab6">buildMatricesForState()</a>, <a class="el" href="structDSSState.html#abf35fe888e9030804463cea8d3549524">DSSState::C0</a>, <a class="el" href="structDSSState.html#ae4bbaef9ad672b95674f61b26b82e3b1">DSSState::Cds</a>, <a class="el" href="structDSSState.html#a4fe225c92a4484315df79e02fcf60ed0">DSSState::Cds_sp</a>, <a class="el" href="DQsym__Conversion__Functions_8cpp.html#a4e0a79b596bc0b283103cb01eec28c65">convertToPhasor()</a>, <a class="el" href="structDSSState.html#aabaf2083543ce7db344e42837ea48768">DSSState::D0</a>, <a class="el" href="structDSSState.html#a1c75cb5620d8c54f7acabfef350705ae">DSSState::Dds</a>, <a class="el" href="structDSSState.html#a1426de91425e8f675ec9f53d1300873b">DSSState::Dds_sp</a>, <a class="el" href="namespacedqsym__detail.html#af48e6a3a27f8ec86767e678f377e766e">dqsym_detail::dsssOutputAt()</a>, <a class="el" href="structDSSState.html#ac7df53a9155325805fc32bbeb1b89342">DSSState::expDt</a>, <a class="el" href="structDSSState.html#a9dee3ea47a11a40918efd9dc3415af11">DSSState::expF0</a>, <a class="el" href="structDSSState.html#a1d9c9444c6769d9739cf2a6e1570c018">DSSState::expT</a>, <a class="el" href="structDSSState.html#ab418858c6391e13d4b263e058a52f7bb">DSSState::expVec</a>, <a class="el" href="structDSSState.html#a42eb0e351dbf0fc228ff3d43a480ff53">DSSState::hasPhasorBase</a>, <a class="el" href="structDSSState.html#afdeb27e20a06585a9189fdc4f1ca18f4">DSSState::initialized</a>, <a class="el" href="structDSSState.html#a0032505ba3c79acac878675586d2ff57">DSSState::initSteadyPending</a>, <a class="el" href="structDSSState.html#a386c65b4f63c78b7397bc3cb1cb3f58b">DSSState::matricesChanged</a>, <a class="el" href="structDSSState.html#a9d0da9ceb57bd89ac8844aac376322a8">DSSState::nInputs</a>, <a class="el" href="structDSSState.html#a3c8a55a3e3b0c77d9581fea2d7567d37">DSSState::nOutputs</a>, <a class="el" href="structDSSState.html#a9958331afddcf43c6ea8ca16a3295389">DSSState::nStates</a>, <a class="el" href="structDSSState.html#a1826ea9f42742e49cc15b29e4553cf8c">DSSState::nSwitches</a>, <a class="el" href="structDSSState.html#aff27c1ac0f8da096dbed841d36c0347b">DSSState::postInit</a>, <a class="el" href="structDSSState.html#aab3dc1f1aab03ee9de204b3c50d36413">DSSState::presetDc</a>, <a class="el" href="structDSSState.html#ab73c265c9c87a914b816dc861359273b">DSSState::presetOnly</a>, <a class="el" href="namespacedqsym__detail.html#a82b5af7de897a493fbec070de515102a">dqsym_detail::refreshSparse()</a>, <a class="el" href="structDSSState.html#a3faceff8fc45c35ff1dce183796f622d">DSSState::resumePhysical</a>, <a class="el" href="structDSSState.html#a264a21878536c0097ed9b1e29a4832f9">DSSState::swVec</a>, <a class="el" href="structDSSState.html#a02a5af6899730b8b3e29739338290e87">DSSState::swVecOld</a>, <a class="el" href="structDSSState.html#ad96a8a556a6d43b0a50d3ccbe384391f">DSSState::useSparseA</a>, <a class="el" href="structDSSState.html#a4e0b457b72b863703f008a41506649a0">DSSState::useSparseB</a>, <a class="el" href="structDSSState.html#ad128b5de5577711ef30c6145e1851203">DSSState::useSparseC</a>, <a class="el" href="structDSSState.html#afacfcb3735a53bf79ca01fe162ae36a0">DSSState::useSparseD</a>, <a class="el" href="structDSSState.html#aca78f3f73e48fbc3c060999e91a17070">DSSState::want_pre</a>, <a class="el" href="structDSSState.html#aac16c9708d487d6b7dcf01a0487ff51f">DSSState::x_buf</a>, <a class="el" href="structDSSState.html#a5d7401e3fa1f5d1cf9b23eb9dcab678c">DSSState::x_old</a>, <a class="el" href="structDSSState.html#a6ca383074d41273f5019a18c777d05d3">DSSState::y_buf</a>, <a class="el" href="structDSSState.html#ae0e7d375f01175fd38397ac8eb12702a">DSSState::y_pre</a>, <a class="el" href="structDSSState.html#ac740f25ce6cf1c31a8a417ff8cc97c8c">DSSState::yswitch</a>, and <a class="el" href="structDSSState.html#a1d7c0390f36fc0b0ac4b300af07d7fee">DSSState::zeroOnSwitch</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga7238534427f5a438feec580fc2a9754c">example_DQsym_DSSS2()</a>, <a class="el" href="group__examples.html#ga5c63291787c353f33196f0db383b5bd8">example_DQsym_math_operations()</a>, <a class="el" href="group__examples.html#gab48889de1011f367a9d9dffaf2084b39">example_DQsym_RLC()</a>, and <a class="el" href="#aa85a3782e9dcda6a6b25b0fc4c502a8e">run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#ga7238534427f5a438feec580fc2a9754c">example_DQsym_DSSS2()</a>, <a class="el" href="group__examples.html#ga5c63291787c353f33196f0db383b5bd8">example_DQsym_math_operations()</a>, <a class="el" href="group__examples.html#gab48889de1011f367a9d9dffaf2084b39">example_DQsym_RLC()</a>, and <a class="el" href="#ac4b3508c6800247385968372e405ee3f">runImpl()</a>.</p>
+
+</div>
+</div>
+<a id="a36e284b1a7a1a82df8b36bdc60aa32ae" name="a36e284b1a7a1a82df8b36bdc60aa32ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36e284b1a7a1a82df8b36bdc60aa32ae">&#9670;&#160;</a></span>exportConverterCSV()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DQsym::exportConverterCSV </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>One CSV per <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> with its terminal quantities (t, Vdc, vd, vq, id, iq, idc, P, Q) in the converter's own dq frame; P, Q delivered to the AC side, idc = 3 iSigma_z. </p>
+
+<p class="reference">References <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>.</p>
 
 </div>
 </div>
@@ -451,9 +464,51 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="Writer_8cpp.html#a59bb054a106edfbdeec449b97610c049">write_file()</a>.</p>
+<p class="reference">References <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>, and <a class="el" href="Writer_8cpp.html#a59bb054a106edfbdeec449b97610c049">write_file()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, and <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>.</p>
+
+</div>
+</div>
+<a id="ab031b98ab453703059935c5aa53c88de" name="ab031b98ab453703059935c5aa53c88de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab031b98ab453703059935c5aa53c88de">&#9670;&#160;</a></span>exportInjectionCSV()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DQsym::exportInjectionCSV </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>For each RES plant write files/&lt;id&gt;_injection.csv with t, v_re, v_im, i_re, i_im, P, Q (positive-sequence fundamental phasors). </p>
+
+<p class="reference">References <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>.</p>
+
+</div>
+</div>
+<a id="a1265dc10f70d8ae91ef9cb5b3e1ce108" name="a1265dc10f70d8ae91ef9cb5b3e1ce108"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1265dc10f70d8ae91ef9cb5b3e1ce108">&#9670;&#160;</a></span>exportPlantStatesCSV()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DQsym::exportPlantStatesCSV </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>One CSV per plant that is not an <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> (PV, wind, 2LC, generator, ...) with its packed dq state x and input u at each stored step: t, x0..x(n-1), u0..u(m-1), in the element's own layout. </p>
+
+<p class="reference">References <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>.</p>
 
 </div>
 </div>
@@ -501,7 +556,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Returns whether at least one simulation has completed. </p>
-<dl class="section return"><dt>Returns</dt><dd>True after <a class="el" href="#aa85a3782e9dcda6a6b25b0fc4c502a8e" title="Runs the full DQsym time-domain simulation.">run()</a> succeeds at least once. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>True after <a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af" title="Runs the full DQsym time-domain simulation.">run()</a> succeeds at least once. </dd></dl>
 
 </div>
 </div>
@@ -528,9 +583,9 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="classNetwork.html#a873788f619be364da103c5cbd5a70b73">Network::get_ac_grid_names()</a>, <a class="el" href="classNetwork.html#af0d1cc957c7b0b64f894e2135b0857b9">Network::get_ac_grids()</a>, <a class="el" href="classNetwork.html#a49b31ad917e5975bdb33a69e06b2d9c0">Network::get_converters()</a>, <a class="el" href="classNetwork.html#ab95e84d80ae93aa4f90e034d2c1c5cb9">Network::get_dc_grid_names()</a>, <a class="el" href="classNetwork.html#a8a31db6f64a063845ba2d237b41c7be6">Network::get_dc_grids()</a>, and <a class="el" href="classNetwork.html#a229c363132c2dedc788f9b9551f557bd">Network::is_area_empty()</a>.</p>
+<p class="reference">References <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="classNetwork.html#a9dc54f3f79af4c64b5791ed2d828e21e">Network::get_ac_grid_names()</a>, <a class="el" href="classNetwork.html#af0d1cc957c7b0b64f894e2135b0857b9">Network::get_ac_grids()</a>, <a class="el" href="classNetwork.html#a49b31ad917e5975bdb33a69e06b2d9c0">Network::get_converters()</a>, <a class="el" href="classNetwork.html#afc2705a861ac540136b0e32114523d7b">Network::get_dc_grid_names()</a>, <a class="el" href="classNetwork.html#a8a31db6f64a063845ba2d237b41c7be6">Network::get_dc_grids()</a>, and <a class="el" href="classNetwork.html#a229c363132c2dedc788f9b9551f557bd">Network::is_area_empty()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>, and <a class="el" href="#abe957db3849736e7dc92a8d774d10f23">plot()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>, <a class="el" href="#abe957db3849736e7dc92a8d774d10f23">plot()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
 
 </div>
 </div>
@@ -551,7 +606,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Opens an interactive plot of the most recent simulation results. </p>
 
-<p class="reference">References <a class="el" href="#acda0714d8fb452c14f5eee608f549760">DQsym()</a>, <a class="el" href="structDQsymResult.html#aa3fc87d536691a2c15a7811f810953ba">DQsymResult::cfg</a>, <a class="el" href="structDQsymResult.html#a7b4e3297e1d9459de88c36e541a3ea8f">DQsymResult::DSSabcHist</a>, <a class="el" href="structConfig.html#a4fbaef8bb7383d4c0a5e5ac61410fd40">Config::dt</a>, <a class="el" href="#a68f6bd14f1fc9201c12fb1cd13252ab0">initialize()</a>, <a class="el" href="classNetwork.html#a31caf1f33480d64be5b4ad8c19186997">Network::liveFlag()</a>, <a class="el" href="Visualization_8cpp.html#aed81150469e3ce8077a5dcf0317ce109">plot_abc_groups_implot()</a>, <a class="el" href="structConfig.html#a14b597c6969db0ce5aff262a86b473e9">Config::resumeX</a>, <a class="el" href="#aa85a3782e9dcda6a6b25b0fc4c502a8e">run()</a>, <a class="el" href="structConfig.html#ad5ef86d9e5efe30a31070f2c4acf49fd">Config::t_end</a>, <a class="el" href="structConfig.html#a06bd5e00598163f473f30069abf1ab8f">Config::t_start</a>, <a class="el" href="structDQsymResult.html#a71208b6c1c0b666545b644f816830e07">DQsymResult::time</a>, and <a class="el" href="structDQsymResult.html#a15edd7ca42a2f274e9943ba7df42d68b">DQsymResult::xHist</a>.</p>
+<p class="reference">References <a class="el" href="#acda0714d8fb452c14f5eee608f549760">DQsym()</a>, <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="structConfig.html#a4fbaef8bb7383d4c0a5e5ac61410fd40">Config::dt</a>, <a class="el" href="#a68f6bd14f1fc9201c12fb1cd13252ab0">initialize()</a>, <a class="el" href="classNetwork.html#a31caf1f33480d64be5b4ad8c19186997">Network::liveFlag()</a>, <a class="el" href="namespacedqsym__detail.html#a759c83ec9f33d557da2433e6b664095f">dqsym_detail::mergeDQsymResults()</a>, <a class="el" href="namespacedqsym__detail.html#aa652ba899579619b72e5a2110015800f">dqsym_detail::nearestTimeIndex()</a>, <a class="el" href="Visualization_8cpp.html#aed81150469e3ce8077a5dcf0317ce109">plot_abc_groups_implot()</a>, <a class="el" href="namespacedqsym__detail.html#a249719b7ddb47bc913279fbffa0e9f24">dqsym_detail::restoreMmcControllers()</a>, <a class="el" href="structConfig.html#a14b597c6969db0ce5aff262a86b473e9">Config::resumeX</a>, <a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af">run()</a>, <a class="el" href="structConfig.html#ad5ef86d9e5efe30a31070f2c4acf49fd">Config::t_end</a>, and <a class="el" href="structConfig.html#a06bd5e00598163f473f30069abf1ab8f">Config::t_start</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga7238534427f5a438feec580fc2a9754c">example_DQsym_DSSS2()</a>, <a class="el" href="group__examples.html#ga5c63291787c353f33196f0db383b5bd8">example_DQsym_math_operations()</a>, <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, <a class="el" href="group__examples.html#gab48889de1011f367a9d9dffaf2084b39">example_DQsym_RLC()</a>, and <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>.</p>
 
@@ -584,14 +639,14 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aa85a3782e9dcda6a6b25b0fc4c502a8e" name="aa85a3782e9dcda6a6b25b0fc4c502a8e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa85a3782e9dcda6a6b25b0fc4c502a8e">&#9670;&#160;</a></span>run()</h2>
+<a id="ad959023b3d9c78f9c829f2a9f64634af" name="ad959023b3d9c78f9c829f2a9f64634af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad959023b3d9c78f9c829f2a9f64634af">&#9670;&#160;</a></span>run()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structDQsymResult.html">DQsymResult</a> DQsym::run </td>
+          <td class="memname">const <a class="el" href="structDQsymResult.html">DQsymResult</a> &amp; DQsym::run </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structConfig.html">Config</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cfg</em></span></td><td>)</td>
           <td></td>
@@ -606,11 +661,40 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Time histories of states, breaker positions, and abc waveforms. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Time histories of states, breaker positions, and abc waveforms. Runs the simulation; the result is kept (<a class="el" href="#ae00ae8cf8b87a453aea01bc24765beb2" title="Returns the result of the last completed simulation.">getResult()</a>) and returned by reference. </dd></dl>
 
-<p class="reference">References <a class="el" href="structConfig.html#a231a9f33b529bf25ee721e834c5011f7">Config::breakerFunction</a>, <a class="el" href="structDQsymResult.html#aca4fcd1b14e5875a5b3cb2c0f83b3261">DQsymResult::brkHistory</a>, <a class="el" href="classStateSpaceModel.html#ab7b99ff129db00fbbc744035a0133fef">StateSpaceModel::buildInputVector()</a>, <a class="el" href="structDQsymResult.html#aa3fc87d536691a2c15a7811f810953ba">DQsymResult::cfg</a>, <a class="el" href="Differential__equations_8cpp.html#a265b748155b39ebe0c0f56e0a0f97491">discretizeABCD()</a>, <a class="el" href="DQsym__Conversion__Functions_8cpp.html#a066b5bb76dc7a7a918052ff3137c9e63">dqn2abc_group_into()</a>, <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0">DQsym</a>, <a class="el" href="structDQsymResult.html#a7b4e3297e1d9459de88c36e541a3ea8f">DQsymResult::DSSabcHist</a>, <a class="el" href="#aa34071635a70deb54633f90a9232866b">DSSS()</a>, <a class="el" href="structConfig.html#a4fbaef8bb7383d4c0a5e5ac61410fd40">Config::dt</a>, <a class="el" href="structConfig.html#a40b38ffe278d1435d5ad7baab060b3d3">Config::f</a>, <a class="el" href="classMMC.html#a41c4aee863e9c00a3f2518c3f6da07f0">MMC::fillPlantFromHarmonics()</a>, <a class="el" href="classStateSpaceModel.html#af23a6079c03a787553665ce2dbbb82f0">StateSpaceModel::formState()</a>, <a class="el" href="classStateSpaceModel.html#ac4aa0c2b2db01767466c115c24322165">StateSpaceModel::getA()</a>, <a class="el" href="classStateSpaceModel.html#a940eaf0b6e8499e5e2e2a12c5089b15b">StateSpaceModel::getB()</a>, <a class="el" href="classStateSpaceModel.html#a4dc51226b69311b9e7b6e28f224d310f">StateSpaceModel::getInputGroups()</a>, <a class="el" href="classMMC.html#a257b369d32ce3bb74fa0034970107041">MMC::getNumberOfInternalStates()</a>, <a class="el" href="classStateSpaceModel.html#a93c6e2feb1838f13fc413ff4b12f7bbf">StateSpaceModel::getStateIndex()</a>, <a class="el" href="structDQsymResult.html#a0fb2bac666064baa55adbcbe3b9c1c28">DQsymResult::inputHist</a>, <a class="el" href="structConfig.html#afba288490f97ae769fa71c267ce53771">Config::nKeep</a>, <a class="el" href="structConfig.html#af5e814996fce3243ae0e6b1d8db44ef5">Config::outputBuses</a>, <a class="el" href="structConfig.html#a14b597c6969db0ce5aff262a86b473e9">Config::resumeX</a>, <a class="el" href="structDQsymResult.html#a2b7d1de97677849402c2d0814c599eb3">DQsymResult::stateHist</a>, <a class="el" href="classMMC.html#a07e8a418e66fc943ac007013952bbb4a">MMC::stepControllers()</a>, <a class="el" href="structConfig.html#abb55ed930334e304e2624b1d21a9be0f">Config::swOffRes</a>, <a class="el" href="structConfig.html#ad20b216a7849d6c0039bc2930b1f2e29">Config::swOnRes</a>, <a class="el" href="structConfig.html#ac47cf64d3fd697745ac29a52902f3f7a">Config::swType</a>, <a class="el" href="structConfig.html#ad5ef86d9e5efe30a31070f2c4acf49fd">Config::t_end</a>, <a class="el" href="structConfig.html#a06bd5e00598163f473f30069abf1ab8f">Config::t_start</a>, <a class="el" href="structDQsymResult.html#a71208b6c1c0b666545b644f816830e07">DQsymResult::time</a>, <a class="el" href="classMMC.html#a441781fe192798df954f5e9508b0987d">MMC::x_ctrl_dqsym_</a>, and <a class="el" href="structDQsymResult.html#a15edd7ca42a2f274e9943ba7df42d68b">DQsymResult::xHist</a>.</p>
+<p class="reference">References <a class="el" href="structConfig.html#a231a9f33b529bf25ee721e834c5011f7">Config::breakerFunction</a>, <a class="el" href="structConfig.html#a4433deb3a8fa0c1684a49f81bce64cc5">Config::dcBalancePass</a>, <a class="el" href="structConfig.html#a21e2f768528fe633a263638806daca5f">Config::dcHolderPower</a>, <a class="el" href="structConfig.html#af7341804b9231059186b42dff0cf3540">Config::dcTerminalVoltage</a>, <a class="el" href="structConfig.html#a4fbaef8bb7383d4c0a5e5ac61410fd40">Config::dt</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="#a8361baa93d2f1b61325a1f2223e637f6">lastStepTime_</a>, <a class="el" href="structConfig.html#a353ef625d7de8f1860778165081bf72a">Config::operatingPointOnly</a>, <a class="el" href="structDSSState.html#adf32b05796d843a1ae39db98a210b866">DSSState::outputScale</a>, <a class="el" href="structConfig.html#a08edb25285ff6a67d853117ffb889b71">Config::outputStep</a>, <a class="el" href="#ac4b3508c6800247385968372e405ee3f">runImpl()</a>, and <a class="el" href="structConfig.html#a06bd5e00598163f473f30069abf1ab8f">Config::t_start</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>, and <a class="el" href="#abe957db3849736e7dc92a8d774d10f23">plot()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>, <a class="el" href="#abe957db3849736e7dc92a8d774d10f23">plot()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
+
+</div>
+</div>
+<a id="ac4b3508c6800247385968372e405ee3f" name="ac4b3508c6800247385968372e405ee3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4b3508c6800247385968372e405ee3f">&#9670;&#160;</a></span>runImpl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structDQsymResult.html">DQsymResult</a> &amp; DQsym::runImpl </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structConfig.html">Config</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cfg</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>One run with the step of <code class="param">cfg</code> (<a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af" title="Runs the full DQsym time-domain simulation.">run()</a> repeats it with a smaller step after an early divergence). </p>
+<p>&lt; input row of each plant's Norton source (harmonic column 1)</p>
+<p>&lt; network output per unit source change of this step (Dd column)</p>
+<p>&lt; plant terminal voltage per unit source change</p>
+<p>&lt; MMCs whose start carries the capacitor-voltage ripple</p>
+<p>&lt; one-step response of the <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> bus voltages to the internal voltages</p>
+<p>&lt; breaker state it was measured for</p>
+
+<p class="reference">References <a class="el" href="namespacedqsym__detail.html#a897931a87e26a66ed23df2e9f5bde616">dqsym_detail::abcGroupsForOutputs()</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a888f31bfee4ea7988c684370f104e993">dqsym_detail::MmcStepInfo::acBus</a>, <a class="el" href="classMMC.html#ac98ecf960f7b2b58e115dff8ee2b8aa3">MMC::acSeriesImpedance()</a>, <a class="el" href="classMMC.html#a77caeb6516c83ecee0edc41404224bfb">MMC::armResistance()</a>, <a class="el" href="Differential__equations_8cpp.html#a1290fe7b2a0a80927dc1d3dd68452fc4">balancedEigenvalues()</a>, <a class="el" href="structConfig.html#a231a9f33b529bf25ee721e834c5011f7">Config::breakerFunction</a>, <a class="el" href="structDQsymResult.html#a36dcee7387fb50becca28c107126c1f5">DQsymResult::brkHistory</a>, <a class="el" href="classStateSpaceModel.html#a7d00d07d96d4e7ba67f4ac8a8f52772b">StateSpaceModel::buildInputVector()</a>, <a class="el" href="structdqsym__detail_1_1Injector.html#a9071cacba166008c0215a96b853d0c1c">dqsym_detail::Injector::bus</a>, <a class="el" href="classStateSpaceModel.html#a45890716db0e9970bb0af78bb091254d">StateSpaceModel::busVoltageRows()</a>, <a class="el" href="classStateSpaceModel.html#ade7f2217174971a9476dda2a5c4c0294">StateSpaceModel::busVoltageStateScale()</a>, <a class="el" href="structDSSState.html#ae4bbaef9ad672b95674f61b26b82e3b1">DSSState::Cds</a>, <a class="el" href="structDSSState.html#a4fe225c92a4484315df79e02fcf60ed0">DSSState::Cds_sp</a>, <a class="el" href="structDQsymResult.html#aa3fc87d536691a2c15a7811f810953ba">DQsymResult::cfg</a>, <a class="el" href="classMMC.html#a4f58cbc9501f564d2878cbadb412a70c">MMC::controlsDcVoltage()</a>, <a class="el" href="DQsym__Conversion__Functions_8cpp.html#a4e0a79b596bc0b283103cb01eec28c65">convertToPhasor()</a>, <a class="el" href="structConfig.html#a3a6b9c045fd1b053a9b924c5516b8654">Config::couplingOrder</a>, <a class="el" href="structdqsym__detail_1_1Injector.html#a17d3dd5d18056b8af34cd900b476ea74">dqsym_detail::Injector::Cs</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a6a7cd1869eb3d18c6764e8ef7648943a">dqsym_detail::MmcStepInfo::Cs</a>, <a class="el" href="structdqsym__detail_1_1Injector.html#a823ed033ba70390f084145e6fb2ec5ea">dqsym_detail::Injector::CsDc</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a83f64b30f39f31306cb41fc2e8ac5ecf">dqsym_detail::MmcStepInfo::CsDc</a>, <a class="el" href="structConfig.html#a4433deb3a8fa0c1684a49f81bce64cc5">Config::dcBalancePass</a>, <a class="el" href="structdqsym__detail_1_1Injector.html#af3b2f316249ffc8ac4f75c9e2ee46a6c">dqsym_detail::Injector::dcBus</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#abadeee5228c705eb0896f6d3cdb75462">dqsym_detail::MmcStepInfo::dcBus</a>, <a class="el" href="structdqsym__detail_1_1Injector.html#afbee89c0c940284f94772af70830ffc9">dqsym_detail::Injector::dcGrid</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#adabe3da343d3dcbc0ec71ed9590cfdd1">dqsym_detail::MmcStepInfo::dcGrid</a>, <a class="el" href="structConfig.html#a21e2f768528fe633a263638806daca5f">Config::dcHolderPower</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a59f7a0177e8d2b339ae80863e3c55b14">dqsym_detail::MmcStepInfo::dcSourceAtBus</a>, <a class="el" href="namespacedqsym__detail.html#a9fe9d0cfd3a330a9ca79892f2629b957">dqsym_detail::dcTerminalBus()</a>, <a class="el" href="structConfig.html#af7341804b9231059186b42dff0cf3540">Config::dcTerminalVoltage</a>, <a class="el" href="structDSSState.html#a1c75cb5620d8c54f7acabfef350705ae">DSSState::Dds</a>, <a class="el" href="structDSSState.html#a1426de91425e8f675ec9f53d1300873b">DSSState::Dds_sp</a>, <a class="el" href="Differential__equations_8cpp.html#a265b748155b39ebe0c0f56e0a0f97491">discretizeABCD()</a>, <a class="el" href="classElement.html#a215b133c677361d07ce4429a282f9e64">Element::dqInjectionConductance()</a>, <a class="el" href="classElement.html#a1b296937671bbabe28a7bca6a78ffc49">Element::dqInjectionCoupleDc()</a>, <a class="el" href="classElement.html#ad482c435675c60a3ffe05f44f2fcd69c">Element::dqInjectionStart()</a>, <a class="el" href="classElement.html#a92a1bdce1696abb8be85adfc5fcbb434">Element::dqInjectionVoltage()</a>, <a class="el" href="DQsym__Conversion__Functions_8cpp.html#a066b5bb76dc7a7a918052ff3137c9e63">dqn2abc_group_into()</a>, <a class="el" href="classElement.html#ac9b8302a1aac2fd57034cf183a377fc5">Element::dqReference()</a>, <a class="el" href="classElement.html#acb1f5d5cf1c4eb7a9df56518f3f31386">Element::dqSetReference()</a>, <a class="el" href="classMMC.html#ad4983b1b66249403e2b61e9023cb5e97">MMC::dqSetReference()</a>, <a class="el" href="State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0">DQsym</a>, <a class="el" href="classMMC.html#a2c0ac68884013dba56cffc55dbb21922">MMC::dqsymPreviewEmf()</a>, <a class="el" href="structdqsym__detail_1_1Injector.html#a4e55e2789d5a97ee249134783bf43d69">dqsym_detail::Injector::Ds</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a081d8a592f5fa648f1e94744327c9c2d">dqsym_detail::MmcStepInfo::Ds</a>, <a class="el" href="structdqsym__detail_1_1Injector.html#af20f2698d0b5676a3cfb8331eb277e00">dqsym_detail::Injector::DsDc</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#aba2de959b58ee3619d33c07cec3c73cf">dqsym_detail::MmcStepInfo::DsDc</a>, <a class="el" href="structDQsymResult.html#a330e7c9ea2af6a1c0f8252ddae48c32c">DQsymResult::DSSabcHist</a>, <a class="el" href="#ac8cb4f894299043c4089c2b5c226d372">DSSS()</a>, <a class="el" href="structConfig.html#a4fbaef8bb7383d4c0a5e5ac61410fd40">Config::dt</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#adc53790a0951b003a8b46c2d2e47c62d">dqsym_detail::MmcStepInfo::emfCol</a>, <a class="el" href="classStateSpaceModel.html#a87dac00913a7b48996752ebf02430c86">StateSpaceModel::expandedRowOfRawState()</a>, <a class="el" href="structConfig.html#a40b38ffe278d1435d5ad7baab060b3d3">Config::f</a>, <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>, <a class="el" href="classMMC.html#a41c4aee863e9c00a3f2518c3f6da07f0">MMC::fillPlantFromHarmonics()</a>, <a class="el" href="classStateSpaceModel.html#af23a6079c03a787553665ce2dbbb82f0">StateSpaceModel::formState()</a>, <a class="el" href="classStateSpaceModel.html#ac4aa0c2b2db01767466c115c24322165">StateSpaceModel::getA()</a>, <a class="el" href="classStateSpaceModel.html#a940eaf0b6e8499e5e2e2a12c5089b15b">StateSpaceModel::getB()</a>, <a class="el" href="classBus.html#aee85c8861b6cbf04d2add0bb9fcb02d8">Bus::getBusLocation()</a>, <a class="el" href="classElement.html#acc1ef043c2919010234ee64fc112316c">Element::getConnections()</a>, <a class="el" href="classStateSpaceModel.html#a4dc51226b69311b9e7b6e28f224d310f">StateSpaceModel::getInputGroups()</a>, <a class="el" href="classMMC.html#a257b369d32ce3bb74fa0034970107041">MMC::getNumberOfInternalStates()</a>, <a class="el" href="classConverter.html#a8edd228aeb2abb08d83bfababe26d909">Converter::getP()</a>, <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, <a class="el" href="classConverter.html#a7f71d4272e2b5e41be1e5d850f210997">Converter::getQ()</a>, <a class="el" href="classStateSpaceModel.html#a93c6e2feb1838f13fc413ff4b12f7bbf">StateSpaceModel::getStateIndex()</a>, <a class="el" href="classStateSpaceModel.html#a4f6337b477a919a07cd7a64ab2208cf9">StateSpaceModel::getStateMap()</a>, <a class="el" href="classConverter.html#a866460fae088097940281f5625f46564">Converter::getVdc()</a>, <a class="el" href="classMMC.html#af3f95a2f4c09d739aefacfbc600f7d6f">MMC::hasDcDroop()</a>, <a class="el" href="classMMC.html#ad84f037c9b83dc64a947f2f3a292cb00">MMC::hasGfm()</a>, <a class="el" href="structConfig.html#a85c0ad4cbcfc78c1aa08366e44c8466a">Config::initSteadyState</a>, <a class="el" href="structDQsymResult.html#a2994907053df40f2c0d624fe75392804">DQsymResult::injectionHist</a>, <a class="el" href="structDQsymResult.html#a0fb2bac666064baa55adbcbe3b9c1c28">DQsymResult::inputHist</a>, <a class="el" href="classBus.html#a1065c5e116b1a771cf616f3bea62fe50">Bus::isGround()</a>, <a class="el" href="classSource__base.html#a855f1b2f279d837b8c79f909714f101d">Source_base::isIdealSource()</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="#a8361baa93d2f1b61325a1f2223e637f6">lastStepTime_</a>, <a class="el" href="namespacedqsym__detail.html#aaeea18ea90637645f643c2067a7fbd7e">dqsym_detail::missingVoltageFormingAreas()</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a8dc379753d16adefee7fb6f4c2cfc4d0">dqsym_detail::MmcStepInfo::mmc</a>, <a class="el" href="namespacedqsym__detail.html#a51309d8802628a001d4e2425c54e5756">dqsym_detail::mmcDcPowerIn()</a>, <a class="el" href="structConfig.html#a2a0f049921126cb94cafb6c383ec1de3">Config::mmcMeasurementFilterHz</a>, <a class="el" href="structDQsymResult.html#a3c714b8c2b8d0a1db9a9a80c90d83891">DQsymResult::mmcNames</a>, <a class="el" href="structConfig.html#a395e018bb349a15dafa902664f5d9181">Config::mmcPllRelease</a>, <a class="el" href="structConfig.html#a2ff3f71f4c8e5082feb2e246427d19f8">Config::mmcPrechargeVoltage</a>, <a class="el" href="structConfig.html#a6f6b4f1f49e2a2dc9cf2f2251bd2e3a7">Config::mmcPredictor</a>, <a class="el" href="structConfig.html#a6807500bbf9ef2068f8dadee5322540a">Config::mmcStartRamp</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a007281bc8ed8143fcb35e2983405c02a">dqsym_detail::MmcStepInfo::name</a>, <a class="el" href="structConfig.html#afba288490f97ae769fa71c267ce53771">Config::nKeep</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a64d391af72fbb9d800771210840042cf">dqsym_detail::MmcStepInfo::nPlantStates</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a474daba0660532532b37605ee71420da">dqsym_detail::MmcStepInfo::nStateGroups</a>, <a class="el" href="classStateSpaceModel.html#a6dcf9c163f2b722ce4b816a483974367">StateSpaceModel::numberOfScalarStates()</a>, <a class="el" href="structConfig.html#a2d2dbf7a79c91a06454d66231a0c3aed">Config::omega</a>, <a class="el" href="classMMC.html#a990391e1f570df56523e44371103cb73">MMC::operatingGridVoltageDq()</a>, <a class="el" href="structConfig.html#a353ef625d7de8f1860778165081bf72a">Config::operatingPointOnly</a>, <a class="el" href="structConfig.html#af5e814996fce3243ae0e6b1d8db44ef5">Config::outputBuses</a>, <a class="el" href="structDSSState.html#adf32b05796d843a1ae39db98a210b866">DSSState::outputScale</a>, <a class="el" href="structConfig.html#a08edb25285ff6a67d853117ffb889b71">Config::outputStep</a>, <a class="el" href="classElement.html#ab25ea0aa30f4843a0e41f474c72a36bf">Element::portStateSpace()</a>, <a class="el" href="classStateSpaceModel.html#abdf5c2ac54935d0efbce31fe948245f8">StateSpaceModel::requireTimeDomainModels()</a>, <a class="el" href="structConfig.html#a280dc9a5ee8362dd5f9add4c9c09e0a8">Config::resOperatingPointFromPowerFlow</a>, <a class="el" href="namespacedqsym__detail.html#a3f0230a47d07ec84beeba2d76c8e5147">dqsym_detail::resPowerFlow()</a>, <a class="el" href="structConfig.html#a14b597c6969db0ce5aff262a86b473e9">Config::resumeX</a>, <a class="el" href="#ac4b3508c6800247385968372e405ee3f">runImpl()</a>, <a class="el" href="classStateSpaceModel.html#a4feb53e51216342ee40f6d1585d81800">StateSpaceModel::setConstraintDecay()</a>, <a class="el" href="classMMC.html#a153e2e41dfb8cbf885b7edb545257547">MMC::setDqsymPllRelease()</a>, <a class="el" href="classMMC.html#a5a19d15c594887e1d0c2dc59af487f8a">MMC::setDqsymStartRamp()</a>, <a class="el" href="classMMC.html#ab2657d280434fbe698127da8ffa57ee4">MMC::setInstantaneousMeasurement()</a>, <a class="el" href="structConfig.html#a8a06c75f1a81110ab3d82e17ae6414c6">Config::setpointEvents</a>, <a class="el" href="structConfig.html#ac4b621eef51942866849aae3ad1520fe">Config::signalBuses</a>, <a class="el" href="structConfig.html#a194d6636849d806d0ed3f1a18c812ae7">Config::signalElements</a>, <a class="el" href="structConfig.html#a676b92e3578bee11c256d66048ca0949">Config::signalsFile</a>, <a class="el" href="structDQsymResult.html#a2b7d1de97677849402c2d0814c599eb3">DQsymResult::stateHist</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a1ee865b6ff28374c6696625987a1c17a">dqsym_detail::MmcStepInfo::stateStartRow</a>, <a class="el" href="classMMC.html#ac6b00c8619554c53a651bd745c7468e9">MMC::stepControllers()</a>, <a class="el" href="structConfig.html#a30ac67d57d1492d55413731744f120c2">Config::storeHistory</a>, <a class="el" href="structConfig.html#a71bbc9f84a15261ffb4b10574e8469aa">Config::switchEvents</a>, <a class="el" href="structConfig.html#abb55ed930334e304e2624b1d21a9be0f">Config::swOffRes</a>, <a class="el" href="structConfig.html#ad20b216a7849d6c0039bc2930b1f2e29">Config::swOnRes</a>, <a class="el" href="structConfig.html#ac47cf64d3fd697745ac29a52902f3f7a">Config::swType</a>, <a class="el" href="structConfig.html#ad5ef86d9e5efe30a31070f2c4acf49fd">Config::t_end</a>, <a class="el" href="structConfig.html#a06bd5e00598163f473f30069abf1ab8f">Config::t_start</a>, <a class="el" href="structDQsymResult.html#a71208b6c1c0b666545b644f816830e07">DQsymResult::time</a>, <a class="el" href="structDSSState.html#ad128b5de5577711ef30c6145e1851203">DSSState::useSparseC</a>, <a class="el" href="structDSSState.html#afacfcb3735a53bf79ca01fe162ae36a0">DSSState::useSparseD</a>, <a class="el" href="structDSSState.html#af9d30c7f4fc3e43a526a486f945646a0">DSSState::version</a>, <a class="el" href="structdqsym__detail_1_1MmcStepInfo.html#a729aa653d1c04d92c7e9e3a0847a93dd">dqsym_detail::MmcStepInfo::vgCol</a>, <a class="el" href="classMMC.html#ac29bcbbec6a71a8904212c4730c5b4a6">MMC::wantsInstantaneousMeasurement()</a>, <a class="el" href="structConfig.html#a433365a3b77ab4db39c6890016ec9573">Config::weakGridSubsteps</a>, <a class="el" href="classMMC.html#a441781fe192798df954f5e9508b0987d">MMC::x_ctrl_dqsym_</a>, <a class="el" href="structDSSState.html#a5d7401e3fa1f5d1cf9b23eb9dcab678c">DSSState::x_old</a>, <a class="el" href="structDQsymResult.html#a62b3f92748c8132deca1e8065443937e">DQsymResult::xHist</a>, and <a class="el" href="structDSSState.html#ae0e7d375f01175fd38397ac8eb12702a">DSSState::y_pre</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af">run()</a>, and <a class="el" href="#ac4b3508c6800247385968372e405ee3f">runImpl()</a>.</p>
 
 </div>
 </div>
@@ -630,15 +714,33 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Store externally computed results so <a class="el" href="#abe957db3849736e7dc92a8d774d10f23" title="Opens an interactive plot of the most recent simulation results.">plot()</a>/exportCSV() can be used. </p>
-<p>Used by low-level DSSS examples that build abc histories outside <a class="el" href="#aa85a3782e9dcda6a6b25b0fc4c502a8e" title="Runs the full DQsym time-domain simulation.">run()</a>. </p>
+<p>Used by low-level DSSS examples that build abc histories outside <a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af" title="Runs the full DQsym time-domain simulation.">run()</a>. </p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga7238534427f5a438feec580fc2a9754c">example_DQsym_DSSS2()</a>, <a class="el" href="group__examples.html#ga5c63291787c353f33196f0db383b5bd8">example_DQsym_math_operations()</a>, and <a class="el" href="group__examples.html#gab48889de1011f367a9d9dffaf2084b39">example_DQsym_RLC()</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a8361baa93d2f1b61325a1f2223e637f6" name="a8361baa93d2f1b61325a1f2223e637f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8361baa93d2f1b61325a1f2223e637f6">&#9670;&#160;</a></span>lastStepTime_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double DQsym::lastStepTime_ = 0.0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ad959023b3d9c78f9c829f2a9f64634af">run()</a>, and <a class="el" href="#ac4b3508c6800247385968372e405ee3f">runImpl()</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>harmony/src/Solver/DQsym/<a class="el" href="DQsym_8h_source.html">DQsym.h</a></li>
 <li>harmony/src/Solver/DQsym/<a class="el" href="DQsym_8cpp.html">DQsym.cpp</a></li>
+<li>harmony/src/Solver/DQsym/<a class="el" href="DQsym__results_8cpp.html">DQsym_results.cpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

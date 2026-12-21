@@ -2,10 +2,12 @@ var Stability__certificate_8h =
 [
     [ "CertificateSweep", "structCertificateSweep.html", "structCertificateSweep" ],
     [ "OperatingRegionSample", "structOperatingRegionSample.html", "structOperatingRegionSample" ],
+    [ "deviceOpenLoopRhpPoles", "Stability__certificate_8h.html#aaaa96d92faa1a98ed41f3cf8cda095a0", null ],
     [ "dwHermitianMargin", "Stability__certificate_8h.html#a791ed24fea807cc228debbb18922e9af", null ],
     [ "elementAdmittance", "Stability__certificate_8h.html#ad951389b396bf8a135aac5bf6a4feeaf", null ],
     [ "extractAcDqBlock", "Stability__certificate_8h.html#a60724f9c87f91cdb9532213ba6c1ccc5", null ],
     [ "finalizeCertificateSweep", "Stability__certificate_8h.html#a5dfd2af6318c5db4b18230bd0d6ed069", null ],
+    [ "loadConventionAdmittance", "Stability__certificate_8h.html#a7a42d106bffa2797e37b8f4c02b537d1", null ],
     [ "maxEigenPhaseDeg", "Stability__certificate_8h.html#a071c2a378f44f5d3ee528d75e83f9141", null ],
     [ "passivityIndex", "Stability__certificate_8h.html#a896b79a06c4e87a742403db3eecfdf14", null ],
     [ "plot_certificate_dw_shell", "Stability__certificate_8h.html#af3a74dd34cb0480af187776166c93c9e", null ],

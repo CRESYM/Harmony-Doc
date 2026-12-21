@@ -96,29 +96,41 @@ $(function(){initNavTree('Visualization_8h.html','',''); });
 <p>Interactive ImGui/ImPlot visualization for solver results.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;Eigen/Dense&gt;</code><br />
+<code>#include &quot;<a class="el" href="Opf__pair__table_8h_source.html">Solver/OPF/Opf_pair_table.h</a>&quot;</code><br />
 <code>#include &lt;complex&gt;</code><br />
 <code>#include &lt;filesystem&gt;</code><br />
 <code>#include &lt;functional&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for Visualization.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="Visualization_8h__incl.png" border="0" usemap="#aharmony_2src_2ui_2Visualization_8h" loading="lazy" alt=""/></div>
 <map name="aharmony_2src_2ui_2Visualization_8h" id="aharmony_2src_2ui_2Visualization_8h">
-<area shape="rect" title="Interactive ImGui/ImPlot visualization for solver results." alt="" coords="225,5,443,33"/>
-<area shape="rect" title=" " alt="" coords="5,81,108,109"/>
-<area shape="poly" title=" " alt="" coords="285,36,122,79,120,74,284,31"/>
-<area shape="rect" title=" " alt="" coords="131,81,208,109"/>
-<area shape="poly" title=" " alt="" coords="307,33,214,77,212,72,302,34"/>
-<area shape="rect" title=" " alt="" coords="233,81,322,109"/>
-<area shape="poly" title=" " alt="" coords="326,32,298,71,295,67,321,35"/>
-<area shape="rect" title=" " alt="" coords="347,81,433,109"/>
-<area shape="poly" title=" " alt="" coords="345,31,373,70,368,68,343,36"/>
-<area shape="rect" title=" " alt="" coords="457,81,515,109"/>
-<area shape="poly" title=" " alt="" coords="362,31,448,74,443,74,360,36"/>
-<area shape="rect" title=" " alt="" coords="539,81,601,109"/>
-<area shape="poly" title=" " alt="" coords="376,31,527,79,521,80,376,36"/>
+<area shape="rect" title="Interactive ImGui/ImPlot visualization for solver results." alt="" coords="299,5,518,33"/>
+<area shape="rect" title=" " alt="" coords="5,90,108,117"/>
+<area shape="poly" title=" " alt="" coords="331,35,232,57,120,84,109,87,107,82,118,78,231,51,336,32"/>
+<area shape="rect" href="Opf__pair__table_8h.html" title="Table over the bus pairs of a grid that holds only the pairs joined by a branch." alt="" coords="132,81,283,126"/>
+<area shape="poly" title=" " alt="" coords="374,35,275,77,273,72,379,32"/>
+<area shape="rect" title=" " alt="" coords="260,174,320,201"/>
+<area shape="poly" title=" " alt="" coords="402,33,310,163,306,159,397,34"/>
+<area shape="rect" title=" " alt="" coords="344,174,406,201"/>
+<area shape="poly" title=" " alt="" coords="408,32,383,160,378,157,404,35"/>
+<area shape="rect" title=" " alt="" coords="408,90,486,117"/>
+<area shape="poly" title=" " alt="" coords="416,31,437,76,432,75,414,36"/>
+<area shape="rect" title=" " alt="" coords="510,90,600,117"/>
+<area shape="poly" title=" " alt="" coords="433,31,521,82,516,82,432,36"/>
+<area shape="rect" title=" " alt="" coords="624,90,710,117"/>
+<area shape="poly" title=" " alt="" coords="457,31,613,78,623,84,617,83,612,84,456,36"/>
+<area shape="rect" title=" " alt="" coords="734,90,792,117"/>
+<area shape="poly" title=" " alt="" coords="516,31,617,50,723,78,729,83,724,82,721,84,616,55,516,36"/>
+<area shape="rect" title=" " alt="" coords="58,174,143,201"/>
+<area shape="poly" title=" " alt="" coords="182,125,131,166,128,162,177,127"/>
+<area shape="rect" title=" " alt="" coords="167,174,236,201"/>
+<area shape="poly" title=" " alt="" coords="208,124,206,160,201,157,204,128"/>
+<area shape="poly" title=" " alt="" coords="230,124,268,163,263,162,228,129"/>
+<area shape="poly" title=" " alt="" coords="252,124,337,166,332,167,251,129"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -126,54 +138,65 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="Visualization_8h__dep__incl.png" border="0" usemap="#aharmony_2src_2ui_2Visualization_8hdep" loading="lazy" alt=""/></div>
 <map name="aharmony_2src_2ui_2Visualization_8hdep" id="aharmony_2src_2ui_2Visualization_8hdep">
-<area shape="rect" title="Interactive ImGui/ImPlot visualization for solver results." alt="" coords="912,5,1131,33"/>
-<area shape="rect" href="Converter_8cpp.html" title="Implementation of Base class for power electronic converters with state&#45;space models." alt="" coords="174,90,357,134"/>
-<area shape="poly" title=" " alt="" coords="895,26,652,46,511,62,370,84,336,91,334,87,369,78,510,56,652,40,900,24"/>
-<area shape="rect" href="Element_8cpp.html" title="Implementation of Abstract base class for all electrical network components." alt="" coords="382,90,549,134"/>
-<area shape="poly" title=" " alt="" coords="894,32,737,53,562,84,532,91,530,86,561,78,736,48,899,30"/>
-<area shape="rect" href="Stability__certificate_8h.html" title="Device&#45;level passivity / phase / geometric metrics and plots." alt="" coords="573,81,724,143"/>
-<area shape="poly" title=" " alt="" coords="931,37,839,59,737,84,725,87,723,82,736,78,838,54,936,36"/>
-<area shape="rect" href="DQsym_8cpp.html" title="Implementation of Dynamic phasor (DQsym) time&#45;domain solver with switch handling." alt="" coords="748,90,900,134"/>
-<area shape="poly" title=" " alt="" coords="982,39,873,91,871,86,977,41"/>
-<area shape="rect" href="Powerflow__solver_8cpp.html" title="Implementation of the PowerFlow OPF solver algorithms." alt="" coords="924,90,1119,134"/>
-<area shape="poly" title=" " alt="" coords="1023,46,1024,90,1019,87,1020,50"/>
-<area shape="rect" href="Stability__estimate_8cpp.html" title="MIMO impedance&#45;based stability assessment via unified MNA." alt="" coords="1144,81,1315,143"/>
-<area shape="poly" title=" " alt="" coords="1066,37,1163,80,1158,81,1066,42"/>
-<area shape="rect" href="Visualization_8cpp.html" title="Implementation of Interactive ImGui/ImPlot visualization for solver results." alt="" coords="1340,98,1573,126"/>
-<area shape="poly" title=" " alt="" coords="1106,34,1328,78,1403,97,1398,97,1326,84,1106,39"/>
-<area shape="rect" href="cli_8cpp.html" title="Implementation of the unified Harmony command&#45;line interface." alt="" coords="1597,98,1761,126"/>
-<area shape="poly" title=" " alt="" coords="1146,24,1354,42,1471,58,1586,78,1646,97,1641,97,1585,84,1470,63,1353,48,1147,29"/>
-<area shape="rect" href="harmony__launcher_8cpp.html" title="HarmonyUI launcher: pick examples/JSON, run solvers, optional plots and PNG export." alt="" coords="1785,90,1965,134"/>
-<area shape="poly" title=" " alt="" coords="1146,20,1277,25,1434,36,1605,53,1774,78,1811,89,1805,89,1773,84,1604,58,1434,41,1276,31,1146,25"/>
-<area shape="rect" href="Device__gate_8h.html" title="Workflow 1 — local device gate before interconnect / PnP." alt="" coords="227,191,374,252"/>
-<area shape="poly" title=" " alt="" coords="556,145,375,202,373,197,561,142"/>
-<area shape="rect" href="example__certificate__figures_8cpp.html" title="All five certificate workflows + paper&#45;style figures." alt="" coords="399,410,570,472"/>
-<area shape="poly" title=" " alt="" coords="556,148,502,174,472,192,459,218,451,247,449,276,450,306,460,363,474,411,470,408,455,364,445,307,443,276,446,246,454,216,468,189,499,169,561,146"/>
-<area shape="rect" href="Local__vs__system_8h.html" title="Workflow 5 — local device certificate vs system H = Y Z_eq benchmark." alt="" coords="482,191,634,252"/>
-<area shape="poly" title=" " alt="" coords="615,153,585,192,581,188,611,156"/>
-<area shape="rect" href="Operating__region_8h.html" title="Workflow 3 — certified (P,Q) region / post&#45;OPF screening." alt="" coords="658,191,818,252"/>
-<area shape="poly" title=" " alt="" coords="684,152,715,191,710,190,682,157"/>
-<area shape="rect" href="Stability__certificate_8cpp.html" title="Device certificate metrics and paper&#45;style ImPlot figures." alt="" coords="842,191,993,252"/>
-<area shape="poly" title=" " alt="" coords="738,146,845,190,839,190,738,152"/>
-<area shape="rect" href="Tuning__assistant_8h.html" title="Workflow 4 — GFM droop tuning to restore device certificates." alt="" coords="1017,191,1165,252"/>
-<area shape="poly" title=" " alt="" coords="739,140,814,156,874,164,932,172,1005,188,1020,194,1014,194,1004,193,931,178,873,169,814,161,739,146"/>
+<area shape="rect" title="Interactive ImGui/ImPlot visualization for solver results." alt="" coords="1259,5,1478,33"/>
+<area shape="rect" href="Converter_8cpp.html" title="Implementation of Base class for power electronic converters with state&#45;space models." alt="" coords="107,90,291,134"/>
+<area shape="poly" title=" " alt="" coords="1241,25,750,47,491,63,303,84,268,91,265,87,303,78,491,58,749,42,1246,23"/>
+<area shape="rect" href="Dynamic__device_8cpp.html" title="Eigen analysis, participation factors and state labels shared by the dynamic devices." alt="" coords="315,90,483,134"/>
+<area shape="poly" title=" " alt="" coords="1241,21,1092,26,904,36,699,54,496,84,463,91,461,86,494,78,699,48,904,30,1092,21,1246,20"/>
+<area shape="rect" href="Element_8cpp.html" title="Implementation of Abstract base class for all electrical network components." alt="" coords="507,90,675,134"/>
+<area shape="poly" title=" " alt="" coords="1241,25,986,43,836,60,688,84,656,91,654,86,686,78,835,54,986,38,1246,23"/>
+<area shape="rect" href="Stability__certificate_8h.html" title="Device&#45;level passivity / phase / geometric metrics and plots." alt="" coords="698,81,849,143"/>
+<area shape="poly" title=" " alt="" coords="1241,29,1062,49,961,64,862,84,850,87,848,82,861,78,961,59,1062,44,1246,28"/>
+<area shape="rect" href="DQsym_8cpp.html" title="Implementation of Dynamic phasor (DQsym) time&#45;domain solver with switch handling." alt="" coords="874,90,1026,134"/>
+<area shape="poly" title=" " alt="" coords="1260,37,1154,58,1038,84,1011,91,1010,86,1037,78,1153,53,1265,35"/>
+<area shape="rect" href="DQsym__results_8cpp.html" title="DQsym results: snapshot linearisation, continuation of a run, CSV export and plots." alt="" coords="1049,90,1253,134"/>
+<area shape="poly" title=" " alt="" coords="1325,39,1204,91,1202,86,1320,40"/>
+<area shape="rect" href="Opf__results__csv_8cpp.html" title="OPF solution as CSV tables (bus voltages, flows, generation, converters)." alt="" coords="1276,90,1460,134"/>
+<area shape="poly" title=" " alt="" coords="1370,46,1371,90,1366,87,1367,50"/>
+<area shape="rect" href="Powerflow__solver_8cpp.html" title="Implementation of the PowerFlow OPF solver algorithms." alt="" coords="1484,90,1679,134"/>
+<area shape="poly" title=" " alt="" coords="1413,37,1533,89,1528,89,1413,42"/>
+<area shape="rect" href="Stability__estimate_8cpp.html" title="MIMO impedance&#45;based stability assessment via unified MNA." alt="" coords="1704,81,1875,143"/>
+<area shape="poly" title=" " alt="" coords="1467,34,1575,53,1692,78,1706,84,1701,84,1690,84,1574,59,1467,39"/>
+<area shape="rect" href="Stability__scan_8cpp.html" title="Stability boundary scan, see Stability_scan.h." alt="" coords="1900,81,2047,143"/>
+<area shape="poly" title=" " alt="" coords="1493,25,1680,43,1785,58,1888,78,1902,84,1897,84,1886,84,1784,64,1680,49,1493,30"/>
+<area shape="rect" href="Visualization_8cpp.html" title="Implementation of Interactive ImGui/ImPlot visualization for solver results." alt="" coords="2072,98,2305,126"/>
+<area shape="poly" title=" " alt="" coords="1493,24,1755,42,1907,58,2059,78,2141,97,2136,97,2059,84,1907,63,1754,48,1493,29"/>
+<area shape="rect" href="cli_8cpp.html" title="Implementation of the unified Harmony command&#45;line interface." alt="" coords="2329,98,2493,126"/>
+<area shape="poly" title=" " alt="" coords="1492,22,1930,42,2155,58,2318,78,2379,98,2374,97,2317,84,2154,64,1930,48,1493,27"/>
+<area shape="rect" href="harmony__launcher_8cpp.html" title="HarmonyUI launcher: pick examples/JSON, run solvers, optional plots and PNG export." alt="" coords="2517,90,2697,134"/>
+<area shape="poly" title=" " alt="" coords="1493,21,2023,40,2303,57,2418,67,2506,78,2544,89,2538,89,2505,84,2417,72,2302,62,2023,45,1493,26"/>
+<area shape="rect" href="Device__gate_8h.html" title="Workflow 1 — local device gate before interconnect / PnP." alt="" coords="320,191,467,252"/>
+<area shape="poly" title=" " alt="" coords="681,145,468,205,467,200,686,142"/>
+<area shape="rect" href="example__certificate__figures_8cpp.html" title="All five certificate workflows + paper&#45;style figures." alt="" coords="600,410,771,472"/>
+<area shape="poly" title=" " alt="" coords="717,151,700,172,688,192,678,220,672,249,668,309,673,365,680,411,676,408,667,365,663,309,666,248,673,218,683,190,696,169,712,154"/>
+<area shape="rect" href="analysis__computations_8cpp.html" title="equivalent_impedance, eigen_analysis and certificate JSON computations." alt="" coords="431,309,623,354"/>
+<area shape="poly" title=" " alt="" coords="702,149,643,193,613,222,585,254,543,311,539,306,581,250,609,218,640,189,698,152"/>
+<area shape="rect" href="Local__vs__system_8h.html" title="Workflow 5 — local device certificate vs system H = Y Z_eq benchmark." alt="" coords="698,191,850,252"/>
+<area shape="poly" title=" " alt="" coords="775,156,776,192,771,189,772,160"/>
+<area shape="rect" href="Operating__region_8h.html" title="Workflow 3 — certified (P,Q) region / post&#45;OPF screening." alt="" coords="874,191,1034,252"/>
+<area shape="poly" title=" " alt="" coords="838,148,906,190,901,190,837,154"/>
+<area shape="rect" href="Stability__certificate_8cpp.html" title="Device certificate metrics and paper&#45;style ImPlot figures." alt="" coords="1058,191,1209,252"/>
+<area shape="poly" title=" " alt="" coords="864,141,957,165,1046,188,1061,194,1055,194,1045,193,956,170,864,146"/>
+<area shape="rect" href="Tuning__assistant_8h.html" title="Workflow 4 — GFM droop tuning to restore device certificates." alt="" coords="1233,191,1381,252"/>
+<area shape="poly" title=" " alt="" coords="864,140,965,157,1044,164,1123,170,1221,188,1236,194,1230,194,1220,193,1122,176,1044,169,964,163,864,145"/>
 <area shape="rect" href="Device__gate_8cpp.html" title=" " alt="" coords="5,300,153,362"/>
-<area shape="poly" title=" " alt="" coords="223,261,143,302,140,298,226,257"/>
+<area shape="poly" title=" " alt="" coords="304,255,167,303,155,307,152,302,165,298,307,251"/>
 <area shape="rect" href="PnP__library_8h.html" title="Workflow 2 — catalog of device certificate results for plug&#45;and&#45;play." alt="" coords="177,309,357,354"/>
-<area shape="poly" title=" " alt="" coords="288,265,276,310,271,307,285,269"/>
-<area shape="poly" title=" " alt="" coords="338,262,370,299,462,410,457,409,366,302,336,267"/>
+<area shape="poly" title=" " alt="" coords="349,261,294,311,291,306,344,264"/>
+<area shape="poly" title=" " alt="" coords="392,266,399,316,407,340,421,360,460,392,505,414,554,427,603,437,597,437,553,432,503,419,457,396,417,364,403,342,394,318,389,270"/>
+<area shape="poly" title=" " alt="" coords="444,260,503,309,498,308,442,265"/>
 <area shape="rect" href="PnP__library_8cpp.html" title=" " alt="" coords="170,418,364,463"/>
 <area shape="poly" title=" " alt="" coords="269,367,269,419,265,417,265,371"/>
-<area shape="poly" title=" " alt="" coords="325,358,426,409,420,410,324,363"/>
-<area shape="poly" title=" " alt="" coords="537,265,523,301,505,359,492,411,488,408,500,357,518,299,533,268"/>
-<area shape="rect" href="Local__vs__system_8cpp.html" title=" " alt="" coords="532,300,684,362"/>
-<area shape="poly" title=" " alt="" coords="579,264,597,301,592,299,577,269"/>
-<area shape="poly" title=" " alt="" coords="737,266,725,317,714,342,698,364,670,388,638,406,604,420,570,430,569,424,602,415,636,401,667,383,694,360,710,339,720,316,733,269"/>
-<area shape="rect" href="Operating__region_8cpp.html" title=" " alt="" coords="759,300,919,362"/>
-<area shape="poly" title=" " alt="" coords="777,261,813,300,808,299,776,266"/>
-<area shape="poly" title=" " alt="" coords="1049,262,932,364,887,384,839,399,742,422,649,435,570,441,570,436,649,430,741,417,838,394,885,379,930,360,1044,263"/>
-<area shape="rect" href="Tuning__assistant_8cpp.html" title=" " alt="" coords="1017,300,1165,362"/>
-<area shape="poly" title=" " alt="" coords="1093,266,1093,301,1089,298,1089,270"/>
+<area shape="poly" title=" " alt="" coords="360,355,376,359,603,418,598,420,374,365,360,361"/>
+<area shape="poly" title=" " alt="" coords="754,265,739,301,697,412,694,408,734,299,750,268"/>
+<area shape="rect" href="Local__vs__system_8cpp.html" title=" " alt="" coords="748,300,900,362"/>
+<area shape="poly" title=" " alt="" coords="796,264,813,301,808,299,793,269"/>
+<area shape="poly" title=" " alt="" coords="953,266,942,318,930,342,914,364,883,390,847,409,809,423,772,432,771,427,807,418,845,404,880,385,910,360,926,340,937,316,949,270"/>
+<area shape="rect" href="Operating__region_8cpp.html" title=" " alt="" coords="975,300,1135,362"/>
+<area shape="poly" title=" " alt="" coords="993,261,1029,301,1024,299,992,266"/>
+<area shape="poly" title=" " alt="" coords="1265,262,1148,364,1101,384,1051,400,950,423,854,436,772,442,771,436,853,431,949,418,1050,395,1099,379,1146,360,1260,263"/>
+<area shape="rect" href="Tuning__assistant_8cpp.html" title=" " alt="" coords="1233,300,1381,362"/>
+<area shape="poly" title=" " alt="" coords="1309,266,1309,302,1305,298,1305,270"/>
 </map>
 </div>
 </div>
@@ -181,6 +204,10 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:NetworkLociPlotData" id="r_NetworkLociPlotData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNetworkLociPlotData.html">NetworkLociPlotData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Data of the network view of a stability cut (see network_loci_plot_implot).  <a href="structNetworkLociPlotData.html#details">More...</a><br /></td></tr>
+<tr class="memitem:StabilityScanPlotData" id="r_StabilityScanPlotData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStabilityScanPlotData.html">StabilityScanPlotData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Data of a stability scan (see stability_scan_plot_implot).  <a href="structStabilityScanPlotData.html#details">More...</a><br /></td></tr>
 <tr class="memitem:OPFVisualData" id="r_OPFVisualData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structOPFVisualData.html">OPFVisualData</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Container for all OPF topology and solution data needed by <a class="el" href="Visualization_8cpp.html#a115bac86617f40704e536c97eedd7170" title="Registers an &quot;AC/DC OPF&quot; network diagram tab in the visualization window.">viz_opf()</a>.  <a href="structOPFVisualData.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -212,6 +239,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a590c85047fae6fcb0f57be1d4b943a3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a Bode magnitude/phase plot in the visualization window.  <br /></td></tr>
 <tr class="memitem:a949c13c101f64f6d8afff8ce89a525f7" id="r_a949c13c101f64f6d8afff8ce89a525f7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a949c13c101f64f6d8afff8ce89a525f7">nyquist_plot_implot</a> (const std::vector&lt; std::vector&lt; std::complex&lt; double &gt; &gt; &gt; &amp;H_data, const std::vector&lt; std::string &gt; &amp;labels, const std::string &amp;title)</td></tr>
 <tr class="memdesc:a949c13c101f64f6d8afff8ce89a525f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a Nyquist plot in the visualization window.  <br /></td></tr>
+<tr class="memitem:a410aa67dbb145089ca0c91f25b6b5b71" id="r_a410aa67dbb145089ca0c91f25b6b5b71"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a410aa67dbb145089ca0c91f25b6b5b71">network_loci_plot_implot</a> (const <a class="el" href="structNetworkLociPlotData.html">NetworkLociPlotData</a> &amp;d, const std::string &amp;title)</td></tr>
+<tr class="memdesc:a410aa67dbb145089ca0c91f25b6b5b71"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classNetwork.html" title="Root network model holding buses, elements, and AC/DC grid hierarchy.">Network</a> view of a cut with many ports: characteristic loci around -1 (closest locus in red), the mode shape at the closest approach, min |1 + lambda| over frequency and the curve of the exact count.  <br /></td></tr>
+<tr class="memitem:a64c8584876b0b0b33daef3920830b317" id="r_a64c8584876b0b0b33daef3920830b317"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64c8584876b0b0b33daef3920830b317">stability_scan_plot_implot</a> (const <a class="el" href="structStabilityScanPlotData.html">StabilityScanPlotData</a> &amp;d, const std::string &amp;title)</td></tr>
+<tr class="memdesc:a64c8584876b0b0b33daef3920830b317"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stability scan: damping of the critical mode, distance to -1 and Z over the scan variable.  <br /></td></tr>
 <tr class="memitem:a4567c76b5f7159bc0a145c6b908443e4" id="r_a4567c76b5f7159bc0a145c6b908443e4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4567c76b5f7159bc0a145c6b908443e4">plot_eigenvalues_implot</a> (const std::vector&lt; std::complex&lt; double &gt; &gt; &amp;eigvals, const std::string &amp;title)</td></tr>
 <tr class="memdesc:a4567c76b5f7159bc0a145c6b908443e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plots eigenvalues in the complex plane.  <br /></td></tr>
 <tr class="memitem:a3fd400bc0ce80e1675e5dfb59a2c2d5f" id="r_a3fd400bc0ce80e1675e5dfb59a2c2d5f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fd400bc0ce80e1675e5dfb59a2c2d5f">plot_participation_factors_implot</a> (const std::vector&lt; std::vector&lt; double &gt; &gt; &amp;P, const std::vector&lt; std::string &gt; &amp;state_labels, const std::vector&lt; std::string &gt; &amp;mode_labels, const std::string &amp;title)</td></tr>
@@ -220,6 +251,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a4d302982e8a92cb47583841d39da4a3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plots multiple abc waveform groups on shared axes.  <br /></td></tr>
 <tr class="memitem:adcc3e98020829424eebe0229b4875838" id="r_adcc3e98020829424eebe0229b4875838"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcc3e98020829424eebe0229b4875838">viz_opf</a> (const <a class="el" href="structOPFVisualData.html">OPFVisualData</a> &amp;data)</td></tr>
 <tr class="memdesc:adcc3e98020829424eebe0229b4875838"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers an "AC/DC OPF" network diagram tab in the visualization window.  <br /></td></tr>
+<tr class="memitem:aae6032b991cdb5cab233e8a541b3be15" id="r_aae6032b991cdb5cab233e8a541b3be15"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae6032b991cdb5cab233e8a541b3be15">write_opf_results_csv</a> (const <a class="el" href="structOPFVisualData.html">OPFVisualData</a> &amp;data)</td></tr>
+<tr class="memdesc:aae6032b991cdb5cab233e8a541b3be15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the OPF solution as CSV tables in the output folder (used by the web GUI and scripts): opf_ac_buses.csv, opf_ac_branches.csv, opf_generators.csv, opf_dc_buses.csv, opf_dc_branches.csv, opf_converters.csv (MW, MVAr, p.u., degrees).  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Interactive ImGui/ImPlot visualization for solver results. </p>
@@ -317,7 +350,40 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, and <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4ceaa7e2e94fd6852b9d182c68c9b604">StabilityEstimate::bodeplotTF()</a>, and <a class="el" href="classElement.html#aaf6c7fa81aa57de1b1d0f8e17c9a1625">Element::plotYParameters()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a1120ad008207071e7d89cf7ba06a0bab">StabilityEstimate::bodeplotTF()</a>, and <a class="el" href="classElement.html#aaf6c7fa81aa57de1b1d0f8e17c9a1625">Element::plotYParameters()</a>.</p>
+
+</div>
+</div>
+<a id="a410aa67dbb145089ca0c91f25b6b5b71" name="a410aa67dbb145089ca0c91f25b6b5b71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a410aa67dbb145089ca0c91f25b6b5b71">&#9670;&#160;</a></span>network_loci_plot_implot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void network_loci_plot_implot </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structNetworkLociPlotData.html">NetworkLociPlotData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>d</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="classNetwork.html" title="Root network model holding buses, elements, and AC/DC grid hierarchy.">Network</a> view of a cut with many ports: characteristic loci around -1 (closest locus in red), the mode shape at the closest approach, min |1 + lambda| over frequency and the curve of the exact count. </p>
+
+<p class="reference">References <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, <a class="el" href="structNetworkLociPlotData.html#a7897480becb7d473e13a33deded70084">NetworkLociPlotData::f</a>, <a class="el" href="structNetworkLociPlotData.html#a8b64d71a2c6b66c584a20818633fe77c">NetworkLociPlotData::gridF</a>, <a class="el" href="structNetworkLociPlotData.html#a227a06e1e699a7d0d66e52f217c29a22">NetworkLociPlotData::gridPhaseDeg</a>, <a class="el" href="structNetworkLociPlotData.html#aa35df6579ad8ed7cee5adc96e58a01c8">NetworkLociPlotData::iMin</a>, <a class="el" href="structNetworkLociPlotData.html#a3543b57cc6b904bf7327df5793083316">NetworkLociPlotData::kMin</a>, <a class="el" href="structNetworkLociPlotData.html#a12b4cde7d7af935fa4d8338c6e8eca63">NetworkLociPlotData::lambda</a>, <a class="el" href="structNetworkLociPlotData.html#a70c4c1e15065bda441cd42a74b0b092c">NetworkLociPlotData::minDist</a>, <a class="el" href="structNetworkLociPlotData.html#af9ebc813246075296fd30d17aa7f94a2">NetworkLociPlotData::minDistance</a>, <a class="el" href="structNetworkLociPlotData.html#a0371b9d50266cd90dcd752455500a0fa">NetworkLociPlotData::modeShape</a>, <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>, and <a class="el" href="structNetworkLociPlotData.html#af14771950a265ca2e6f833e32151d1e2">NetworkLociPlotData::summary</a>.</p>
 
 </div>
 </div>
@@ -365,7 +431,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, and <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a50ef603d61ec6564705f4b16f7a5e8e7">StabilityEstimate::nyquistplotTF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#ab9ee8a0e69eaf3c95c4036238416e2b3">StabilityEstimate::nyquistplotTF()</a>.</p>
 
 </div>
 </div>
@@ -467,7 +533,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, and <a class="el" href="harmony__banner__gui_8h.html#a5d46b0b92b08ba5cfb2e32e93e3191d6">kHarmonyPlotEigenHeightPx</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classConverter.html#aade753232880aa032829949174c9e6ac">Converter::plotEigenvalues()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classDynamicDevice.html#a4ea88cdfc1e6ffe565ee136badf468a4">DynamicDevice::plotEigenvalues()</a>.</p>
 
 </div>
 </div>
@@ -521,7 +587,42 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, and <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classConverter.html#aa5d6b796944f25b836691e4326831408">Converter::plotParticipationFactors()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classDynamicDevice.html#a200bf5e7de90f55ea392757f3442dc01">DynamicDevice::plotParticipationFactors()</a>.</p>
+
+</div>
+</div>
+<a id="a64c8584876b0b0b33daef3920830b317" name="a64c8584876b0b0b33daef3920830b317"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64c8584876b0b0b33daef3920830b317">&#9670;&#160;</a></span>stability_scan_plot_implot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void stability_scan_plot_implot </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structStabilityScanPlotData.html">StabilityScanPlotData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>d</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Stability scan: damping of the critical mode, distance to -1 and Z over the scan variable. </p>
+
+<p class="reference">References <a class="el" href="structStabilityScanPlotData.html#a868cb071a3392e03a3999613b5e8347d">StabilityScanPlotData::acceptable</a>, <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, <a class="el" href="structStabilityScanPlotData.html#a05da3283c36b0b9af62e048e5043d7c6">StabilityScanPlotData::boundary</a>, <a class="el" href="structStabilityScanPlotData.html#ae691a69e9c29ce9689e102bee6686b11">StabilityScanPlotData::boundaryFound</a>, <a class="el" href="structStabilityScanPlotData.html#ac4068a0f2b604c94689eb72d5675725a">StabilityScanPlotData::criterion</a>, <a class="el" href="structStabilityScanPlotData.html#aaaafe4be1069409661ed9a7ab41d85d7">StabilityScanPlotData::minDistance</a>, <a class="el" href="structStabilityScanPlotData.html#a32b47fde5b8dae4017c20a652599afbd">StabilityScanPlotData::modeZetaPct</a>, <a class="el" href="structStabilityScanPlotData.html#a8c0f6c8cd3f63fb6185d2ff8d9648661">StabilityScanPlotData::summary</a>, <a class="el" href="structStabilityScanPlotData.html#a313492d150aa67b67b6dfc20738f063f">StabilityScanPlotData::threshold</a>, <a class="el" href="structStabilityScanPlotData.html#a2900b5d3e15c4b5c01468bcd865e4c9a">StabilityScanPlotData::unit</a>, <a class="el" href="structStabilityScanPlotData.html#aba556eeab8e89adba5c07b24b97442bd">StabilityScanPlotData::variable</a>, <a class="el" href="structStabilityScanPlotData.html#a766c79239067eaffe5e075de1413c524">StabilityScanPlotData::x</a>, and <a class="el" href="structStabilityScanPlotData.html#a09d6673864d8d56601373ecbfdcb6f80">StabilityScanPlotData::Z</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="Stability__scan_8cpp.html#a1c224490b3ff2f953cd8b215cc7b073b">runStabilityScan()</a>.</p>
 
 </div>
 </div>
@@ -603,7 +704,7 @@ Functions</h2></td></tr>
 <p>Returns whether the visualization window is currently open. </p>
 <dl class="section return"><dt>Returns</dt><dd>True if the GUI is running. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#a01f44f0677efeaf2e6fa8470df7bcbb0">runCppExample()</a>, and <a class="el" href="cli_8cpp.html#ab13468cb61957fb6003f6733d5d8c19b">runJsonSimulation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#a01f44f0677efeaf2e6fa8470df7bcbb0">runCppExample()</a>, and <a class="el" href="cli_8cpp.html#afd7edf776f0c7259835b72472dfac44c">runJsonSimulation()</a>.</p>
 
 </div>
 </div>
@@ -740,7 +841,7 @@ Functions</h2></td></tr>
 <p>Call at the end of <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a> to keep the process alive while the GUI is open.</p>
 <p>Blocks until the user closes the visualization window. </p>
 
-<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#a01f44f0677efeaf2e6fa8470df7bcbb0">runCppExample()</a>, and <a class="el" href="cli_8cpp.html#ab13468cb61957fb6003f6733d5d8c19b">runJsonSimulation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#a01f44f0677efeaf2e6fa8470df7bcbb0">runCppExample()</a>, and <a class="el" href="cli_8cpp.html#afd7edf776f0c7259835b72472dfac44c">runJsonSimulation()</a>.</p>
 
 </div>
 </div>
@@ -768,7 +869,30 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, <a class="el" href="structOPFVisualData.html#ac699921753d06a08823084599b0dc26e">OPFVisualData::baseMVA_ac</a>, <a class="el" href="structOPFVisualData.html#a9c916621bd21a32b85e965cace50a2a0">OPFVisualData::baseMW_dc</a>, <a class="el" href="structOPFVisualData.html#abb23cf52fb9a8f97a11b9626450e73b8">OPFVisualData::branch_dc</a>, <a class="el" href="structOPFVisualData.html#aa9182422c8ea4acba701e2a2e366dcb3">OPFVisualData::branch_entire_ac</a>, <a class="el" href="structOPFVisualData.html#af8d816f123d1b298cffbba33c8d65967">OPFVisualData::bus_dc</a>, <a class="el" href="structOPFVisualData.html#aefb8ea01885ca1f18839dbd60fcd4026">OPFVisualData::bus_entire_ac</a>, <a class="el" href="structOPFVisualData.html#a10c757486c065dd3f335042a73c805df">OPFVisualData::conv_dc</a>, <a class="el" href="structOPFVisualData.html#a3fad8fca4874c4ba22a548a45a06e8a2">OPFVisualData::gen_entire_ac</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="structOPFVisualData.html#a13fe9baeabd19c365edfc628a603ba3a">OPFVisualData::nbuses_ac</a>, <a class="el" href="structOPFVisualData.html#a0dab5117b304f8aed8b68cb0b85b7a01">OPFVisualData::nconvs_dc</a>, <a class="el" href="structOPFVisualData.html#ade4fe449b8ec1e0f2c815e8dfb9297e8">OPFVisualData::ngens_ac</a>, <a class="el" href="structOPFVisualData.html#a24e083de6d293249240d90a1ce488a16">OPFVisualData::ngrids</a>, <a class="el" href="structOPFVisualData.html#ae4b92c53607d264cf86dfc198d61acca">OPFVisualData::pgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a5f99a3fc7b47a600c941945317edf22f">OPFVisualData::pij_ac_k</a>, <a class="el" href="structOPFVisualData.html#ad371429467622105ef67f447187eeb62">OPFVisualData::pij_dc_k</a>, <a class="el" href="structOPFVisualData.html#a5f3bcbb3bb2524c36996d4d1b361660e">OPFVisualData::pol_dc</a>, <a class="el" href="structOPFVisualData.html#a2b456ab81e0e6986aed52e4d734577ea">OPFVisualData::ps_dc_k</a>, <a class="el" href="structOPFVisualData.html#a7655f9c4565765658416bd95983f2322">OPFVisualData::qgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a0da2b07ef9241195156bcda04ec0435a">OPFVisualData::qij_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1a3f8d69a2b72f85aeb46706a96bfb2a">OPFVisualData::qs_dc_k</a>, <a class="el" href="structOPFVisualData.html#a2b21ae020b1e536f1ed17542f14024f7">OPFVisualData::vn2_ac_k</a>, and <a class="el" href="structOPFVisualData.html#aaee86327bb5ebc8d49de21b311ece1c6">OPFVisualData::vn2_dc_k</a>.</p>
+<p class="reference">References <a class="el" href="Visualization_8cpp.html#a8cc2c27f026d9dd2bfe02bf1ed515d2d">add_tab()</a>, <a class="el" href="structOPFVisualData.html#ac699921753d06a08823084599b0dc26e">OPFVisualData::baseMVA_ac</a>, <a class="el" href="structOPFVisualData.html#a9c916621bd21a32b85e965cace50a2a0">OPFVisualData::baseMW_dc</a>, <a class="el" href="structOPFVisualData.html#abb23cf52fb9a8f97a11b9626450e73b8">OPFVisualData::branch_dc</a>, <a class="el" href="structOPFVisualData.html#aa9182422c8ea4acba701e2a2e366dcb3">OPFVisualData::branch_entire_ac</a>, <a class="el" href="structOPFVisualData.html#af8d816f123d1b298cffbba33c8d65967">OPFVisualData::bus_dc</a>, <a class="el" href="structOPFVisualData.html#aefb8ea01885ca1f18839dbd60fcd4026">OPFVisualData::bus_entire_ac</a>, <a class="el" href="structOPFVisualData.html#a10c757486c065dd3f335042a73c805df">OPFVisualData::conv_dc</a>, <a class="el" href="structOPFVisualData.html#a3fad8fca4874c4ba22a548a45a06e8a2">OPFVisualData::gen_entire_ac</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="structOPFVisualData.html#a13fe9baeabd19c365edfc628a603ba3a">OPFVisualData::nbuses_ac</a>, <a class="el" href="structOPFVisualData.html#a0dab5117b304f8aed8b68cb0b85b7a01">OPFVisualData::nconvs_dc</a>, <a class="el" href="structOPFVisualData.html#ade4fe449b8ec1e0f2c815e8dfb9297e8">OPFVisualData::ngens_ac</a>, <a class="el" href="structOPFVisualData.html#a24e083de6d293249240d90a1ce488a16">OPFVisualData::ngrids</a>, <a class="el" href="structOPFVisualData.html#ae4b92c53607d264cf86dfc198d61acca">OPFVisualData::pgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a43268a5e040cafa32bbac51a78fd713b">OPFVisualData::pij_ac_k</a>, <a class="el" href="structOPFVisualData.html#aff3b08f06ba83811f541e50a10226aab">OPFVisualData::pij_dc_k</a>, <a class="el" href="structOPFVisualData.html#a5f3bcbb3bb2524c36996d4d1b361660e">OPFVisualData::pol_dc</a>, <a class="el" href="structOPFVisualData.html#a2b456ab81e0e6986aed52e4d734577ea">OPFVisualData::ps_dc_k</a>, <a class="el" href="structOPFVisualData.html#a7655f9c4565765658416bd95983f2322">OPFVisualData::qgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1cad41f689f73d464b4194d13577232e">OPFVisualData::qij_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1a3f8d69a2b72f85aeb46706a96bfb2a">OPFVisualData::qs_dc_k</a>, <a class="el" href="structOPFVisualData.html#a2b21ae020b1e536f1ed17542f14024f7">OPFVisualData::vn2_ac_k</a>, and <a class="el" href="structOPFVisualData.html#aaee86327bb5ebc8d49de21b311ece1c6">OPFVisualData::vn2_dc_k</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPowerFlow.html#a184a2dcad77102442985168f421df1b2">PowerFlow::solve_opf()</a>.</p>
+
+</div>
+</div>
+<a id="aae6032b991cdb5cab233e8a541b3be15" name="aae6032b991cdb5cab233e8a541b3be15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae6032b991cdb5cab233e8a541b3be15">&#9670;&#160;</a></span>write_opf_results_csv()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void write_opf_results_csv </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structOPFVisualData.html">OPFVisualData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Write the OPF solution as CSV tables in the output folder (used by the web GUI and scripts): opf_ac_buses.csv, opf_ac_branches.csv, opf_generators.csv, opf_dc_buses.csv, opf_dc_branches.csv, opf_converters.csv (MW, MVAr, p.u., degrees). </p>
+
+<p class="reference">References <a class="el" href="structOPFVisualData.html#ac699921753d06a08823084599b0dc26e">OPFVisualData::baseMVA_ac</a>, <a class="el" href="structOPFVisualData.html#a9c916621bd21a32b85e965cace50a2a0">OPFVisualData::baseMW_dc</a>, <a class="el" href="structOPFVisualData.html#abb23cf52fb9a8f97a11b9626450e73b8">OPFVisualData::branch_dc</a>, <a class="el" href="structOPFVisualData.html#aa9182422c8ea4acba701e2a2e366dcb3">OPFVisualData::branch_entire_ac</a>, <a class="el" href="structOPFVisualData.html#af8d816f123d1b298cffbba33c8d65967">OPFVisualData::bus_dc</a>, <a class="el" href="structOPFVisualData.html#aefb8ea01885ca1f18839dbd60fcd4026">OPFVisualData::bus_entire_ac</a>, <a class="el" href="structOPFVisualData.html#a10c757486c065dd3f335042a73c805df">OPFVisualData::conv_dc</a>, <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>, <a class="el" href="structOPFVisualData.html#a3fad8fca4874c4ba22a548a45a06e8a2">OPFVisualData::gen_entire_ac</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="structOPFVisualData.html#a13fe9baeabd19c365edfc628a603ba3a">OPFVisualData::nbuses_ac</a>, <a class="el" href="structOPFVisualData.html#a54b0ca147a5a3ba25905f851b2679251">OPFVisualData::nbuses_dc</a>, <a class="el" href="structOPFVisualData.html#ade4fe449b8ec1e0f2c815e8dfb9297e8">OPFVisualData::ngens_ac</a>, <a class="el" href="structOPFVisualData.html#a24e083de6d293249240d90a1ce488a16">OPFVisualData::ngrids</a>, <a class="el" href="structOPFVisualData.html#ae4b92c53607d264cf86dfc198d61acca">OPFVisualData::pgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a43268a5e040cafa32bbac51a78fd713b">OPFVisualData::pij_ac_k</a>, <a class="el" href="structOPFVisualData.html#aff3b08f06ba83811f541e50a10226aab">OPFVisualData::pij_dc_k</a>, <a class="el" href="structOPFVisualData.html#a5f3bcbb3bb2524c36996d4d1b361660e">OPFVisualData::pol_dc</a>, <a class="el" href="structOPFVisualData.html#ae70bfbde52e8d6b4997376074ecfb8e1">OPFVisualData::pres_ac_k</a>, <a class="el" href="structOPFVisualData.html#a2b456ab81e0e6986aed52e4d734577ea">OPFVisualData::ps_dc_k</a>, <a class="el" href="structOPFVisualData.html#a7655f9c4565765658416bd95983f2322">OPFVisualData::qgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1cad41f689f73d464b4194d13577232e">OPFVisualData::qij_ac_k</a>, <a class="el" href="structOPFVisualData.html#a38fb40c48378a8ce2c46a3178718d9a6">OPFVisualData::qres_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1a3f8d69a2b72f85aeb46706a96bfb2a">OPFVisualData::qs_dc_k</a>, <a class="el" href="structOPFVisualData.html#a829c93e92dfc1af83f479b3a2db4afde">OPFVisualData::res_ac</a>, <a class="el" href="structOPFVisualData.html#aa5e060d8accff6a013fd00751498a6de">OPFVisualData::theta_ac_k</a>, <a class="el" href="structOPFVisualData.html#a9f23717d71f44f09a057a507425e5e40">OPFVisualData::v2c_dc_k</a>, <a class="el" href="structOPFVisualData.html#a2b21ae020b1e536f1ed17542f14024f7">OPFVisualData::vn2_ac_k</a>, and <a class="el" href="structOPFVisualData.html#aaee86327bb5ebc8d49de21b311ece1c6">OPFVisualData::vn2_dc_k</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="classPowerFlow.html#a184a2dcad77102442985168f421df1b2">PowerFlow::solve_opf()</a>.</p>
 

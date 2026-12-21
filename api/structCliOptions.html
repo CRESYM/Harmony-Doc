@@ -99,17 +99,21 @@ Collaboration diagram for CliOptions:</div>
 <div class="dyncontent">
 <div class="center"><img src="structCliOptions__coll__graph.png" border="0" usemap="#aCliOptions_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="aCliOptions_coll__map" id="aCliOptions_coll__map">
-<area shape="rect" title=" " alt="" coords="114,408,203,436"/>
-<area shape="rect" title=" " alt="" coords="31,254,118,282"/>
-<area shape="poly" title=" " alt="" coords="91,294,154,407,149,409,87,298"/>
-<area shape="rect" title=" " alt="" coords="5,106,144,151"/>
-<area shape="poly" title=" " alt="" coords="75,164,77,254,72,254,74,169"/>
-<area shape="rect" title=" " alt="" coords="142,246,343,291"/>
-<area shape="poly" title=" " alt="" coords="232,303,215,345,193,386,173,410,170,406,188,383,210,343,228,307"/>
-<area shape="rect" title=" " alt="" coords="178,114,307,142"/>
-<area shape="poly" title=" " alt="" coords="244,155,245,246,240,245,241,160"/>
-<area shape="rect" title=" " alt="" coords="223,5,262,33"/>
-<area shape="poly" title=" " alt="" coords="243,46,245,114,240,113,242,51"/>
+<area shape="rect" title=" " alt="" coords="290,408,378,436"/>
+<area shape="rect" title=" " alt="" coords="392,123,478,151"/>
+<area shape="poly" title=" " alt="" coords="458,161,465,174,468,198,465,222,452,310,439,347,411,386,395,400,376,410,374,405,392,396,407,383,434,344,447,309,459,222,463,198,459,175,456,166"/>
+<area shape="rect" title=" " alt="" coords="241,254,427,282"/>
+<area shape="poly" title=" " alt="" coords="409,159,395,176,344,256,340,252,391,173,405,163"/>
+<area shape="rect" title=" " alt="" coords="366,5,504,50"/>
+<area shape="poly" title=" " alt="" coords="437,63,438,124,433,122,434,68"/>
+<area shape="poly" title=" " alt="" coords="336,296,336,409,332,407,332,299"/>
+<area shape="rect" title=" " alt="" coords="115,123,244,151"/>
+<area shape="poly" title=" " alt="" coords="213,157,231,173,239,186,244,198,248,209,257,220,279,238,305,254,300,254,276,242,253,224,244,211,239,200,235,189,227,176,213,163"/>
+<area shape="rect" title=" " alt="" coords="5,246,207,291"/>
+<area shape="poly" title=" " alt="" coords="116,161,104,176,97,192,96,210,101,246,96,245,90,211,92,191,99,173,118,157"/>
+<area shape="rect" title=" " alt="" coords="160,14,199,42"/>
+<area shape="poly" title=" " alt="" coords="180,55,182,123,177,122,179,60"/>
+<area shape="poly" title=" " alt="" coords="127,301,161,344,182,365,204,382,247,402,292,415,287,415,245,407,201,387,178,369,157,348,126,306"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -122,6 +126,8 @@ Public Types</h2></td></tr>
 , <a class="el" href="#aaa0a4fbef8bcbf14766325348f28b793adb4a39bf594c9fbcf318dd39ea19fed3">Cpp</a>
 , <br />
 &#160;&#160;<a class="el" href="#aaa0a4fbef8bcbf14766325348f28b793aeed8d85b888a6c015834240885ee6333">Json</a>
+, <a class="el" href="#aaa0a4fbef8bcbf14766325348f28b793aad3d06d03d94223fa652babc913de686">Validate</a>
+, <a class="el" href="#aaa0a4fbef8bcbf14766325348f28b793a0ec5c74d6896d0a5d198bb75cef994be">StateNames</a>
 <br />
  }</td></tr>
 </table><table class="memberdecls">
@@ -131,6 +137,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:af927e002c304d96310a6594d329069e4" id="r_af927e002c304d96310a6594d329069e4"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af927e002c304d96310a6594d329069e4">target</a></td></tr>
 <tr class="memitem:aaaa587ace1d54271cd6f08e17571ec77" id="r_aaaa587ace1d54271cd6f08e17571ec77"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaaa587ace1d54271cd6f08e17571ec77">plot</a> = true</td></tr>
 <tr class="memitem:a6e1a73bd28679f73cacf36961c57c7d7" id="r_a6e1a73bd28679f73cacf36961c57c7d7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e1a73bd28679f73cacf36961c57c7d7">verbose</a> = false</td></tr>
+<tr class="memitem:a9e1f118154d522e24382ef4af18a47dc" id="r_a9e1f118154d522e24382ef4af18a47dc"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e1f118154d522e24382ef4af18a47dc">overrides</a></td></tr>
+<tr class="memdesc:a9e1f118154d522e24382ef4af18a47dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">From <span class="tt">--set NAME=VALUE</span> / <span class="tt">--set /json/pointer=VALUE</span> (applied in order).  <br /></td></tr>
 <tr class="memitem:a66d06f615dea35dd4467b842a3e31279" id="r_a66d06f615dea35dd4467b842a3e31279"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::filesystem::path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66d06f615dea35dd4467b842a3e31279">jsonPathOverrides</a></td></tr>
 <tr class="memdesc:a66d06f615dea35dd4467b842a3e31279"><td class="mdescLeft">&#160;</td><td class="mdescRight">From <span class="tt">--json-path</span> (replaces defaults when non-empty).  <br /></td></tr>
 <tr class="memitem:aed8b6fcaf76cf98cc9b04022b0315272" id="r_aed8b6fcaf76cf98cc9b04022b0315272"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::filesystem::path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed8b6fcaf76cf98cc9b04022b0315272">extraSearchPaths</a></td></tr>
@@ -164,6 +172,8 @@ Public Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="aaa0a4fbef8bcbf14766325348f28b793a783cfb3b8f5701f847b08491e7390160" name="aaa0a4fbef8bcbf14766325348f28b793a783cfb3b8f5701f847b08491e7390160"></a>ListJson&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aaa0a4fbef8bcbf14766325348f28b793adb4a39bf594c9fbcf318dd39ea19fed3" name="aaa0a4fbef8bcbf14766325348f28b793adb4a39bf594c9fbcf318dd39ea19fed3"></a>Cpp&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aaa0a4fbef8bcbf14766325348f28b793aeed8d85b888a6c015834240885ee6333" name="aaa0a4fbef8bcbf14766325348f28b793aeed8d85b888a6c015834240885ee6333"></a>Json&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aaa0a4fbef8bcbf14766325348f28b793aad3d06d03d94223fa652babc913de686" name="aaa0a4fbef8bcbf14766325348f28b793aad3d06d03d94223fa652babc913de686"></a>Validate&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aaa0a4fbef8bcbf14766325348f28b793a0ec5c74d6896d0a5d198bb75cef994be" name="aaa0a4fbef8bcbf14766325348f28b793a0ec5c74d6896d0a5d198bb75cef994be"></a>StateNames&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -216,6 +226,24 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>, and <a class="el" href="cli_8cpp.html#a2d6110b13347a3cfee48a356c72ebdb5">parseCli()</a>.</p>
+
+</div>
+</div>
+<a id="a9e1f118154d522e24382ef4af18a47dc" name="a9e1f118154d522e24382ef4af18a47dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e1f118154d522e24382ef4af18a47dc">&#9670;&#160;</a></span>overrides</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;std::string&gt; CliOptions::overrides</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>From <span class="tt">--set NAME=VALUE</span> / <span class="tt">--set /json/pointer=VALUE</span> (applied in order). </p>
 
 <p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>, and <a class="el" href="cli_8cpp.html#a2d6110b13347a3cfee48a356c72ebdb5">parseCli()</a>.</p>
 

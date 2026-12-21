@@ -110,8 +110,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa456da532345ff43afcc96bb5584aa7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of pins/phases on this bus.  <br /></td></tr>
 <tr class="memitem:aee85c8861b6cbf04d2add0bb9fcb02d8" id="r_aee85c8861b6cbf04d2add0bb9fcb02d8"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee85c8861b6cbf04d2add0bb9fcb02d8">getBusLocation</a> ()</td></tr>
 <tr class="memdesc:aee85c8861b6cbf04d2add0bb9fcb02d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the bus location label (e.g.  <br /></td></tr>
-<tr class="memitem:a5e7e848945058e168f426ba4f71cc9a0" id="r_a5e7e848945058e168f426ba4f71cc9a0"><td class="memItemLeft" align="right" valign="top">vector&lt; <a class="el" href="classElement.html">Element</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e7e848945058e168f426ba4f71cc9a0">getConnectedElements</a> ()</td></tr>
-<tr class="memdesc:a5e7e848945058e168f426ba4f71cc9a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a copy of the list of elements connected to this bus.  <br /></td></tr>
+<tr class="memitem:af6fb743d7bbf8cb9a1b9e3881d95201b" id="r_af6fb743d7bbf8cb9a1b9e3881d95201b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classElement.html">Element</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6fb743d7bbf8cb9a1b9e3881d95201b">getConnectedElements</a> ()</td></tr>
+<tr class="memdesc:af6fb743d7bbf8cb9a1b9e3881d95201b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a copy of the list of elements connected to this bus.  <br /></td></tr>
 <tr class="memitem:a7ee3b1036982c36d7800a26fa23fe0dc" id="r_a7ee3b1036982c36d7800a26fa23fe0dc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ee3b1036982c36d7800a26fa23fe0dc">operator==</a> (const char *name)</td></tr>
 <tr class="memdesc:a7ee3b1036982c36d7800a26fa23fe0dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compare this bus name to a C-string.  <br /></td></tr>
 <tr class="memitem:a0c5cdf677bb2acb47ae62b6790e0656d" id="r_a0c5cdf677bb2acb47ae62b6790e0656d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c5cdf677bb2acb47ae62b6790e0656d">setBusName</a> (const std::string &amp;name)</td></tr>
@@ -254,7 +254,7 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">Referenced by <a class="el" href="classPowerFlow.html#a6de2a36e01c2034f66d099ba7d730fb8">PowerFlow::addBusAC()</a>.</p>
+<p class="reference">References <a class="el" href="Location_8h.html#aa3d124d9c414a8ab9c8083837252a414">locationAreaNumber()</a>.</p>
 
 </div>
 </div>
@@ -286,7 +286,7 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">Referenced by <a class="el" href="classPowerFlow.html#a2fe9e18534c13d1972568d06c9be6049">PowerFlow::addBusDC()</a>.</p>
+<p class="reference">References <a class="el" href="Location_8h.html#aa3d124d9c414a8ab9c8083837252a414">locationAreaNumber()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +341,7 @@ Public Member Functions</h2></td></tr>
 <p>Get the bus location label (e.g. </p>
 <p>AC or DC grid). </p><dl class="section return"><dt>Returns</dt><dd>Location string. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, and <a class="el" href="Stability__estimate_8cpp.html#ac65b45747764281a6186f9b9088936cb">locStartsWith()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="Stability__estimate_8cpp.html#ac65b45747764281a6186f9b9088936cb">locStartsWith()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -371,12 +371,12 @@ Public Member Functions</h2></td></tr>
 <p>Get the bus name. </p>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classBus.html" title="A network node connecting one or more element terminals.">Bus</a> identifier string. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="classNetwork.html#a1fa8b1db47b94dc48b8422bb99cdbf0e">Network::addBus()</a>, <a class="el" href="classPowerFlow.html#a6de2a36e01c2034f66d099ba7d730fb8">PowerFlow::addBusAC()</a>, <a class="el" href="classPowerFlow.html#a2fe9e18534c13d1972568d06c9be6049">PowerFlow::addBusDC()</a>, <a class="el" href="classNetwork.html#abdabffdb66f3c32a367a24ae7d1a102a">Network::connectElementToBus()</a>, <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa11fc4683f416f2abe3b6286ff3bbc35">extendBusAC()</a>, <a class="el" href="classPowerFlow.html#a50ffdd2a1e4094659f6b6d3a9b052287">PowerFlow::make_Converter()</a>, <a class="el" href="classPowerFlow.html#a4c4ed48fba22845e5c30b802e4abc771">PowerFlow::make_Generator()</a>, <a class="el" href="classPowerFlow.html#a65917c3b700322cfee7141d55de131de">PowerFlow::make_Load()</a>, <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>, <a class="el" href="classPowerFlow.html#ac7050032818d134a4be28da88a635760">PowerFlow::make_RES()</a>, and <a class="el" href="classNetwork.html#a30e8692e80602031ead9b8b8f3c795ea">Network::printConnections()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="classNetwork.html#a1fa8b1db47b94dc48b8422bb99cdbf0e">Network::addBus()</a>, <a class="el" href="classNetwork.html#abdabffdb66f3c32a367a24ae7d1a102a">Network::connectElementToBus()</a>, <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>, <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>, and <a class="el" href="classNetwork.html#a30e8692e80602031ead9b8b8f3c795ea">Network::printConnections()</a>.</p>
 
 </div>
 </div>
-<a id="a5e7e848945058e168f426ba4f71cc9a0" name="a5e7e848945058e168f426ba4f71cc9a0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e7e848945058e168f426ba4f71cc9a0">&#9670;&#160;</a></span>getConnectedElements()</h2>
+<a id="af6fb743d7bbf8cb9a1b9e3881d95201b" name="af6fb743d7bbf8cb9a1b9e3881d95201b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6fb743d7bbf8cb9a1b9e3881d95201b">&#9670;&#160;</a></span>getConnectedElements()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -385,7 +385,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt; <a class="el" href="classElement.html">Element</a> * &gt; Bus::getConnectedElements </td>
+          <td class="memname">std::vector&lt; <a class="el" href="classElement.html">Element</a> * &gt; Bus::getConnectedElements </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -457,7 +457,7 @@ Public Member Functions</h2></td></tr>
 <p>Get the number of pins/phases on this bus. </p>
 <dl class="section return"><dt>Returns</dt><dd>Pin count. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classNetwork.html#a8f33a260a98e7b5541216554ddef2234">Network::addBusView()</a>, <a class="el" href="classNetwork.html#abdabffdb66f3c32a367a24ae7d1a102a">Network::connectElementToBus()</a>, <a class="el" href="classNetwork.html#a99ee058f65971e1302b1feeb38f21b1f">Network::deleteBus()</a>, <a class="el" href="classStateSpaceModel.html#af23a6079c03a787553665ce2dbbb82f0">StateSpaceModel::formState()</a>, and <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classNetwork.html#a8f33a260a98e7b5541216554ddef2234">Network::addBusView()</a>, <a class="el" href="classStateSpaceModel.html#a45890716db0e9970bb0af78bb091254d">StateSpaceModel::busVoltageRows()</a>, <a class="el" href="classNetwork.html#abdabffdb66f3c32a367a24ae7d1a102a">Network::connectElementToBus()</a>, <a class="el" href="classNetwork.html#a99ee058f65971e1302b1feeb38f21b1f">Network::deleteBus()</a>, <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>, <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>, <a class="el" href="classLoadPQ.html#ae9c21e6c733a06afb2ef18f61814c957">LoadPQ::writeMNAmatrix()</a>, and <a class="el" href="classTwoLC.html#a05c3e097ca13e9e2b72145392fde85f0">TwoLC::writeMNAmatrix()</a>.</p>
 
 </div>
 </div>
@@ -488,7 +488,7 @@ Public Member Functions</h2></td></tr>
 <p>Ground is detected when the bus name equals "gnd" (case-insensitive).</p>
 <dl class="section return"><dt>Returns</dt><dd>True if this bus is ground. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classNetwork.html#a8f33a260a98e7b5541216554ddef2234">Network::addBusView()</a>, <a class="el" href="Stability__estimate_8cpp.html#a04c88e65a05098543cd9e06635b0bd0d">assemblePassivePortY()</a>, <a class="el" href="classNetwork.html#a99ee058f65971e1302b1feeb38f21b1f">Network::deleteBus()</a>, and <a class="el" href="classStateSpaceModel.html#af23a6079c03a787553665ce2dbbb82f0">StateSpaceModel::formState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classNetwork.html#a8f33a260a98e7b5541216554ddef2234">Network::addBusView()</a>, <a class="el" href="Stability__estimate_8cpp.html#aa5bf09347fe30925b4a8b6b1dfccc39d">assemblePassivePortY()</a>, <a class="el" href="classStateSpaceModel.html#a45890716db0e9970bb0af78bb091254d">StateSpaceModel::busVoltageRows()</a>, <a class="el" href="classNetwork.html#a99ee058f65971e1302b1feeb38f21b1f">Network::deleteBus()</a>, <a class="el" href="State__Space__Model_8cpp.html#a8f0e5db4a4948dd1975f0fceb5ddc997">mergeBusCapacitors()</a>, <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>, <a class="el" href="classLoadPQ.html#ae9c21e6c733a06afb2ef18f61814c957">LoadPQ::writeMNAmatrix()</a>, and <a class="el" href="classTwoLC.html#a05c3e097ca13e9e2b72145392fde85f0">TwoLC::writeMNAmatrix()</a>.</p>
 
 </div>
 </div>
@@ -596,10 +596,13 @@ Public Member Functions</h2></td></tr>
 <p>Store OPF-related metadata for this bus (area, voltage limits, etc.). </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">info</td><td>Map of OPF parameter names to values. </td></tr>
+    <tr><td class="paramname">info</td><td>Map of OPF parameter names to values.</td></tr>
   </table>
   </dd>
 </dl>
+<p>A bus shunt is not OPF data: it is an element to ground (resistor, capacitor, inductor, load), which the OPF and the dynamic studies both use. </p>
+
+<p class="reference">Referenced by <a class="el" href="example__IEEE118_8cpp.html#ab08cece7a5a8b6836791b66d5bc4fa05">example_IEEE118()</a>, <a class="el" href="example__IEEE14__cgmes_8cpp.html#aa81215ff63a813639633f900c49adad6">example_IEEE14_cgmes()</a>, and <a class="el" href="example__IEEE14__hvdc__cgmes_8cpp.html#ac9664df6caa8f9ff5b175284bc27254b">example_IEEE14_hvdc_cgmes()</a>.</p>
 
 </div>
 </div>

@@ -19,7 +19,7 @@ var group__transmission =
         [ "ro", "classCable_1_1Insulator.html#a04c92aee73faa41d8dac216568df7fc8", null ]
       ] ],
       [ "Cable", "classCable.html#aff4a020b8835de1baefe722ece7bd45b", null ],
-      [ "Cable", "classCable.html#aeab53cc45bc16d69b9fc0a2aaa44ee27", null ],
+      [ "Cable", "classCable.html#aebb4504fc6c02f0221ac1f3f8ae2a58e", null ],
       [ "~Cable", "classCable.html#adbe9aa1012dd7e8bf15011d585502eb1", null ],
       [ "addConductor", "classCable.html#a05c2faac11149671671ea896dcb27d3e", null ],
       [ "addInsulator", "classCable.html#a3c9fbc18bbdf06190ffab83af6d0609a", null ],
@@ -34,11 +34,16 @@ var group__transmission =
       [ "getEliminate", "classCable.html#a217da57690909a7ca2fa8bc26ecba883", null ],
       [ "getInsulator", "classCable.html#a70716e3b87f7294aec4b7b71651f414f", null ],
       [ "getLength", "classCable.html#a667cccaa20f76415374e71d637a5a23b", null ],
+      [ "getNumberOfPlantStates", "classCable.html#a8b87031a309ae8d0f7b55ab7ffe9a4c6", null ],
       [ "getPositions", "classCable.html#a15e4de18aacf687b7748544b2cf54144", null ],
       [ "getType", "classCable.html#a28d27922ee40384233d0c6aef841490c", null ],
+      [ "hasDistributedModel", "classCable.html#af57bf7d5779bf56db16acf56d133fafa", null ],
       [ "hasProperty", "classCable.html#a54a1b74b7f72b612e3b7594cf4611b44", null ],
       [ "isConductor", "classCable.html#add90679dd9c9f55d615c22b9d08be2ec", null ],
       [ "isInsulator", "classCable.html#acf888e29b32b897c38a8704ac012330d", null ],
+      [ "opfPhaseConductors", "classCable.html#a4e31e7a2c33c142e493505abc22feb90", null ],
+      [ "perUnitLength", "classCable.html#a9424a97e61ac548183e15d4f836c4cb4", null ],
+      [ "portStateSpace", "classCable.html#a4d386a4e121f10d7e5a9b1daaff3130a", null ],
       [ "printElementValues", "classCable.html#ace7e378ee6b97495a825a6c7ad8b2366", null ],
       [ "removeConductor", "classCable.html#a53120966e3be5924b4ee959ebccc6f87", null ],
       [ "setConfiguration", "classCable.html#a0c7725535ec2b2676000e8af08971799", null ],
@@ -47,18 +52,53 @@ var group__transmission =
       [ "setLength", "classCable.html#a352e3fa16e581818fea63349e67c57ec", null ],
       [ "updateConductor", "classCable.html#a6f84e4f4eddcdb7a72e5c75c84bf6c8e", null ],
       [ "updateInsulator", "classCable.html#a9a57dceddef733de5dd9e50223873a63", null ],
-      [ "updateLayers", "classCable.html#a4619315dd890e34ae032e0efbc76e201", null ]
+      [ "updateLayers", "classCable.html#a4619315dd890e34ae032e0efbc76e201", null ],
+      [ "usesPortStateSpace", "classCable.html#ae6a1ccb82b02498ec3c177f844c402c2", null ],
+      [ "writeMNAmatrix", "classCable.html#ae02f2c4f3f10900a4d3cfd2034316737", null ]
     ] ],
     [ "Overhead_Line", "classOverhead__Line.html", [
-      [ "Overhead_Line", "classOverhead__Line.html#aca08e91e7b16e4863d6b730849857551", null ],
+      [ "Overhead_Line", "classOverhead__Line.html#a2b32540ffed22dcdb61ad8383790b517", null ],
       [ "~Overhead_Line", "classOverhead__Line.html#aa573c44800db40acef82b1e514d3fdcc", null ],
       [ "compute_y_parameters", "classOverhead__Line.html#aae41cb33b706008dddac3d3776e53531", null ],
-      [ "computePowerFlow", "classOverhead__Line.html#a9fb0f0eb28458b05df6311f3bab8a738", null ]
+      [ "computePowerFlow", "classOverhead__Line.html#a9fb0f0eb28458b05df6311f3bab8a738", null ],
+      [ "getNumberOfPlantStates", "classOverhead__Line.html#a52c67572cc6a12e8339615cbbb76a53f", null ],
+      [ "hasDistributedModel", "classOverhead__Line.html#a8d77966e3e86028fac7c3e7561eabe55", null ],
+      [ "perUnitLength", "classOverhead__Line.html#a025ba4d7969221753f2c778eccfef4dd", null ],
+      [ "portStateSpace", "classOverhead__Line.html#a8ac436e5ce3e398a9df9b1f363ef4964", null ],
+      [ "setShuntConductance", "classOverhead__Line.html#a30354bec23e3ce9871d07332f45a6c09", null ],
+      [ "setTransposed", "classOverhead__Line.html#a08edd713bdb03d4c2d6f54314fbccd23", null ],
+      [ "usesPortStateSpace", "classOverhead__Line.html#ae2b162384bb45d4759a884bb2ad3cfa3", null ],
+      [ "writeMNAmatrix", "classOverhead__Line.html#a52e30a3cd4f19fc52a47d1d529191b01", null ]
+    ] ],
+    [ "PiLine", "classPiLine.html", [
+      [ "PiLine", "classPiLine.html#a27c73a373edc7f6e6d43b72ece3c862b", null ],
+      [ "~PiLine", "classPiLine.html#a7be2018bda2eccab529f610b82f9bc66", null ],
+      [ "endCapacitance", "classPiLine.html#a3ba93f2f82564b77fc07d9f31430aa72", null ],
+      [ "endStampCapacitance", "classPiLine.html#a7f4cf8bd04c8bf2da215ed189b2f9560", null ],
+      [ "getNumberOfPlantStates", "classPiLine.html#a5d8b1b0ebaa3e7cbd01709aea1cf85d1", null ],
+      [ "hasDistributedModel", "classPiLine.html#afc8d0b150365908310afe87427412aed", null ],
+      [ "portStateSpace", "classPiLine.html#a55a105b4fa1f66808b6a2a64b1de66ab", null ],
+      [ "setEndStampCapacitance", "classPiLine.html#ab040baeeb79bb073dc8dd54af8e00a99", null ],
+      [ "writeMNAmatrix", "classPiLine.html#a912a75137a08c601e042dd8e242fd9cc", null ]
     ] ],
     [ "TransmissionLine", "classTransmissionLine.html", [
+      [ "DataOnly", "structTransmissionLine_1_1DataOnly.html", null ],
       [ "TransmissionLine", "classTransmissionLine.html#a2d98433585c8cf363500991e2f45e829", null ],
       [ "~TransmissionLine", "classTransmissionLine.html#a1aab5a57c012db984f57f4c09b7816c1", null ],
+      [ "TransmissionLine", "classTransmissionLine.html#aa09a45199b82699081528048d514b990", null ],
+      [ "compute_y_parameters", "classTransmissionLine.html#a01e142d0939aece9f0e91c8deaf7f461", null ],
       [ "computePowerFlow", "classTransmissionLine.html#ac47f8c1aa548dcaf9afc10b9ca04d958", null ],
-      [ "m_pins", "classTransmissionLine.html#a6ef41c8ff620b99cd12763a7cf12bb3e", null ]
+      [ "getNumberOfPlantStates", "classTransmissionLine.html#a7ea9ab55afe82f3fb0e915a0ce22e616", null ],
+      [ "hasDistributedModel", "classTransmissionLine.html#a50728ca197852c4b3a1234ff7d5f4116", null ],
+      [ "perUnitLength", "classTransmissionLine.html#ab305a9adf8713682fff8fcb2ae7f5648", null ],
+      [ "portStateSpace", "classTransmissionLine.html#a3d4fd9616cf5fcf823659cda48b70f78", null ],
+      [ "usesPortStateSpace", "classTransmissionLine.html#a76a2b9adcbee982136c330facea561ac", null ],
+      [ "writeMNAmatrix", "classTransmissionLine.html#a4a6631d645453134f72be09d0e4f7d25", null ],
+      [ "C_tl", "classTransmissionLine.html#a815fda71a41d3a93b24fd18ff2189334", null ],
+      [ "G_tl", "classTransmissionLine.html#a44fbb45541dff0f472134d59c7b473f4", null ],
+      [ "L_tl", "classTransmissionLine.html#a35c23364dc9dde1559ff75a5392181f5", null ],
+      [ "length", "classTransmissionLine.html#a70ad4f1a3aba2a14f6ca27ed73e7ac88", null ],
+      [ "m_pins", "classTransmissionLine.html#a6ef41c8ff620b99cd12763a7cf12bb3e", null ],
+      [ "R_tl", "classTransmissionLine.html#a45fd71354772946e3a16c283fa12b310", null ]
     ] ]
 ];

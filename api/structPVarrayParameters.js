@@ -1,16 +1,31 @@
 var structPVarrayParameters =
 [
     [ "alpha_T", "structPVarrayParameters.html#ab95489dd930ab38cd3d8e44fb2301b89", null ],
+    [ "cells", "structPVarrayParameters.html#a860ba99b76cdf3c133db344bbee4faab", null ],
+    [ "ct_isc", "structPVarrayParameters.html#acca5330038c3f76cb6e6102e7466a156", null ],
+    [ "ct_voc", "structPVarrayParameters.html#ab6d4c75e86f6bb82500992c7d5939070", null ],
+    [ "datasheet", "structPVarrayParameters.html#aba2e622225ea9f6e1217b4a813009faa", null ],
     [ "Eg", "structPVarrayParameters.html#a04d7994e47a2487b76796f9e9667854b", null ],
     [ "G", "structPVarrayParameters.html#a21134c46f0c255a4e7c53d95fb922fc3", null ],
     [ "G_ref", "structPVarrayParameters.html#a0ffc47e985de18533f1c0505484e6abf", null ],
+    [ "Gnoct", "structPVarrayParameters.html#a82b9c566313bb9cf64337d8da77c8caf", null ],
+    [ "ideality_cell", "structPVarrayParameters.html#ab52eb16cc15c387ef6503b0e9be22f78", null ],
+    [ "Impp", "structPVarrayParameters.html#a2e5a80e770bb1fdf2cd6ffb9a5997743", null ],
     [ "Io_ref", "structPVarrayParameters.html#a3419a9c214a00f9c47f112168fe361e2", null ],
+    [ "Isc", "structPVarrayParameters.html#a684e0298a1b18ccb8929f713384f4be7", null ],
     [ "Isc_ref", "structPVarrayParameters.html#afd1fb34396528af7809f81e0dd61277d", null ],
+    [ "modules_parallel", "structPVarrayParameters.html#a69727e9cdaf60028a04b04efa184baea", null ],
+    [ "modules_series", "structPVarrayParameters.html#a1986af2e43766e65a0bac81584c05618", null ],
     [ "n", "structPVarrayParameters.html#a560c3f5fd49657321ce7f839332c6092", null ],
     [ "Np", "structPVarrayParameters.html#af261d881894d54176a15b7a976b20f61", null ],
     [ "Ns", "structPVarrayParameters.html#a8153a0ad9ef3ab1af5b1bcf24b190d61", null ],
     [ "Rsh", "structPVarrayParameters.html#a50cc214c6e2926c6a7496cd769682904", null ],
     [ "Rsr", "structPVarrayParameters.html#afc0c118976c2a40b1da692a7ebc1e862", null ],
     [ "Tc", "structPVarrayParameters.html#a0ed936e6717b3977244cc6cacc20bde6", null ],
-    [ "Tc_ref", "structPVarrayParameters.html#a2cde23d5cce095beab32de5bb38e25cc", null ]
+    [ "Tc_ref", "structPVarrayParameters.html#a2cde23d5cce095beab32de5bb38e25cc", null ],
+    [ "Tnoct", "structPVarrayParameters.html#a6b6ac4548ed7ba6b54adfe34c70e61bd", null ],
+    [ "Vmpp", "structPVarrayParameters.html#a5720a7093e0662dd4d69a3a41e520f76", null ],
+    [ "Voc", "structPVarrayParameters.html#a323755c8f3a9b69ddf777dbe50512b7c", null ],
+    [ "voc_log_coefficient", "structPVarrayParameters.html#a8a5a45bb90de5ca70466341a1a3c1ce8", null ],
+    [ "Vocnoct", "structPVarrayParameters.html#a125b6da30cf4a4ae0a12a5d35eee2bd8", null ]
 ];

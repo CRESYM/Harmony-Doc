@@ -1,0 +1,27 @@
+var structStabilityEstimate_1_1LociData =
+[
+    [ "Mode", "structStabilityEstimate_1_1LociData_1_1Mode.html", "structStabilityEstimate_1_1LociData_1_1Mode" ],
+    [ "countSummary", "structStabilityEstimate_1_1LociData.html#a37543a44457baa86603aae20f25d23f8", null ],
+    [ "criticalBasis", "structStabilityEstimate_1_1LociData.html#a782743d2081b54abb1e951e80b5a84ed", null ],
+    [ "criticalDevice", "structStabilityEstimate_1_1LociData.html#a03e40d40d3a9754e2daad8e4397044b5", null ],
+    [ "criticalNote", "structStabilityEstimate_1_1LociData.html#ac9a0cd335f57e1069554c0086c7d878f", null ],
+    [ "crossingsLeft", "structStabilityEstimate_1_1LociData.html#a81f11f7feb6f71bed0a4284966425a4d", null ],
+    [ "f", "structStabilityEstimate_1_1LociData.html#af7d43d0b2cad4db3651cc16b5953f81e", null ],
+    [ "gainMargin", "structStabilityEstimate_1_1LociData.html#a17e8d53979566fa1b7474199d4ed18ae", null ],
+    [ "gridF", "structStabilityEstimate_1_1LociData.html#a19eaf5ec1da4ed6c50dacd8189faeb7f", null ],
+    [ "gridLog10Det", "structStabilityEstimate_1_1LociData.html#ae37f2ef3e0a935c6d7bbe475138efdac", null ],
+    [ "gridPhaseDeg", "structStabilityEstimate_1_1LociData.html#a3d0ccbfd6f981048be52196f4e2d847a", null ],
+    [ "iMin", "structStabilityEstimate_1_1LociData.html#a1516970a2244e4192711ba55e826bc36", null ],
+    [ "kMaxModes", "structStabilityEstimate_1_1LociData.html#a428a7d4ac1dc05df164523ed4ecd00ad", null ],
+    [ "kMin", "structStabilityEstimate_1_1LociData.html#a5abf1a7a5afb15739e7368cf3e36f458", null ],
+    [ "lambda", "structStabilityEstimate_1_1LociData.html#aad71cdd2fff80138ac47340fc7bee9cd", null ],
+    [ "leastDamped", "structStabilityEstimate_1_1LociData.html#a540226af1e686c314c1277e26e5f2b12", null ],
+    [ "minDist", "structStabilityEstimate_1_1LociData.html#a754d2e9e9483794daa66e29b595afc85", null ],
+    [ "minDistance", "structStabilityEstimate_1_1LociData.html#a39cac2c6577acbc1c349054f97475f87", null ],
+    [ "modeFrequencyHz", "structStabilityEstimate_1_1LociData.html#a02b4bfd10ed9bfa815df6c36ffc4fd0a", null ],
+    [ "modes", "structStabilityEstimate_1_1LociData.html#a25fa720e14ecb972b706a4736911a9b2", null ],
+    [ "modeShape", "structStabilityEstimate_1_1LociData.html#a9866802f346d5253a7df5077a47ea4ac", null ],
+    [ "modeSigma", "structStabilityEstimate_1_1LociData.html#a9649f4fed01904443fd91476cb261205", null ],
+    [ "modeZeta", "structStabilityEstimate_1_1LociData.html#a20258bd5b7ed56effa1beb75e563715b", null ],
+    [ "phaseMarginDeg", "structStabilityEstimate_1_1LociData.html#afe04ec4abc3e96262accd195fc6a30db", null ]
+];

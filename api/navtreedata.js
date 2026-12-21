@@ -27,6 +27,16 @@ var NAVTREE =
   [ "Harmony", "index.html", [
     [ "Harmony API Reference", "index.html", "index" ],
     [ "Topics", "topics.html", "topics" ],
+    [ "Namespaces", "namespaces.html", [
+      [ "Namespace List", "namespaces.html", "namespaces_dup" ],
+      [ "Namespace Members", "namespacemembers.html", [
+        [ "All", "namespacemembers.html", null ],
+        [ "Functions", "namespacemembers_func.html", null ],
+        [ "Variables", "namespacemembers_vars.html", null ],
+        [ "Enumerations", "namespacemembers_enum.html", null ],
+        [ "Enumerator", "namespacemembers_eval.html", null ]
+      ] ]
+    ] ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
@@ -57,13 +67,21 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "AC__source_8cpp.html",
-"Stability__certificate_8h.html#ac2ea6c49d54b79e1add290687f95f3bb",
-"classCable.html#a18d7b0568f271f2a817ae2901defca08",
-"classJsonParameterTable.html#aa4096615ec7cfe0d32472ee3de8d05e2",
-"classStabilityEstimate.html#accefd82c9ffdc26879a7f321e0a6c443",
-"functions_enum.html",
-"structCertificateSpec.html#a60a8ebf0426f3bf456cf1a577b65cdf8",
-"structOPFVisualData.html#aa9182422c8ea4acba701e2a2e366dcb3"
+"Powerflow__solver_8cpp.html",
+"Tuning__assistant_8h_source.html",
+"classDQsym.html",
+"classInductor.html#a76e49218d16c1d5cd1e38fa8f4e868bf",
+"classPhaseLockedLoop.html#a1561b6aee88c4ff9b56a13dab2264120",
+"classStateSpaceModel.html#a293a027ede98b245dc92afd883d8b2bf",
+"classgsc_1_1GridConverterCore.html#a0e8fdcaa6fad5d318beca98108a18fb3",
+"dir_0a6e89bf8b34304b62de92a9357fd160.html",
+"group__examples.html#ga5d0ac02c541f4a8042463a952ac429a9",
+"structCertificateSpec.html#aa62d36a80d434482d5f2b87f576968bf",
+"structGfmTuningResult.html#a85b8fbc9441403060b3f5727cb0dc89f",
+"structPVarrayParameters.html#af261d881894d54176a15b7a976b20f61",
+"structStabilityEstimate_1_1PeriodicOperatingPoint.html#ae096a72e89cdfe3b4af571d06291252a",
+"structdqsym__detail_1_1Injector.html#a9071cacba166008c0215a96b853d0c1c",
+"structgsc_1_1GridConverterCore_1_1Steady.html#ac0fc732a0326382544951ef568cbfd41"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

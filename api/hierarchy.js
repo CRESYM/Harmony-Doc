@@ -1,6 +1,7 @@
 var hierarchy =
 [
     [ "ABCResult", "structABCResult.html", null ],
+    [ "opf::Reduced::Alias", "structopf_1_1Reduced_1_1Alias.html", null ],
     [ "Bus", "classBus.html", null ],
     [ "CertificateSpec", "structCertificateSpec.html", null ],
     [ "CertificateSweep", "structCertificateSweep.html", null ],
@@ -9,15 +10,22 @@ var hierarchy =
     [ "ComputationRunner", "classComputationRunner.html", null ],
     [ "Cable::Conductor", "classCable_1_1Conductor.html", null ],
     [ "Config", "structConfig.html", null ],
+    [ "opf::Constraint", "structopf_1_1Constraint.html", null ],
+    [ "gsc::GridConverterCore::Control", "structgsc_1_1GridConverterCore_1_1Control.html", null ],
     [ "ControlBlock", "classControlBlock.html", [
       [ "Controller", "classController.html", [
         [ "ProportionalController", "classProportionalController.html", null ],
         [ "ProportionalIntegralController", "classProportionalIntegralController.html", null ]
       ] ],
       [ "Filter", "classFilter.html", null ],
-      [ "Integrator", "classIntegrator.html", null ]
+      [ "GridFormingLaw", "structGridFormingLaw.html", null ],
+      [ "Integrator", "classIntegrator.html", null ],
+      [ "PhaseLockedLoop", "classPhaseLockedLoop.html", null ]
     ] ],
-    [ "DCBusResult", "structDCBusResult.html", null ],
+    [ "ControllerSlot", "structControllerSlot.html", null ],
+    [ "MMC::ControlOptions", "structMMC_1_1ControlOptions.html", null ],
+    [ "StabilityEstimate::CutPort", "structStabilityEstimate_1_1CutPort.html", null ],
+    [ "TransmissionLine::DataOnly", "structTransmissionLine_1_1DataOnly.html", null ],
     [ "DeviceGateResult", "structDeviceGateResult.html", null ],
     [ "DqMulWork", "structDqMulWork.html", null ],
     [ "DQsym", "classDQsym.html", null ],
@@ -27,33 +35,33 @@ var hierarchy =
     [ "DwShellPoint", "structDwShellPoint.html", null ],
     [ "Element", "classElement.html", [
       [ "Cable", "classCable.html", null ],
-      [ "Capacitor", "classCapacitor.html", null ],
-      [ "Converter", "classConverter.html", [
-        [ "MMC", "classMMC.html", null ],
-        [ "TwoLC", "classTwoLC.html", null ]
+      [ "DynamicDevice", "classDynamicDevice.html", [
+        [ "Converter", "classConverter.html", [
+          [ "MMC", "classMMC.html", null ],
+          [ "TwoLC", "classTwoLC.html", null ]
+        ] ],
+        [ "RES_base", "classRES__base.html", [
+          [ "Generator", "classGenerator.html", null ],
+          [ "PVplant", "classPVplant.html", null ],
+          [ "WT3plant", "classWT3plant.html", null ],
+          [ "WT4plant", "classWT4plant.html", null ]
+        ] ]
       ] ],
       [ "Impedance_base", "classImpedance__base.html", [
         [ "Admittance", "classAdmittance.html", null ],
-        [ "Impedance", "classImpedance.html", null ]
+        [ "Capacitor", "classCapacitor.html", null ],
+        [ "Impedance", "classImpedance.html", null ],
+        [ "Inductor", "classInductor.html", null ],
+        [ "Resistor", "classResistor.html", null ]
       ] ],
-      [ "Inductor", "classInductor.html", null ],
       [ "Load_base", "classLoad__base.html", [
         [ "Load", "classLoad.html", null ],
         [ "LoadPQ", "classLoadPQ.html", null ]
       ] ],
       [ "Overhead_Line", "classOverhead__Line.html", null ],
-      [ "RES_base", "classRES__base.html", [
-        [ "PVgeneric", "classPVgeneric.html", null ],
-        [ "PVplant", "classPVplant.html", null ],
-        [ "WPplant", "classWPplant.html", null ],
-        [ "WTtype3", "classWTtype3.html", null ],
-        [ "WTtype4", "classWTtype4.html", null ]
-      ] ],
-      [ "Resistor", "classResistor.html", null ],
       [ "Source_base", "classSource__base.html", [
         [ "AC_source", "classAC__source.html", null ],
-        [ "DC_source", "classDC__source.html", null ],
-        [ "Generator", "classGenerator.html", null ]
+        [ "DC_source", "classDC__source.html", null ]
       ] ],
       [ "Switch", "classSwitch.html", null ],
       [ "Transformer_base", "classTransformer__base.html", [
@@ -70,41 +78,98 @@ var hierarchy =
           [ "TransformerYY_real", "classTransformerYY__real.html", null ]
         ] ]
       ] ],
-      [ "TransmissionLine", "classTransmissionLine.html", null ]
+      [ "TransmissionLine", "classTransmissionLine.html", [
+        [ "PiLine", "classPiLine.html", null ]
+      ] ]
     ] ],
+    [ "ExampleCut", "structExampleCut.html", null ],
     [ "FrequencyRange", "structFrequencyRange.html", null ],
     [ "GfmTuningBounds", "structGfmTuningBounds.html", null ],
     [ "GfmTuningResult", "structGfmTuningResult.html", null ],
     [ "GfmTuningSample", "structGfmTuningSample.html", null ],
+    [ "gsc::GridConverterCore", "classgsc_1_1GridConverterCore.html", null ],
+    [ "dqsym_detail::Injector", "structdqsym__detail_1_1Injector.html", null ],
     [ "InputGroup", "structInputGroup.html", null ],
     [ "InputMapping", "structInputMapping.html", null ],
+    [ "SgControls::Inputs", "structSgControls_1_1Inputs.html", null ],
     [ "Cable::Insulator", "classCable_1_1Insulator.html", null ],
-    [ "JsonExpression", "classJsonExpression.html", null ],
     [ "JsonParameterTable", "classJsonParameterTable.html", null ],
     [ "JsonValidator", "classJsonValidator.html", null ],
     [ "KINSOLConfig", "structKINSOLConfig.html", null ],
     [ "KINSOLUserData", "structKINSOLUserData.html", null ],
+    [ "LadderLine", "classLadderLine.html", [
+      [ "Cable", "classCable.html", null ],
+      [ "Overhead_Line", "classOverhead__Line.html", null ],
+      [ "TransmissionLine", "classTransmissionLine.html", null ]
+    ] ],
+    [ "gsc::GridConverterCore::Layout", "structgsc_1_1GridConverterCore_1_1Layout.html", null ],
+    [ "DynamicDevice::Linearisation", "structDynamicDevice_1_1Linearisation.html", null ],
+    [ "opf::LinExpr", "classopf_1_1LinExpr.html", null ],
     [ "LocalVsSystemResult", "structLocalVsSystemResult.html", null ],
+    [ "StabilityEstimate::LociData", "structStabilityEstimate_1_1LociData.html", null ],
+    [ "gsc::GridConverterCore::Measured", "structgsc_1_1GridConverterCore_1_1Measured.html", null ],
+    [ "dqsym_detail::MmcStepInfo", "structdqsym__detail_1_1MmcStepInfo.html", null ],
+    [ "StabilityEstimate::LociData::Mode", "structStabilityEstimate_1_1LociData_1_1Mode.html", null ],
+    [ "StabilityEstimate::ModeEstimate", "structStabilityEstimate_1_1ModeEstimate.html", null ],
+    [ "opf::Model", "classopf_1_1Model.html", null ],
     [ "Network", "classNetwork.html", [
       [ "SubNetwork", "classSubNetwork.html", null ]
     ] ],
+    [ "NetworkLociPlotData", "structNetworkLociPlotData.html", null ],
     [ "NumericalRangeCertificate", "structNumericalRangeCertificate.html", null ],
-    [ "PVgeneric::OperatingPoint", "structPVgeneric_1_1OperatingPoint.html", null ],
+    [ "PVplant::OperatingPoint", "structPVplant_1_1OperatingPoint.html", null ],
     [ "OperatingRegionGrid", "structOperatingRegionGrid.html", null ],
     [ "OperatingRegionResult", "structOperatingRegionResult.html", null ],
     [ "OperatingRegionSample", "structOperatingRegionSample.html", null ],
+    [ "OpfExactness", "structOpfExactness.html", null ],
     [ "OPFVisualData", "structOPFVisualData.html", null ],
     [ "OutputMapping", "structOutputMapping.html", null ],
+    [ "SgControls::Outputs", "structSgControls_1_1Outputs.html", null ],
+    [ "opf::PairTable&lt; T &gt;", "classopf_1_1PairTable.html", null ],
+    [ "StabilityEstimate::PeriodicOperatingPoint", "structStabilityEstimate_1_1PeriodicOperatingPoint.html", null ],
+    [ "gsc::GridConverterCore::Plant", "structgsc_1_1GridConverterCore_1_1Plant.html", null ],
+    [ "dqsym_detail::PlantExtract", "structdqsym__detail_1_1PlantExtract.html", null ],
     [ "PnPCertificateLibrary", "classPnPCertificateLibrary.html", null ],
     [ "PnPDeviceRecord", "structPnPDeviceRecord.html", null ],
     [ "PowerFlow", "classPowerFlow.html", null ],
     [ "PVarray", "classPVarray.html", null ],
     [ "PVarrayParameters", "structPVarrayParameters.html", null ],
-    [ "PVgenericParameters", "structPVgenericParameters.html", null ],
+    [ "PVplantParameters", "structPVplantParameters.html", null ],
+    [ "opf::QuadExpr", "classopf_1_1QuadExpr.html", null ],
+    [ "Element::RationalYCache", "structElement_1_1RationalYCache.html", null ],
+    [ "opf::Reduced", "structopf_1_1Reduced.html", null ],
+    [ "gsc::GridConverterCore::Result", "structgsc_1_1GridConverterCore_1_1Result.html", null ],
+    [ "ProportionalIntegralController::Saturation", "structProportionalIntegralController_1_1Saturation.html", null ],
+    [ "Config::SetpointEvent", "structConfig_1_1SetpointEvent.html", null ],
+    [ "SgCircuit", "structSgCircuit.html", null ],
+    [ "SgControls", "classSgControls.html", null ],
+    [ "SgExciterData", "structSgExciterData.html", null ],
+    [ "SgGovernorData", "structSgGovernorData.html", null ],
+    [ "SgMachineData", "structSgMachineData.html", null ],
+    [ "SgOperatingPoint", "structSgOperatingPoint.html", null ],
+    [ "SgPssData", "structSgPssData.html", null ],
+    [ "gsc::GridConverterCore::Signals", "structgsc_1_1GridConverterCore_1_1Signals.html", null ],
     [ "SimulationBuilder", "classSimulationBuilder.html", null ],
+    [ "opf::SolveOptions", "structopf_1_1SolveOptions.html", null ],
     [ "StabilityEstimate", "classStabilityEstimate.html", null ],
+    [ "StabilityScanPlotData", "structStabilityScanPlotData.html", null ],
+    [ "StabilityScanPoint", "structStabilityScanPoint.html", null ],
+    [ "StabilityScanResult", "structStabilityScanResult.html", null ],
+    [ "StabilityScanSettings", "structStabilityScanSettings.html", null ],
     [ "StateMapping", "structStateMapping.html", null ],
     [ "StateSpaceModel", "classStateSpaceModel.html", null ],
+    [ "StateSpaceResponse", "classStateSpaceResponse.html", null ],
+    [ "gsc::GridConverterCore::Steady", "structgsc_1_1GridConverterCore_1_1Steady.html", null ],
+    [ "GridFormingLaw::Step", "structGridFormingLaw_1_1Step.html", null ],
+    [ "PhaseLockedLoop::Step", "structPhaseLockedLoop_1_1Step.html", null ],
+    [ "ProportionalIntegralController::Step", "structProportionalIntegralController_1_1Step.html", null ],
     [ "StreamCapture", "classStreamCapture.html", null ],
-    [ "StateSpaceModel::Tree", "classStateSpaceModel_1_1Tree.html", null ]
+    [ "Config::SwitchEvent", "structConfig_1_1SwitchEvent.html", null ],
+    [ "opf::QuadExpr::Term", "structopf_1_1QuadExpr_1_1Term.html", null ],
+    [ "StateSpaceModel::Tree", "classStateSpaceModel_1_1Tree.html", null ],
+    [ "opf::Var", "classopf_1_1Var.html", null ],
+    [ "WidebandSeriesFit", "structWidebandSeriesFit.html", null ],
+    [ "WT3plantParameters", "structWT3plantParameters.html", null ],
+    [ "WT4plantParameters", "structWT4plantParameters.html", null ],
+    [ "Element::YLambdaCache", "structElement_1_1YLambdaCache.html", null ]
 ];

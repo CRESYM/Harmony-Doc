@@ -240,24 +240,19 @@ Functions</h2></td></tr>
 <tr class="memdesc:a5528e54c536ad79d088a679d2b5c9e8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtracts one complex matrix from another element-wise, handling different sizes.  <br /></td></tr>
 <tr class="memitem:a501b19bf51bcfcb30c954e0e1bc97755" id="r_a501b19bf51bcfcb30c954e0e1bc97755"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a501b19bf51bcfcb30c954e0e1bc97755">dqSequenceTransforms</a> (Matrix3cd &amp;Sas, Matrix3cd &amp;Ssa)</td></tr>
 <tr class="memitem:a0121c9f66af1be53b9d051ffccede298" id="r_a0121c9f66af1be53b9d051ffccede298"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0121c9f66af1be53b9d051ffccede298">dq_multiply_into</a> (const MatrixXcd &amp;x_coef1_in, const MatrixXcd &amp;y_coef1_in, MatrixXcd &amp;out, int nColsToKeep)</td></tr>
-<tr class="memdesc:a0121c9f66af1be53b9d051ffccede298"><td class="mdescLeft">&#160;</td><td class="mdescRight">Harmonic product written into <code class="param">out</code> (resizes if needed; reuses storage).  <br /></td></tr>
 <tr class="memitem:a60323e3c2f76eebd0f750512b13de38a" id="r_a60323e3c2f76eebd0f750512b13de38a"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60323e3c2f76eebd0f750512b13de38a">dq_multiply</a> (const MatrixXcd &amp;x_coef1_in, const MatrixXcd &amp;y_coef1_in)</td></tr>
-<tr class="memdesc:a60323e3c2f76eebd0f750512b13de38a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplies two dynamic-phasor coefficient matrices (convolution in harmonic domain).  <br /></td></tr>
 <tr class="memitem:a8584854ca52be57a8d4de694865ff445" id="r_a8584854ca52be57a8d4de694865ff445"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8584854ca52be57a8d4de694865ff445">dq_integrate</a> (MatrixXcd &amp;Zpnz_old, MatrixXcd &amp;Xpnz_old, const MatrixXcd &amp;Xpnz, double dt, double w)</td></tr>
 <tr class="memdesc:a8584854ca52be57a8d4de694865ff445"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dynamic-phasor (DQ0) integrator per harmonic order.  <br /></td></tr>
 <tr class="memitem:a4e0a79b596bc0b283103cb01eec28c65" id="r_a4e0a79b596bc0b283103cb01eec28c65"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e0a79b596bc0b283103cb01eec28c65">convertToPhasor</a> (const MatrixXcd &amp;A, const MatrixXcd &amp;B, const MatrixXcd &amp;C, const MatrixXcd &amp;D, MatrixXcd &amp;Adc, MatrixXcd &amp;Bdc, MatrixXcd &amp;Cdc, MatrixXcd &amp;Ddc)</td></tr>
 <tr class="memdesc:a4e0a79b596bc0b283103cb01eec28c65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert state-space matrices into the phasor/DQ0 domain.  <br /></td></tr>
 <tr class="memitem:a9e82412d529320088f457f12e087e86d" id="r_a9e82412d529320088f457f12e087e86d"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e82412d529320088f457f12e087e86d">truncateHarmonics</a> (const MatrixXcd &amp;X, int nColsToKeep)</td></tr>
-<tr class="memdesc:a9e82412d529320088f457f12e087e86d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Truncates harmonic columns beyond nKeep in a coefficient matrix.  <br /></td></tr>
 <tr class="memitem:aed6aa6f873008d6745c34d52b7cc56c7" id="r_aed6aa6f873008d6745c34d52b7cc56c7"><td class="memItemLeft" align="right" valign="top">static Vector3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed6aa6f873008d6745c34d52b7cc56c7">dqn2abc_at_time</a> (const MatrixXcd &amp;X, int row0, double theta)</td></tr>
 <tr class="memdesc:aed6aa6f873008d6745c34d52b7cc56c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reconstruct abc instantaneous values from dynamic phasor pnz coefficients at one angle theta.  <br /></td></tr>
 <tr class="memitem:adaf2e050ea21bcbd8606596e48d718e7" id="r_adaf2e050ea21bcbd8606596e48d718e7"><td class="memItemLeft" align="right" valign="top">static Vector3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adaf2e050ea21bcbd8606596e48d718e7">dqn2abc_at_time</a> (const MatrixXcd &amp;Xdcpnz_c, double theta)</td></tr>
 <tr class="memitem:a066b5bb76dc7a7a918052ff3137c9e63" id="r_a066b5bb76dc7a7a918052ff3137c9e63"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a066b5bb76dc7a7a918052ff3137c9e63">dqn2abc_group_into</a> (const MatrixXcd &amp;Y, int group, double theta, Vector3d &amp;out)</td></tr>
 <tr class="memdesc:a066b5bb76dc7a7a918052ff3137c9e63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert all 3-row output groups of Y to abc at a single electrical angle.  <br /></td></tr>
 <tr class="memitem:a5add7cd2c2c81045de2f7e2081c73f1a" id="r_a5add7cd2c2c81045de2f7e2081c73f1a"><td class="memItemLeft" align="right" valign="top">std::vector&lt; Vector3d &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5add7cd2c2c81045de2f7e2081c73f1a">dqn2abc_groups_at_time</a> (const MatrixXcd &amp;Y, double theta, const std::vector&lt; int &gt; &amp;groups)</td></tr>
-<tr class="memdesc:a5add7cd2c2c81045de2f7e2081c73f1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reconstructs abc values for selected 3-row groups of Y at one angle.  <br /></td></tr>
 <tr class="memitem:a6ad72bb411fcf29566da4da641fa540c" id="r_a6ad72bb411fcf29566da4da641fa540c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; Vector3d &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ad72bb411fcf29566da4da641fa540c">dqn2abc_groups_at_time</a> (const MatrixXcd &amp;Y, double theta)</td></tr>
-<tr class="memdesc:a6ad72bb411fcf29566da4da641fa540c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reconstructs abc values for all 3-row output groups at one angle.  <br /></td></tr>
 <tr class="memitem:a203de0cb398d13e07ceb1ad3beb2097b" id="r_a203de0cb398d13e07ceb1ad3beb2097b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structABCResult.html">ABCResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a203de0cb398d13e07ceb1ad3beb2097b">simulate_dqn2abc</a> (const MatrixXcd &amp;Xdcpnz_c, double freq_hz, double t0, double t1, double Ts)</td></tr>
 <tr class="memdesc:a203de0cb398d13e07ceb1ad3beb2097b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Simulate abc waveform reconstruction over a time interval from dynamic phasor coefficients.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -318,11 +313,10 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Convert state-space matrices into the phasor/DQ0 domain. </p>
-<p>Converts abc-stacked state-space matrices to phasor/sequence domain. </p>
 
 <p class="reference">References <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classDQsym.html#aa34071635a70deb54633f90a9232866b">DQsym::DSSS()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classDQsym.html#ac8cb4f894299043c4089c2b5c226d372">DQsym::DSSS()</a>, <a class="el" href="namespacedqsym__detail.html#a6fdfd931e9fac11318fe36b0368f88ec">dqsym_detail::resPowerFlow()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -346,7 +340,6 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Adds two complex matrices element-wise, handling different sizes. </p>
-<p>Element-wise addition of two dynamic-phasor coefficient matrices.</p>
 <p>This function computes the sum of two matrices, <span class="tt">a</span> and <span class="tt">b</span>. If the matrices have different dimensions, the result matrix is sized to encompass both, effectively zero-padding the smaller matrix before addition.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -396,7 +389,6 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Dynamic-phasor (DQ0) integrator per harmonic order. </p>
-<p>Integrates a dynamic-phasor signal over one time step. </p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga5c63291787c353f33196f0db383b5bd8">example_DQsym_math_operations()</a>.</p>
 
@@ -420,16 +412,6 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Multiplies two dynamic-phasor coefficient matrices (convolution in harmonic domain). </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">x_coef1_in</td><td>First operand coefficients. </td></tr>
-    <tr><td class="paramname">y_coef1_in</td><td>Second operand coefficients. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Product coefficients. </dd></dl>
 
 <p class="reference">References <a class="el" href="#a0121c9f66af1be53b9d051ffccede298">dq_multiply_into()</a>.</p>
 
@@ -461,25 +443,14 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nColsToKeep</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nColsToKeep</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Harmonic product written into <code class="param">out</code> (resizes if needed; reuses storage). </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">x_coef1_in</td><td>First operand (3 × Hx). </td></tr>
-    <tr><td class="paramname">y_coef1_in</td><td>Second operand (3 × Hy). </td></tr>
-    <tr><td class="paramname">out</td><td>Product coefficients (3 × H). Existing allocation is reused when the shape already matches. </td></tr>
-    <tr><td class="paramname">nColsToKeep</td><td>If &gt; 0, keep only the first this many harmonic columns (same as truncateHarmonics after a full product). If 0, keep 2N+1. </td></tr>
-  </table>
-  </dd>
-</dl>
-
 <p class="reference">References <a class="el" href="structDqMulWork.html#af4cd4993bec55fc0d19257ae2667d2a6">DqMulWork::C0</a>, <a class="el" href="structDqMulWork.html#a6db756d63188c37dec8e00e3221b80f8">DqMulWork::Cc</a>, <a class="el" href="structDqMulWork.html#a7949a25207657e23ac7703d53cbd3006">DqMulWork::Cs</a>, <a class="el" href="#a501b19bf51bcfcb30c954e0e1bc97755">dqSequenceTransforms()</a>, <a class="el" href="#a92c21d23171430d0f4682dbe82721e21">g_dqMulWork</a>, <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>, <a class="el" href="Standard__functions_8cpp.html#a717b67cf51c62a641c775f023ecb034f">sgn()</a>, <a class="el" href="structDqMulWork.html#ae58a17979bffc203cbc5b5caf192b8a5">DqMulWork::Xp</a>, <a class="el" href="structDqMulWork.html#ab144ffc980dcb8ff3b4bd55cb9042bde">DqMulWork::xpad</a>, <a class="el" href="structDqMulWork.html#a6bb68835a9348a662bf242d093310866">DqMulWork::xy</a>, <a class="el" href="structDqMulWork.html#a9aa80fefee5f8017ea2f801e64da39c5">DqMulWork::Yp</a>, and <a class="el" href="structDqMulWork.html#afb0b9a7538eeea88c6cdce91f5ea151e">DqMulWork::ypad</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a60323e3c2f76eebd0f750512b13de38a">dq_multiply()</a>, and <a class="el" href="classMMC.html#a871ca02dda7141c4fbcff64914533c17">MMC::simulateInputStep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a60323e3c2f76eebd0f750512b13de38a">dq_multiply()</a>, and <a class="el" href="classMMC.html#a043bfdf1769f5b8c24c04fa433586900">MMC::simulateInputStep()</a>.</p>
 
 </div>
 </div>
@@ -503,7 +474,6 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Subtracts one complex matrix from another element-wise, handling different sizes. </p>
-<p>Element-wise subtraction of two dynamic-phasor coefficient matrices.</p>
 <p>This function computes the difference of two matrices, <span class="tt">a - b</span>. If the matrices have different dimensions, the result matrix is sized to encompass both, effectively zero-padding the smaller matrix before subtraction.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -629,7 +599,6 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Convert all 3-row output groups of Y to abc at a single electrical angle. </p>
-<p>Reconstructs one 3-row group of Y into <code class="param">out</code> (no heap allocation).</p>
 <p>Y is expected to have rows grouped as:</p><ul>
 <li>rows 0..2 : group 1</li>
 <li>rows 3..5 : group 2</li>
@@ -648,7 +617,7 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#aed6aa6f873008d6745c34d52b7cc56c7">dqn2abc_at_time()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classDQsym.html#aa85a3782e9dcda6a6b25b0fc4c502a8e">DQsym::run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classMMC.html#a3b6899ecf3002804cf22f87c394f1076">MMC::instantaneousPhasor()</a>, and <a class="el" href="classDQsym.html#ac4b3508c6800247385968372e405ee3f">DQsym::runImpl()</a>.</p>
 
 </div>
 </div>
@@ -670,16 +639,6 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Reconstructs abc values for all 3-row output groups at one angle. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">Y</td><td>Output coefficient matrix with rows grouped in triplets. </td></tr>
-    <tr><td class="paramname">theta</td><td>Electrical angle (rad) at which to evaluate. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>One abc vector per output group. </dd></dl>
 
 <p class="reference">References <a class="el" href="#a5add7cd2c2c81045de2f7e2081c73f1a">dqn2abc_groups_at_time()</a>.</p>
 
@@ -708,17 +667,6 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Reconstructs abc values for selected 3-row groups of Y at one angle. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">Y</td><td>Output coefficient matrix with rows grouped in triplets. </td></tr>
-    <tr><td class="paramname">theta</td><td>Electrical angle (rad) at which to evaluate. </td></tr>
-    <tr><td class="paramname">groups</td><td>0-based group indices to convert. Empty means all groups. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>One abc vector per requested group, in the same order as <code class="param">groups</code> (or group order 0..n-1 when <code class="param">groups</code> is empty). </dd></dl>
 
 <p class="reference">References <a class="el" href="#aed6aa6f873008d6745c34d52b7cc56c7">dqn2abc_at_time()</a>.</p>
 
@@ -792,7 +740,6 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Simulate abc waveform reconstruction over a time interval from dynamic phasor coefficients. </p>
-<p>Simulates abc waveform reconstruction over a time interval.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">Xdcpnz_c</td><td>3 x Nh complex coefficient matrix </td></tr>
@@ -805,7 +752,7 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="structABCResult.html" title="Time-domain abc waveform reconstructed from dqn coefficients.">ABCResult</a> containing time vector and Nx3 abc waveform matrix </dd></dl>
 
-<p class="reference">References <a class="el" href="#aed6aa6f873008d6745c34d52b7cc56c7">dqn2abc_at_time()</a>, <a class="el" href="structABCResult.html#ac4b19839565633b28e1271872696bee1">ABCResult::t</a>, and <a class="el" href="structABCResult.html#a57350233ca9f7342f66440aa35749775">ABCResult::Xabc</a>.</p>
+<p class="reference">References <a class="el" href="#aed6aa6f873008d6745c34d52b7cc56c7">dqn2abc_at_time()</a>, <a class="el" href="structABCResult.html#ac4b19839565633b28e1271872696bee1">ABCResult::t</a>, and <a class="el" href="structABCResult.html#a181e149acdaaa9dd94ef0edc89aa2a33">ABCResult::Xabc</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#ga5c63291787c353f33196f0db383b5bd8">example_DQsym_math_operations()</a>.</p>
 
@@ -829,16 +776,6 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Truncates harmonic columns beyond nKeep in a coefficient matrix. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">X</td><td>Input coefficient matrix (3 rows × H columns). </td></tr>
-    <tr><td class="paramname">nColsToKeep</td><td>Number of harmonic columns to retain. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Truncated matrix. </dd></dl>
 
 </div>
 </div>

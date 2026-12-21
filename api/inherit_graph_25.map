@@ -1,3 +1,81 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$structInputMapping.html" title="Maps an element input pin to a column in the B matrix." alt="" coords="5,5,116,33"/>
+<area shape="rect" id="Node000000" href="$classElement.html" title="Base class for multi&#45;phase network elements with Y&#45;parameters and MNA stamping hooks." alt="" coords="14,213,89,241"/>
+<area shape="rect" id="Node000001" href="$classCable.html" title="Multi&#45;layer cable model with conductor and insulator sections." alt="" coords="185,5,244,33"/>
+<area shape="poly" id="edge8_Node000000_Node000001" title=" " alt="" coords="58,198,70,163,88,122,112,80,144,44,163,31,186,23,183,28,166,36,147,48,117,83,93,124,75,165,63,199"/>
+<area shape="rect" id="Node000006" href="$classDynamicDevice.html" title="A device described by dx/dt = f(x, u): an operating point, its equilibrium, the linearisation (A,..." alt="" coords="152,472,276,500"/>
+<area shape="poly" id="edge9_Node000000_Node000006" title=" " alt="" coords="70,252,207,471,202,473,69,257"/>
+<area shape="rect" id="Node000015" href="$classImpedance__base.html" title="Common base for resistive, reactive, and generic admittance elements." alt="" coords="149,681,280,709"/>
+<area shape="poly" id="edge18_Node000000_Node000015" title=" " alt="" coords="63,253,148,510,210,681,205,681,143,512,61,258"/>
+<area shape="rect" id="Node000021" href="$classLoad__base.html" title="Common base for load models with power&#45;flow support." alt="" coords="169,863,260,890"/>
+<area shape="poly" id="edge24_Node000000_Node000021" title=" " alt="" coords="56,254,87,453,113,586,148,720,179,801,208,863,203,862,174,803,143,721,108,587,82,454,56,259"/>
+<area shape="rect" id="Node000003" href="$classOverhead__Line.html" title="Overhead line model with bundle geometry and frequency&#45;dependent Y parameters." alt="" coords="155,57,274,85"/>
+<area shape="poly" id="edge27_Node000000_Node000003" title=" " alt="" coords="64,198,97,146,119,119,144,96,168,83,165,88,147,100,123,123,101,150,69,200"/>
+<area shape="rect" id="Node000024" href="$classSource__base.html" title="Common properties and power&#45;flow methods for source elements." alt="" coords="163,161,266,189"/>
+<area shape="poly" id="edge28_Node000000_Node000024" title=" " alt="" coords="102,209,170,188,167,192,106,212"/>
+<area shape="rect" id="Node000027" href="$classSwitch.html" title="Single&#45; or multi&#45;phase switch with per&#45;phase open/closed state." alt="" coords="182,213,246,241"/>
+<area shape="poly" id="edge31_Node000000_Node000027" title=" " alt="" coords="103,225,184,225,180,229,106,229"/>
+<area shape="rect" id="Node000028" href="$classTransformer__base.html" title="Base transformer with primary/secondary winding R and L values." alt="" coords="146,265,283,293"/>
+<area shape="poly" id="edge32_Node000000_Node000028" title=" " alt="" coords="103,241,171,263,166,266,105,246"/>
+<area shape="rect" id="Node000004" href="$classTransmissionLine.html" title="Lumped transmission line with per&#45;unit&#45;length R, L, G, C parameters." alt="" coords="148,109,281,137"/>
+<area shape="poly" id="edge43_Node000000_Node000004" title=" " alt="" coords="76,201,107,173,144,148,172,135,169,140,147,152,111,178,80,204"/>
+<area shape="rect" id="Node000007" href="$classConverter.html" title="Abstract power converter with ABCD matrices, controllers, and filters." alt="" coords="364,472,449,500"/>
+<area shape="poly" id="edge10_Node000006_Node000007" title=" " alt="" coords="291,483,365,484,361,487,293,488"/>
+<area shape="rect" id="Node000010" href="$classRES__base.html" title="Common base for wind and PV plant elements." alt="" coords="364,551,448,578"/>
+<area shape="poly" id="edge13_Node000006_Node000010" title=" " alt="" coords="264,503,373,549,368,551,265,509"/>
+<area shape="rect" id="Node000008" href="$classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops." alt="" coords="603,447,657,474"/>
+<area shape="poly" id="edge11_Node000007_Node000008" title=" " alt="" coords="463,477,605,462,600,465,465,482"/>
+<area shape="rect" id="Node000009" href="$classTwoLC.html" title=" " alt="" coords="599,499,661,526"/>
+<area shape="poly" id="edge12_Node000007_Node000009" title=" " alt="" coords="464,490,601,508,596,510,465,495"/>
+<area shape="rect" id="Node000011" href="$classGenerator.html" title=" " alt="" coords="587,655,673,682"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="463,579,483,589,498,602,507,615,516,628,531,640,558,652,589,662,584,663,557,657,528,644,512,631,503,618,494,606,480,593,463,584"/>
+<area shape="rect" id="Node000012" href="$classPVplant.html" title=" " alt="" coords="594,707,666,734"/>
+<area shape="poly" id="edge15_Node000010_Node000012" title=" " alt="" coords="463,576,483,589,495,603,502,616,507,643,513,668,520,680,531,692,562,708,597,718,591,719,560,713,528,696,516,683,508,670,502,644,497,618,490,605,480,593,463,582"/>
+<area shape="rect" id="Node000013" href="$classWT3plant.html" title="PSCAD average type&#45;3 turbine with PV / MMC controller packing." alt="" coords="588,551,672,578"/>
+<area shape="poly" id="edge16_Node000010_Node000013" title=" " alt="" coords="463,562,590,563,585,566,464,567"/>
+<area shape="rect" id="Node000014" href="$classWT4plant.html" title="PSCAD&#45;style type&#45;4 plant with the turbine equations and PV / MMC loops." alt="" coords="588,603,672,630"/>
+<area shape="poly" id="edge17_Node000010_Node000014" title=" " alt="" coords="463,575,590,606,585,608,464,580"/>
+<area shape="rect" id="Node000016" href="$classAdmittance.html" title="Generic admittance matrix element for single&#45; or multi&#45;phase networks." alt="" coords="358,811,454,838"/>
+<area shape="poly" id="edge19_Node000015_Node000016" title=" " alt="" coords="239,718,281,758,332,796,360,810,355,811,330,800,278,762,238,723"/>
+<area shape="rect" id="Node000017" href="$classCapacitor.html" title="Models a single&#45; or multi&#45;phase capacitive branch." alt="" coords="364,603,448,630"/>
+<area shape="poly" id="edge20_Node000015_Node000017" title=" " alt="" coords="258,672,330,641,366,629,362,632,332,646,260,677"/>
+<area shape="rect" id="Node000018" href="$classImpedance.html" title="Series impedance for each phase with diagonal (or matrix) Z entries." alt="" coords="360,655,453,682"/>
+<area shape="poly" id="edge21_Node000015_Node000018" title=" " alt="" coords="294,681,361,674,357,676,296,686"/>
+<area shape="rect" id="Node000019" href="$classInductor.html" title="Represents an inductor element for circuit/network equations." alt="" coords="369,707,443,734"/>
+<area shape="poly" id="edge22_Node000015_Node000019" title=" " alt="" coords="295,703,371,715,366,717,296,708"/>
+<area shape="rect" id="Node000020" href="$classResistor.html" title="Models a single&#45; or multi&#45;phase resistive branch." alt="" coords="369,759,443,786"/>
+<area shape="poly" id="edge23_Node000015_Node000020" title=" " alt="" coords="261,713,332,743,371,760,366,760,330,748,261,718"/>
+<area shape="rect" id="Node000022" href="$classLoad.html" title="Load with resistive, inductive, and capacitive components in series." alt="" coords="380,863,432,890"/>
+<area shape="poly" id="edge25_Node000021_Node000022" title=" " alt="" coords="275,874,382,876,377,877,275,879"/>
+<area shape="rect" id="Node000023" href="$classLoadPQ.html" title="Constant P&#45;Q load." alt="" coords="371,915,441,942"/>
+<area shape="poly" id="edge26_Node000021_Node000023" title=" " alt="" coords="275,890,373,919,368,919,274,895"/>
+<area shape="rect" id="Node000025" href="$classAC__source.html" title="Ideal AC voltage source with added series impedance." alt="" coords="362,148,451,176"/>
+<area shape="poly" id="edge29_Node000024_Node000025" title=" " alt="" coords="280,168,363,163,359,167,283,173"/>
+<area shape="rect" id="Node000026" href="$classDC__source.html" title="DC&#45;side voltage source for hybrid AC&#45;DC networks." alt="" coords="361,96,451,124"/>
+<area shape="poly" id="edge30_Node000024_Node000026" title=" " alt="" coords="270,154,365,122,361,126,274,158"/>
+<area shape="rect" id="Node000029" href="$classTransformer__classic.html" title="Classic transformer with primary, secondary, and mutual inductance." alt="" coords="331,291,481,318"/>
+<area shape="poly" id="edge33_Node000028_Node000029" title=" " alt="" coords="297,288,333,293,328,296,300,293"/>
+<area shape="rect" id="Node000034" href="$classTransformer__real.html" title="Real transformer with turns ratio and phase shift (paper eq." alt="" coords="340,200,472,228"/>
+<area shape="poly" id="edge38_Node000028_Node000034" title=" " alt="" coords="270,258,365,226,361,230,274,262"/>
+<area shape="rect" id="Node000030" href="$classTransformerDeltaDelta.html" title="Delta&#45;delta connected classic transformer." alt="" coords="545,239,715,266"/>
+<area shape="poly" id="edge34_Node000029_Node000030" title=" " alt="" coords="482,284,569,265,565,269,485,289"/>
+<area shape="rect" id="Node000031" href="$classTransformerDeltaY.html" title="Delta&#45;wye connected classic transformer." alt="" coords="559,291,701,318"/>
+<area shape="poly" id="edge35_Node000029_Node000031" title=" " alt="" coords="495,302,561,303,556,306,498,307"/>
+<area shape="rect" id="Node000032" href="$classTransformerYDelta.html" title="Wye&#45;delta connected classic transformer." alt="" coords="559,343,701,370"/>
+<area shape="poly" id="edge36_Node000029_Node000032" title=" " alt="" coords="483,320,569,341,565,343,484,325"/>
+<area shape="rect" id="Node000033" href="$classTransformerYY.html" title="Wye&#45;wye connected classic transformer." alt="" coords="572,395,688,422"/>
+<area shape="poly" id="edge37_Node000029_Node000033" title=" " alt="" coords="438,325,482,353,530,379,575,396,569,397,528,384,479,358,439,330"/>
+<area shape="rect" id="Node000035" href="$classTransformerDeltaDelta__real.html" title="Delta&#45;delta connected real transformer (paper eq." alt="" coords="529,31,731,58"/>
+<area shape="poly" id="edge39_Node000034_Node000035" title=" " alt="" coords="474,190,479,185,491,171,497,157,502,128,507,99,515,84,528,69,550,57,546,61,531,73,519,87,512,100,507,129,503,159,496,174,483,189,478,193"/>
+<area shape="rect" id="Node000036" href="$classTransformerDeltaY__real.html" title="Delta&#45;wye connected real transformer with turns ratio and phase shift." alt="" coords="543,83,717,110"/>
+<area shape="poly" id="edge40_Node000034_Node000036" title=" " alt="" coords="471,191,480,185,495,170,503,153,511,137,528,121,555,109,551,113,531,125,516,140,507,156,499,173,483,189,475,195"/>
+<area shape="rect" id="Node000037" href="$classTransformerYDelta__real.html" title="Wye&#45;delta connected real transformer (paper eq." alt="" coords="543,135,717,162"/>
+<area shape="poly" id="edge41_Node000034_Node000037" title=" " alt="" coords="464,193,529,173,576,161,571,164,530,178,467,197"/>
+<area shape="rect" id="Node000038" href="$classTransformerYY__real.html" title="Wye&#45;wye connected real transformer with turns ratio and phase shift." alt="" coords="556,187,704,214"/>
+<area shape="poly" id="edge42_Node000034_Node000038" title=" " alt="" coords="486,207,558,203,554,206,488,211"/>
+<area shape="rect" id="Node000005" href="$classPiLine.html" title="One nominal pi section of a TransmissionLine (same data: R&#39;, L&#39;, G&#39;, C&#39; per unit length and the lengt..." alt="" coords="376,44,436,72"/>
+<area shape="poly" id="edge44_Node000004_Node000005" title=" " alt="" coords="270,102,378,66,374,70,273,106"/>
+<area shape="rect" id="Node000002" href="$classLadderLine.html" title=" " alt="" coords="5,57,98,85"/>
+<area shape="poly" id="edge45_Node000002_Node000001" title=" " alt="" coords="110,50,186,26,183,30,114,54"/>
+<area shape="poly" id="edge46_Node000002_Node000003" title=" " alt="" coords="112,69,157,69,153,73,115,73"/>
+<area shape="poly" id="edge47_Node000002_Node000004" title=" " alt="" coords="111,88,171,107,166,110,113,93"/>
 </map>

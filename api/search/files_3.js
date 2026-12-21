@@ -9,5 +9,11 @@ var searchData=
   ['dqsym_2ecpp_6',['DQsym.cpp',['../DQsym_8cpp.html',1,'']]],
   ['dqsym_2eh_7',['DQsym.h',['../DQsym_8h.html',1,'']]],
   ['dqsym_5fconversion_5ffunctions_2ecpp_8',['DQsym_Conversion_Functions.cpp',['../DQsym__Conversion__Functions_8cpp.html',1,'']]],
-  ['dqsym_5fconversion_5ffunctions_2eh_9',['DQsym_Conversion_Functions.h',['../DQsym__Conversion__Functions_8h.html',1,'']]]
+  ['dqsym_5fconversion_5ffunctions_2eh_9',['DQsym_Conversion_Functions.h',['../DQsym__Conversion__Functions_8h.html',1,'']]],
+  ['dqsym_5fdetail_2eh_10',['DQsym_detail.h',['../DQsym__detail_8h.html',1,'']]],
+  ['dqsym_5fpower_5fflow_2ecpp_11',['DQsym_power_flow.cpp',['../DQsym__power__flow_8cpp.html',1,'']]],
+  ['dqsym_5fresults_2ecpp_12',['DQsym_results.cpp',['../DQsym__results_8cpp.html',1,'']]],
+  ['dynamic_5fdevice_2ecpp_13',['Dynamic_device.cpp',['../Dynamic__device_8cpp.html',1,'']]],
+  ['dynamic_5fdevice_2eh_14',['Dynamic_device.h',['../Dynamic__device_8h.html',1,'']]],
+  ['dynamic_5fdevice_5fhss_2ecpp_15',['Dynamic_device_hss.cpp',['../Dynamic__device__hss_8cpp.html',1,'']]]
 ];

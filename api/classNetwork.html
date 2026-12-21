@@ -228,10 +228,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab779c943bf4c1445f3a6308fcc8bb3ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroy all grid sub-networks and clear grid/converter registries.  <br /></td></tr>
 <tr class="memitem:a229c363132c2dedc788f9b9551f557bd" id="r_a229c363132c2dedc788f9b9551f557bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a229c363132c2dedc788f9b9551f557bd">is_area_empty</a> ()</td></tr>
 <tr class="memdesc:a229c363132c2dedc788f9b9551f557bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether both AC and DC grid maps are empty.  <br /></td></tr>
-<tr class="memitem:a873788f619be364da103c5cbd5a70b73" id="r_a873788f619be364da103c5cbd5a70b73"><td class="memItemLeft" align="right" valign="top">vector&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a873788f619be364da103c5cbd5a70b73">get_ac_grid_names</a> ()</td></tr>
-<tr class="memdesc:a873788f619be364da103c5cbd5a70b73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered AC grids.  <br /></td></tr>
-<tr class="memitem:ab95e84d80ae93aa4f90e034d2c1c5cb9" id="r_ab95e84d80ae93aa4f90e034d2c1c5cb9"><td class="memItemLeft" align="right" valign="top">vector&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab95e84d80ae93aa4f90e034d2c1c5cb9">get_dc_grid_names</a> ()</td></tr>
-<tr class="memdesc:ab95e84d80ae93aa4f90e034d2c1c5cb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered DC grids.  <br /></td></tr>
+<tr class="memitem:a9dc54f3f79af4c64b5791ed2d828e21e" id="r_a9dc54f3f79af4c64b5791ed2d828e21e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9dc54f3f79af4c64b5791ed2d828e21e">get_ac_grid_names</a> ()</td></tr>
+<tr class="memdesc:a9dc54f3f79af4c64b5791ed2d828e21e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered AC grids.  <br /></td></tr>
+<tr class="memitem:afc2705a861ac540136b0e32114523d7b" id="r_afc2705a861ac540136b0e32114523d7b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc2705a861ac540136b0e32114523d7b">get_dc_grid_names</a> ()</td></tr>
+<tr class="memdesc:afc2705a861ac540136b0e32114523d7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered DC grids.  <br /></td></tr>
 <tr class="memitem:af0d1cc957c7b0b64f894e2135b0857b9" id="r_af0d1cc957c7b0b64f894e2135b0857b9"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string, <a class="el" href="classSubNetwork.html">SubNetwork</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0d1cc957c7b0b64f894e2135b0857b9">get_ac_grids</a> ()</td></tr>
 <tr class="memdesc:af0d1cc957c7b0b64f894e2135b0857b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mutable access to the AC grid sub-network map.  <br /></td></tr>
 <tr class="memitem:a8a31db6f64a063845ba2d237b41c7be6" id="r_a8a31db6f64a063845ba2d237b41c7be6"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string, <a class="el" href="classSubNetwork.html">SubNetwork</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a31db6f64a063845ba2d237b41c7be6">get_dc_grids</a> ()</td></tr>
@@ -334,9 +334,9 @@ Protected Attributes</h2></td></tr>
 
 <p>Populate AC and DC grid sub-networks from the current flat network topology. </p>
 
-<p class="reference">References <a class="el" href="#a8fa4031de3024006100ab66f72d7964e">ac_grid_names</a>, <a class="el" href="#a7da7202c300c0735af9301dc8e71729a">ac_grids</a>, <a class="el" href="#a8f33a260a98e7b5541216554ddef2234">addBusView()</a>, <a class="el" href="#a4ff948956f6505e1ad19a2135b556af1">addElementView()</a>, <a class="el" href="#a2f555badb8364e4e4d05152294544781">buses</a>, <a class="el" href="#aac98535e8015a0f276190ab545fde14e">connections</a>, <a class="el" href="#ad09b41270becaed68033985b67c4a93d">converters</a>, <a class="el" href="#ab93c1d4447c795510f030fd0f4e97e83">dc_grid_names</a>, <a class="el" href="#a55c84ca03fa1f36a643e1f0bd71d8fe7">dc_grids</a>, <a class="el" href="classBus.html#aee85c8861b6cbf04d2add0bb9fcb02d8">Bus::getBusLocation()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classElement.html#acc1ef043c2919010234ee64fc112316c">Element::getConnections()</a>, <a class="el" href="classElement.html#ae4d9e20efbbdd738bd8d1617ed9d2a68">Element::getElementLocation()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classSubNetwork.html#a174a8d34c9aa9a67f0f83c46c054734c">SubNetwork::getTransformation()</a>, and <a class="el" href="classElement.html#ab1ecdd82f27f90271eab71d0a4fce33c">Element::setTransformation()</a>.</p>
+<p class="reference">References <a class="el" href="#a8fa4031de3024006100ab66f72d7964e">ac_grid_names</a>, <a class="el" href="#a7da7202c300c0735af9301dc8e71729a">ac_grids</a>, <a class="el" href="#a8f33a260a98e7b5541216554ddef2234">addBusView()</a>, <a class="el" href="#a4ff948956f6505e1ad19a2135b556af1">addElementView()</a>, <a class="el" href="classSubNetwork.html#a2ac2c59a15d1d779f5973e900a22430c">SubNetwork::addOutput()</a>, <a class="el" href="#a2f555badb8364e4e4d05152294544781">buses</a>, <a class="el" href="#aac98535e8015a0f276190ab545fde14e">connections</a>, <a class="el" href="#ad09b41270becaed68033985b67c4a93d">converters</a>, <a class="el" href="#ab93c1d4447c795510f030fd0f4e97e83">dc_grid_names</a>, <a class="el" href="#a55c84ca03fa1f36a643e1f0bd71d8fe7">dc_grids</a>, <a class="el" href="classBus.html#aee85c8861b6cbf04d2add0bb9fcb02d8">Bus::getBusLocation()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classElement.html#acc1ef043c2919010234ee64fc112316c">Element::getConnections()</a>, <a class="el" href="classElement.html#a9c6a0ecb6e08df0a40905061749cc4a1">Element::getElementLocation()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classSubNetwork.html#a174a8d34c9aa9a67f0f83c46c054734c">SubNetwork::getTransformation()</a>, and <a class="el" href="classElement.html#ab1ecdd82f27f90271eab71d0a4fce33c">Element::setTransformation()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, <a class="el" href="group__examples.html#ga852c443e52c9e5bcb55e1a0d9b56cf09">example_certificate_figures()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, and <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="group__examples.html#ga852c443e52c9e5bcb55e1a0d9b56cf09">example_certificate_figures()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, <a class="el" href="example__json__counterparts_8cpp.html#ab18f4da153c4a785a9d90c13aa87b40a">example_mmc_unbalanced_rlc()</a>, <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
 
 </div>
 </div>
@@ -576,7 +576,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="classElement.html#ac4d3fd585e384f0f917efe9478c965da">Element::attachBus()</a>, <a class="el" href="classBus.html#a5d6ef7b5ff51b8cc474445f59bb6fe97">Bus::attachElement()</a>, <a class="el" href="#a2f555badb8364e4e4d05152294544781">buses</a>, <a class="el" href="#aac98535e8015a0f276190ab545fde14e">connections</a>, <a class="el" href="#aae7ffd7d9b601b1a5b215731a7df6f6c">elements</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classElement.html#a2edb4c7ab098c3c305b0f0549573866f">Element::getInputPins()</a>, <a class="el" href="classElement.html#a40150cc94a6c8b31fbf8a07d5d274efd">Element::getOutputPins()</a>, <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, and <a class="el" href="#a316e042262fc9131767ba31716eac1d8">ownsResources_</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga852c443e52c9e5bcb55e1a0d9b56cf09">example_certificate_figures()</a>, <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, <a class="el" href="group__examples.html#ga34355fda9d11d56ab67d73c812c4704a">example_OPF_double_area()</a>, <a class="el" href="group__examples.html#gaa37b69fbead04de908dba444d5fbdb15">example_OPF_PV()</a>, <a class="el" href="group__examples.html#ga7d47e6cd95512588c40c805f83381262">example_OPF_single_area()</a>, <a class="el" href="group__examples.html#ga5cfae248de0baff4c614543a97143dd7">example_OPF_SLO()</a>, <a class="el" href="group__examples.html#gafa1aed6cad05f49b98d5c40fe41bfca5">example_OPF_WT()</a>, <a class="el" href="group__examples.html#ga5610ec126bfd349bd1f7e9bf641607ac">example_point2point_case()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, and <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="group__examples.html#ga852c443e52c9e5bcb55e1a0d9b56cf09">example_certificate_figures()</a>, <a class="el" href="group__examples.html#ga5af34b217964a007ed7614ce7d5f562c">example_DQsym_MMC_controlled()</a>, <a class="el" href="group__examples.html#gae83f15fdc1c89802a1fba30515397026">example_DQsym_Simple_MMC()</a>, <a class="el" href="example__IEEE118_8cpp.html#ab08cece7a5a8b6836791b66d5bc4fa05">example_IEEE118()</a>, <a class="el" href="example__IEEE14__cgmes_8cpp.html#aa81215ff63a813639633f900c49adad6">example_IEEE14_cgmes()</a>, <a class="el" href="example__IEEE14__hvdc__cgmes_8cpp.html#ac9664df6caa8f9ff5b175284bc27254b">example_IEEE14_hvdc_cgmes()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, <a class="el" href="example__OPF__all__components_8cpp.html#aa52820a32a5c902abb24f0991b045184">example_OPF_all_components()</a>, <a class="el" href="group__examples.html#ga34355fda9d11d56ab67d73c812c4704a">example_OPF_double_area()</a>, <a class="el" href="group__examples.html#gaa37b69fbead04de908dba444d5fbdb15">example_OPF_PV()</a>, <a class="el" href="group__examples.html#ga7d47e6cd95512588c40c805f83381262">example_OPF_single_area()</a>, <a class="el" href="group__examples.html#ga5cfae248de0baff4c614543a97143dd7">example_OPF_SLO()</a>, <a class="el" href="group__examples.html#gafa1aed6cad05f49b98d5c40fe41bfca5">example_OPF_WT()</a>, <a class="el" href="group__examples.html#ga5610ec126bfd349bd1f7e9bf641607ac">example_point2point_case()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, and <a class="el" href="group__examples.html#gad581e0cb1741b9696498beb1f506c8fa">example_state_space()</a>.</p>
 
 </div>
 </div>
@@ -666,8 +666,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a873788f619be364da103c5cbd5a70b73" name="a873788f619be364da103c5cbd5a70b73"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a873788f619be364da103c5cbd5a70b73">&#9670;&#160;</a></span>get_ac_grid_names()</h2>
+<a id="a9dc54f3f79af4c64b5791ed2d828e21e" name="a9dc54f3f79af4c64b5791ed2d828e21e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dc54f3f79af4c64b5791ed2d828e21e">&#9670;&#160;</a></span>get_ac_grid_names()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -676,7 +676,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt; string &gt; Network::get_ac_grid_names </td>
+          <td class="memname">std::vector&lt; std::string &gt; Network::get_ac_grid_names </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -726,7 +726,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a7da7202c300c0735af9301dc8e71729a">ac_grids</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, and <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>, and <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
 
 </div>
 </div>
@@ -758,12 +758,12 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#ad09b41270becaed68033985b67c4a93d">converters</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, and <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>, and <a class="el" href="namespacedqsym__detail.html#a249719b7ddb47bc913279fbffa0e9f24">dqsym_detail::restoreMmcControllers()</a>.</p>
 
 </div>
 </div>
-<a id="ab95e84d80ae93aa4f90e034d2c1c5cb9" name="ab95e84d80ae93aa4f90e034d2c1c5cb9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab95e84d80ae93aa4f90e034d2c1c5cb9">&#9670;&#160;</a></span>get_dc_grid_names()</h2>
+<a id="afc2705a861ac540136b0e32114523d7b" name="afc2705a861ac540136b0e32114523d7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc2705a861ac540136b0e32114523d7b">&#9670;&#160;</a></span>get_dc_grid_names()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -772,7 +772,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt; string &gt; Network::get_dc_grid_names </td>
+          <td class="memname">std::vector&lt; std::string &gt; Network::get_dc_grid_names </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -822,7 +822,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a55c84ca03fa1f36a643e1f0bd71d8fe7">dc_grids</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, and <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>, and <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
 
 </div>
 </div>
@@ -854,7 +854,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a2f555badb8364e4e4d05152294544781">buses</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Stability__estimate_8cpp.html#a04c88e65a05098543cd9e06635b0bd0d">assemblePassivePortY()</a>, <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>, and <a class="el" href="classSubNetwork.html#a333beac0959740155042ce3f7b20edf4">SubNetwork::printInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Stability__estimate_8cpp.html#aa5bf09347fe30925b4a8b6b1dfccc39d">assemblePassivePortY()</a>, <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>, <a class="el" href="classSubNetwork.html#a333beac0959740155042ce3f7b20edf4">SubNetwork::printInfo()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
 
 </div>
 </div>
@@ -916,6 +916,8 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#aac98535e8015a0f276190ab545fde14e">connections</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#aaeea18ea90637645f643c2067a7fbd7e">dqsym_detail::missingVoltageFormingAreas()</a>.</p>
+
 </div>
 </div>
 <a id="a8d99305c676088be0fc41284a0d356d7" name="a8d99305c676088be0fc41284a0d356d7"></a>
@@ -976,7 +978,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#aae7ffd7d9b601b1a5b215731a7df6f6c">elements</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Powerflow__network__params_8cpp.html#aa11fc4683f416f2abe3b6286ff3bbc35">extendBusAC()</a>, <a class="el" href="classStateSpaceModel.html#af23a6079c03a787553665ce2dbbb82f0">StateSpaceModel::formState()</a>, <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>, and <a class="el" href="classSubNetwork.html#a333beac0959740155042ce3f7b20edf4">SubNetwork::printInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a897931a87e26a66ed23df2e9f5bde616">dqsym_detail::abcGroupsForOutputs()</a>, <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="classSimulationBuilder.html#a67d8582dac04d2ac5199f732d6e8ed97">SimulationBuilder::buildFromJSON()</a>, <a class="el" href="namespaceanalysis__computations.html#a07db0cf375bef5eb5afdd1fa322182a1">analysis_computations::countOpenLoopRhpPoles()</a>, <a class="el" href="classStateSpaceModel.html#af23a6079c03a787553665ce2dbbb82f0">StateSpaceModel::formState()</a>, <a class="el" href="classPowerFlow.html#a4d601a1cb510d456cdfe2caacc72b3cb">PowerFlow::make_OPF()</a>, <a class="el" href="State__Space__Model_8cpp.html#a8f0e5db4a4948dd1975f0fceb5ddc997">mergeBusCapacitors()</a>, <a class="el" href="classSimulationBuilder.html#adaa877f74da5cf5462cdbf9a97a4e547">SimulationBuilder::networkFrequencyHz()</a>, <a class="el" href="Stability__estimate_8cpp.html#a777ca88927eb2427fba76b55f64535db">parkF0Hz()</a>, <a class="el" href="classSubNetwork.html#a333beac0959740155042ce3f7b20edf4">SubNetwork::printInfo()</a>, <a class="el" href="cli_8cpp.html#ab676cdbab58a059d16103ddb0e6d8074">printStateNames()</a>, <a class="el" href="classStateSpaceModel.html#abdf5c2ac54935d0efbce31fe948245f8">StateSpaceModel::requireTimeDomainModels()</a>, <a class="el" href="classDQsym.html#ad959023b3d9c78f9c829f2a9f64634af">DQsym::run()</a>, <a class="el" href="classComputationRunner.html#a5af6cd6157922e7665017839b51e56d8">ComputationRunner::runAll()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>, and <a class="el" href="classStabilityEstimate.html#aded7edec6692414de64f958e943d3ebf">StabilityEstimate::solvePeriodicOperatingPoint()</a>.</p>
 
 </div>
 </div>
@@ -1008,7 +1010,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a7da7202c300c0735af9301dc8e71729a">ac_grids</a>, and <a class="el" href="#a55c84ca03fa1f36a643e1f0bd71d8fe7">dc_grids</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, and <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a4c75db48e63f87261364cd361b7c8fad">StabilityEstimate::add_areas()</a>, <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="classDQsym.html#a68f6bd14f1fc9201c12fb1cd13252ab0">DQsym::initialize()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
 
 </div>
 </div>
@@ -1105,7 +1107,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#aac98535e8015a0f276190ab545fde14e">connections</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, and <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#ab13468cb61957fb6003f6733d5d8c19b">runJsonSimulation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#afd7edf776f0c7259835b72472dfac44c">runJsonSimulation()</a>.</p>
 
 </div>
 </div>
@@ -1128,7 +1130,7 @@ Protected Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#aae7ffd7d9b601b1a5b215731a7df6f6c">elements</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#ab13468cb61957fb6003f6733d5d8c19b">runJsonSimulation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#afd7edf776f0c7259835b72472dfac44c">runJsonSimulation()</a>.</p>
 
 </div>
 </div>
@@ -1153,7 +1155,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classSubNetwork.html#a9cf64a438ed02cb524cdd71fec844ba9">SubNetwork::~SubNetwork()</a>, <a class="el" href="#af46205edf9f5392423a2657eff27b807">add_areas()</a>, <a class="el" href="#ab779c943bf4c1445f3a6308fcc8bb3ee">empty_areas()</a>, and <a class="el" href="#a873788f619be364da103c5cbd5a70b73">get_ac_grid_names()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classSubNetwork.html#a9cf64a438ed02cb524cdd71fec844ba9">SubNetwork::~SubNetwork()</a>, <a class="el" href="#af46205edf9f5392423a2657eff27b807">add_areas()</a>, <a class="el" href="#ab779c943bf4c1445f3a6308fcc8bb3ee">empty_areas()</a>, and <a class="el" href="#a9dc54f3f79af4c64b5791ed2d828e21e">get_ac_grid_names()</a>.</p>
 
 </div>
 </div>
@@ -1273,7 +1275,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classSubNetwork.html#a9cf64a438ed02cb524cdd71fec844ba9">SubNetwork::~SubNetwork()</a>, <a class="el" href="#af46205edf9f5392423a2657eff27b807">add_areas()</a>, <a class="el" href="#ab779c943bf4c1445f3a6308fcc8bb3ee">empty_areas()</a>, and <a class="el" href="#ab95e84d80ae93aa4f90e034d2c1c5cb9">get_dc_grid_names()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classSubNetwork.html#a9cf64a438ed02cb524cdd71fec844ba9">SubNetwork::~SubNetwork()</a>, <a class="el" href="#af46205edf9f5392423a2657eff27b807">add_areas()</a>, <a class="el" href="#ab779c943bf4c1445f3a6308fcc8bb3ee">empty_areas()</a>, and <a class="el" href="#afc2705a861ac540136b0e32114523d7b">get_dc_grid_names()</a>.</p>
 
 </div>
 </div>

@@ -1,23 +1,54 @@
 <map id="RES_base" name="RES_base">
-<area shape="rect" id="Node000001" title="Common base for wind and PV plant elements." alt="" coords="263,421,348,449"/>
-<area shape="rect" id="Node000002" href="$classElement.html" title="Base class for multi&#45;phase network elements with Y&#45;parameters and MNA stamping hooks." alt="" coords="268,344,343,372"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="307,385,307,422,303,419,303,389"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="398,123,484,151"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="452,163,461,200,465,242,459,284,451,304,439,322,419,339,394,350,344,359,343,354,392,345,416,335,435,318,447,301,454,283,459,241,456,201,449,168"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="224,225,386,270"/>
-<area shape="poly" id="edge10_Node000010_Node000003" title=" " alt="" coords="423,161,384,202,348,227,345,222,381,198,419,164"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="372,5,510,50"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="443,63,444,124,439,122,440,68"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="13,234,182,261"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="129,267,215,318,271,343,266,344,213,322,129,273"/>
-<area shape="rect" id="Node000006" href="$classBus.html" title="A network node connecting one or more element terminals." alt="" coords="5,123,51,151"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="24,164,27,183,32,198,48,217,69,232,64,234,44,221,28,201,22,184,24,169"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="117,123,251,151"/>
-<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="115,161,102,176,96,190,94,205,97,233,91,233,88,205,90,188,97,173,117,156"/>
-<area shape="poly" id="edge11_Node000010_Node000007" title=" " alt="" coords="199,161,230,198,265,224,259,225,226,202,199,167"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="130,14,169,42"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="146,54,149,78,154,98,171,122,166,123,149,100,144,78,145,60"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="199,14,238,42"/>
-<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="211,54,191,123,186,121,209,59"/>
-<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="307,283,308,345,303,342,304,287"/>
+<area shape="rect" id="Node000001" title="Common base for wind and PV plant elements." alt="" coords="2179,425,2264,452"/>
+<area shape="rect" id="Node000002" href="$classDynamicDevice.html" title="A device described by dx/dt = f(x, u): an operating point, its equilibrium, the linearisation (A,..." alt="" coords="2006,282,2130,310"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2096,318,2208,425,2203,424,2094,323"/>
+<area shape="rect" id="Node000003" href="$classElement.html" title="Base class for multi&#45;phase network elements with Y&#45;parameters and MNA stamping hooks." alt="" coords="1358,357,1433,384"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1448,362,2008,302,2003,303,1449,368"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="542,300,629,327"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="644,315,1359,366,1356,370,644,320"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="874,395,1036,440"/>
+<area shape="poly" id="edge11_Node000011_Node000004" title=" " alt="" coords="618,333,654,355,693,373,771,391,876,408,871,408,770,396,691,378,651,360,618,339"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="1631,239,1863,284"/>
+<area shape="poly" id="edge20_Node000017_Node000004" title=" " alt="" coords="643,303,749,290,871,279,1081,268,1290,261,1634,260,1628,261,1290,267,1081,273,871,284,750,295,645,308"/>
+<area shape="rect" id="Node000019" href="$classController.html" title="Abstract controller with per&#45;channel reference values." alt="" coords="912,134,998,162"/>
+<area shape="poly" id="edge24_Node000019_Node000004" title=" " alt="" coords="643,294,691,281,736,274,771,272,805,267,845,251,876,230,903,206,941,164,946,161,907,210,879,235,848,255,807,272,772,277,736,280,692,287,644,299"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="161,291,299,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="314,311,544,312,540,315,315,316"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="871,469,1039,496"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="1054,475,1157,463,1211,452,1264,437,1323,411,1370,386,1375,384,1326,416,1266,442,1213,457,1158,468,1055,480"/>
+<area shape="rect" id="Node000007" href="$classBus.html" title="A network node connecting one or more element terminals." alt="" coords="563,565,608,592"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="623,570,724,551,846,521,918,498,923,496,848,526,725,556,624,575"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="519,448,652,475"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="649,477,692,485,784,490,873,490,867,491,784,496,691,490,649,482"/>
+<area shape="poly" id="edge12_Node000011_Node000008" title=" " alt="" coords="667,450,846,429,876,428,870,429,847,434,668,455"/>
+<area shape="poly" id="edge29_Node000017_Node000008" title=" " alt="" coords="635,479,692,496,852,532,918,546,980,555,1041,559,1106,556,1179,545,1264,526,1335,504,1404,475,1471,442,1534,407,1641,337,1715,285,1720,283,1644,341,1536,411,1473,447,1406,480,1336,509,1266,531,1180,551,1107,561,1041,564,979,560,917,551,851,538,691,501,634,484"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="211,448,249,475"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="265,459,520,459,517,463,265,464"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="5,189,44,216"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="39,227,61,262,88,301,122,340,162,371,205,393,244,406,279,412,314,415,388,415,431,419,480,428,541,447,536,447,479,433,430,424,388,421,314,420,279,418,242,411,203,398,159,375,118,343,84,305,57,265,40,233"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="166,133,294,160"/>
+<area shape="poly" id="edge17_Node000015_Node000010" title=" " alt="" coords="55,179,67,174,116,159,167,151,163,154,117,164,69,178,59,183"/>
+<area shape="rect" id="Node000022" title=" " alt="" coords="323,188,479,215"/>
+<area shape="poly" id="edge28_Node000022_Node000010" title=" " alt="" coords="58,204,68,204,137,204,324,201,321,205,137,209,68,209,61,208"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="1051,408,1265,388,1360,376,1355,377,1265,393,1052,413"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1657,441,1837,468"/>
+<area shape="poly" id="edge30_Node000001_Node000012" title=" " alt="" coords="1852,448,2182,440,2176,440,1852,454"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="1852,439,1928,426,1959,417,1980,408,2054,312,2059,309,1983,412,1960,422,1929,431,1853,445"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1343,570,1448,598"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="1463,590,1534,590,1571,585,1606,575,1647,552,1683,523,1733,470,1738,468,1687,527,1650,557,1608,579,1572,590,1535,596,1463,596"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="699,27,840,72"/>
+<area shape="poly" id="edge15_Node000002_Node000014" title=" " alt="" coords="855,63,999,84,1081,92,1163,95,1749,95,1801,101,1851,117,1898,141,1941,170,2012,232,2057,283,2052,281,2009,236,1938,175,1895,146,1849,122,1799,106,1748,100,1163,100,1081,97,998,89,855,68"/>
+<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="287,126,322,115,412,88,503,68,605,55,701,51,696,53,606,61,504,73,413,93,324,120,291,130"/>
+<area shape="rect" id="Node000021" title=" " alt="" coords="503,134,668,162"/>
+<area shape="poly" id="edge26_Node000021_Node000015" title=" " alt="" coords="309,144,505,146,501,149,310,150"/>
+<area shape="rect" id="Node000016" href="$classStateSpaceResponse.html" title=" " alt="" coords="1668,33,1826,60"/>
+<area shape="poly" id="edge18_Node000002_Node000016" title=" " alt="" coords="1840,36,1877,38,1915,45,1951,57,1983,77,2006,99,2025,126,2050,184,2063,241,2068,284,2064,280,2058,242,2045,186,2020,128,2002,103,1980,81,1949,62,1913,50,1877,43,1841,41"/>
+<area shape="poly" id="edge19_Node000002_Node000017" title=" " alt="" coords="1878,273,2008,289,2003,289,1878,278"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="1289,185,1501,212"/>
+<area shape="poly" id="edge21_Node000017_Node000018" title=" " alt="" coords="1492,213,1634,241,1629,241,1492,218"/>
+<area shape="poly" id="edge22_Node000018_Node000019" title=" " alt="" coords="1013,151,1265,177,1300,184,1294,184,1265,183,1013,156"/>
+<area shape="rect" id="Node000020" href="$classControlBlock.html" title="Abstract base for filters, integrators, and controllers." alt="" coords="533,82,638,110"/>
+<area shape="poly" id="edge23_Node000019_Node000020" title=" " alt="" coords="653,95,746,101,847,115,915,134,909,134,846,120,745,107,654,100"/>
+<area shape="poly" id="edge25_Node000019_Node000021" title=" " alt="" coords="683,145,914,147,909,149,684,151"/>
+<area shape="poly" id="edge27_Node000018_Node000022" title=" " alt="" coords="495,198,1290,197,1287,201,495,204"/>
 </map>

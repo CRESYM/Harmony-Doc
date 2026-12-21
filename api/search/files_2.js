@@ -17,6 +17,8 @@ var searchData=
   ['control_5fblock_2eh_14',['Control_block.h',['../Control__block_8h.html',1,'']]],
   ['controller_2ecpp_15',['Controller.cpp',['../Controller_8cpp.html',1,'']]],
   ['controller_2eh_16',['Controller.h',['../Controller_8h.html',1,'']]],
-  ['converter_2ecpp_17',['Converter.cpp',['../Converter_8cpp.html',1,'']]],
-  ['converter_2eh_18',['Converter.h',['../Converter_8h.html',1,'']]]
+  ['controller_5fslot_2ecpp_17',['Controller_slot.cpp',['../Controller__slot_8cpp.html',1,'']]],
+  ['controller_5fslot_2eh_18',['Controller_slot.h',['../Controller__slot_8h.html',1,'']]],
+  ['converter_2ecpp_19',['Converter.cpp',['../Converter_8cpp.html',1,'']]],
+  ['converter_2eh_20',['Converter.h',['../Converter_8h.html',1,'']]]
 ];

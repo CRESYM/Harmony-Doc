@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['net_0',['Net',['../network_8h.html#a7ba97a2e8a0c5a31c1f7bf7359beaa27',1,'network.h']]]
+  ['jacfunc_0',['JacFunc',['../Differential__equations_8h.html#a16d08b2d4241c96df2554a8a98500b2c',1,'Differential_equations.h']]],
+  ['json_1',['JSON',['../component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe',1,'component_builder.h']]]
 ];

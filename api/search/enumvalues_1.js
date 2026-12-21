@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['dqsym_0',['DQsym',['../State__Space__Model_8h.html#a39b7fec9d7949e67942d7639c4da1cc1aaab143dd1268b5edc51c351a2534aff0',1,'State_Space_Model.h']]]
+  ['backcalculation_0',['BackCalculation',['../structProportionalIntegralController_1_1Saturation.html#a62e4ee7c2bff6a67a1c8f1c6bbe4869ba9a6b42039fb0d1e41689f74c07cc706f',1,'ProportionalIntegralController::Saturation']]],
+  ['binary_1',['Binary',['../namespaceopf.html#a86b58157782486723da21fb5c551be79ac44a9d86ba5f16d71d7519e405781aac',1,'opf']]]
 ];

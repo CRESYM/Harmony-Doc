@@ -1,5 +1,5 @@
 var Powerflow_8h =
 [
-    [ "DCBusResult", "structDCBusResult.html", "structDCBusResult" ],
+    [ "OpfExactness", "structOpfExactness.html", "structOpfExactness" ],
     [ "PowerFlow", "classPowerFlow.html", "classPowerFlow" ]
 ];

@@ -8,7 +8,7 @@ var classBus =
     [ "detachElement", "classBus.html#adeb241f24f077cd3103d69dece0fe374", null ],
     [ "getBusLocation", "classBus.html#aee85c8861b6cbf04d2add0bb9fcb02d8", null ],
     [ "getBusName", "classBus.html#aa823adda33b36bfb929df0010139ae54", null ],
-    [ "getConnectedElements", "classBus.html#a5e7e848945058e168f426ba4f71cc9a0", null ],
+    [ "getConnectedElements", "classBus.html#af6fb743d7bbf8cb9a1b9e3881d95201b", null ],
     [ "getOPFInfo", "classBus.html#a238bbb10d2934dd4d0cb4c7e03020f21", null ],
     [ "getPinNumber", "classBus.html#aa456da532345ff43afcc96bb5584aa7f", null ],
     [ "isGround", "classBus.html#a1065c5e116b1a771cf616f3bea62fe50", null ],

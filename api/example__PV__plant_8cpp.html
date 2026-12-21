@@ -93,7 +93,7 @@ $(function(){initNavTree('example__PV__plant_8cpp.html','',''); });
 </div><!--header-->
 <div class="contents">
 
-<p>Runnable example: Photovoltaic plant model demonstration.  
+<p>PV plant with the same constructor shape as <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a>.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="Examples_8h_source.html">Examples.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Include__components_8h_source.html">core/Include_components.h</a>&quot;</code><br />
@@ -103,203 +103,214 @@ Include dependency graph for example_PV_plant.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="example__PV__plant_8cpp__incl.png" border="0" usemap="#aharmony_2src_2examples_2example__PV__plant_8cpp" loading="lazy" alt=""/></div>
 <map name="aharmony_2src_2examples_2example__PV__plant_8cpp" id="aharmony_2src_2examples_2example__PV__plant_8cpp">
-<area shape="rect" title="Runnable example: Photovoltaic plant model demonstration." alt="" coords="1698,5,1872,50"/>
-<area shape="rect" href="Examples_8h.html" title="Declarations for runnable demonstration programs." alt="" coords="1650,98,1747,126"/>
-<area shape="poly" title=" " alt="" coords="1765,49,1725,89,1722,85,1760,52"/>
-<area shape="rect" href="Include__components_8h.html" title="Umbrella header for network element models and the state&#45;space model." alt="" coords="3885,98,4085,126"/>
-<area shape="poly" title=" " alt="" coords="1872,30,3871,104,3868,108,1872,35"/>
-<area shape="rect" href="Constants_8h.html" title="Central include hub for Harmony: math libraries, standard headers, and shared type aliases." alt="" coords="3308,544,3438,572"/>
-<area shape="poly" title=" " alt="" coords="1787,48,1788,203,1788,399,1791,412,1800,425,1838,448,1897,469,1975,486,2070,502,2177,515,2417,534,2673,546,2920,552,3295,557,3289,557,2920,557,2673,551,2417,539,2176,520,2069,507,1974,492,1896,474,1835,453,1797,429,1786,415,1782,400,1782,203,1783,52"/>
-<area shape="rect" href="Element_8h.html" title="Abstract base class for all electrical network components." alt="" coords="3262,469,3414,496"/>
-<area shape="poly" title=" " alt="" coords="3882,114,3405,123,2748,135,2161,152,1972,164,1917,170,1894,176,1878,196,1869,216,1865,234,1868,253,1876,270,1888,287,1925,319,1974,349,2031,375,2150,418,2216,430,2328,440,2639,457,3249,479,3244,479,2639,463,2327,446,2215,435,2148,423,2029,380,1972,354,1922,324,1884,291,1871,273,1863,254,1860,234,1864,214,1874,193,1892,171,1916,164,1972,158,2161,147,2748,129,3405,118,3888,114"/>
-<area shape="rect" href="Impedance__base_8h.html" title="Base class for passive impedance&#45;type network elements." alt="" coords="2015,283,2174,328"/>
-<area shape="poly" title=" " alt="" coords="3882,114,3408,123,2758,135,2177,153,1990,164,1936,170,1913,176,1904,189,1901,203,1905,218,1914,234,1931,253,1952,268,2002,291,1997,291,1949,273,1927,257,1909,237,1900,220,1896,203,1899,187,1910,171,1935,165,1989,158,2177,147,2757,130,3408,118,3887,114"/>
-<area shape="rect" href="Admittance_8h.html" title="Generic multi&#45;phase admittance element with symbolic or numeric values." alt="" coords="1923,182,2082,227"/>
-<area shape="poly" title=" " alt="" coords="3882,113,3511,116,2993,123,2725,130,2474,141,2258,156,2095,176,2077,180,2075,175,2094,171,2257,151,2473,136,2725,125,2993,118,3511,111,3887,112"/>
-<area shape="rect" href="Impedance_8h.html" title="Generic multi&#45;phase series impedance element with symbolic or numeric Z values." alt="" coords="2106,182,2264,227"/>
-<area shape="poly" title=" " alt="" coords="3882,114,3545,119,3082,127,2620,145,2428,159,2283,176,2263,180,2262,175,2282,171,2427,154,2619,140,3082,122,3545,113,3888,113"/>
-<area shape="rect" href="Resistor_8h.html" title="Resistor element for nodal admittance (MNA) stamping." alt="" coords="2228,376,2387,421"/>
-<area shape="poly" title=" " alt="" coords="3882,114,3520,122,3043,132,2617,150,2475,162,2431,169,2409,176,2388,194,2369,215,2342,265,2324,316,2314,362,2310,359,2319,315,2337,263,2365,212,2384,190,2406,171,2430,164,2475,157,2617,145,3043,127,3520,116,3887,114"/>
-<area shape="rect" href="Capacitor_8h.html" title="Capacitor element with frequency&#45;domain admittance Y = sC." alt="" coords="2419,376,2578,421"/>
-<area shape="poly" title=" " alt="" coords="3883,114,3524,118,3053,127,2827,134,2635,145,2498,159,2456,167,2436,176,2422,196,2417,219,2417,244,2423,269,2446,319,2474,364,2469,362,2441,322,2418,271,2412,244,2411,218,2418,194,2433,172,2454,162,2497,153,2635,140,2827,129,3053,122,3524,113,3888,113"/>
-<area shape="rect" href="Inductor_8h.html" title="Inductor element with frequency&#45;domain admittance Y = 1/(sL)." alt="" coords="2658,376,2816,421"/>
-<area shape="poly" title=" " alt="" coords="3882,114,3530,119,3067,127,2845,135,2657,145,2522,159,2481,167,2461,176,2450,190,2444,204,2443,218,2445,232,2462,259,2491,285,2528,310,2571,332,2659,371,2654,370,2569,337,2526,314,2488,289,2458,262,2441,234,2437,218,2439,203,2446,187,2458,172,2479,162,2521,154,2656,140,2845,130,3067,122,3530,113,3888,113"/>
-<area shape="rect" href="Load__base_8h.html" title="Base class for load elements connected to network buses." alt="" coords="2597,283,2749,328"/>
-<area shape="poly" title=" " alt="" coords="3883,114,3534,119,3077,128,2858,135,2673,146,2540,159,2499,167,2480,176,2471,190,2468,203,2471,218,2480,234,2501,256,2526,272,2554,284,2585,295,2579,295,2552,289,2523,277,2497,260,2476,237,2467,220,2463,204,2466,187,2477,172,2498,162,2539,154,2672,140,2858,130,3077,122,3534,114,3888,113"/>
-<area shape="rect" href="Load_8h.html" title="Series R&#45;L&#45;C load model for AC and DC networks." alt="" coords="2491,191,2655,218"/>
-<area shape="poly" title=" " alt="" coords="3882,115,3615,122,3264,133,2919,150,2776,162,2668,176,2623,188,2621,183,2667,171,2776,157,2919,145,3264,127,3615,117,3887,114"/>
-<area shape="rect" href="Load__PQ_8h.html" title="Constant active and reactive power (PQ) load model." alt="" coords="2680,191,2869,218"/>
-<area shape="poly" title=" " alt="" coords="3882,112,3698,116,3450,124,3170,143,3027,157,2888,176,2831,189,2830,183,2887,171,3027,152,3170,137,3450,119,3698,111,3887,112"/>
-<area shape="rect" href="Switch_8h.html" title="Multi&#45;phase switch element for open/closed branch control." alt="" coords="2932,384,3120,412"/>
-<area shape="poly" title=" " alt="" coords="3882,116,3645,125,3355,138,3105,154,3024,165,3000,170,2988,176,2974,197,2967,222,2967,248,2971,275,2990,328,3012,373,3008,371,2985,330,2966,277,2961,249,2962,221,2969,195,2985,172,2998,165,3023,160,3105,149,3354,132,3645,120,3888,115"/>
-<area shape="rect" href="Transformer__base_8h.html" title="Base class for transformer models with winding R&#45;L parameters." alt="" coords="3256,376,3420,421"/>
-<area shape="poly" title=" " alt="" coords="3882,116,3650,126,3369,138,3127,155,3048,165,3013,176,3001,191,2995,207,2994,222,2997,236,3017,264,3050,290,3093,314,3142,336,3244,372,3239,372,3141,341,3091,319,3047,295,3013,268,2992,238,2989,222,2990,206,2997,189,3010,171,3047,160,3126,150,3368,133,3650,121,3888,115"/>
-<area shape="rect" href="Transformer__real_8h.html" title="Real transformer model with turns ratio and phase shift." alt="" coords="3256,283,3420,328"/>
-<area shape="poly" title=" " alt="" coords="3882,116,3380,139,3145,155,3069,165,3035,176,3020,200,3020,210,3023,220,3041,238,3070,254,3108,267,3152,277,3243,295,3238,295,3151,283,3107,272,3068,259,3037,242,3019,223,3015,211,3015,198,3031,172,3068,160,3144,150,3380,133,3888,116"/>
-<area shape="rect" href="Transformer__classic_8h.html" title="Classic two&#45;winding transformer with mutual inductance." alt="" coords="4006,283,4172,328"/>
-<area shape="poly" title=" " alt="" coords="3940,125,3903,147,3887,160,3875,175,3867,191,3864,205,3867,219,3875,234,3898,258,3927,275,3958,288,3993,298,3988,298,3957,293,3924,280,3895,262,3871,237,3862,221,3859,205,3862,189,3871,172,3884,156,3900,142,3934,127"/>
-<area shape="rect" href="Transformer__Delta__Delta_8h.html" title="Delta&#45;delta (Δ&#45;Δ) classic transformer topology." alt="" coords="3885,182,4085,227"/>
-<area shape="poly" title=" " alt="" coords="3987,124,3987,168,3983,165,3983,128"/>
-<area shape="rect" href="Transformer__Delta__Delta__real_8h.html" title="Delta&#45;delta (Δ&#45;Δ) real transformer topology." alt="" coords="3045,174,3232,235"/>
-<area shape="poly" title=" " alt="" coords="3882,116,3759,123,3602,133,3426,150,3248,176,3247,171,3426,145,3601,128,3759,118,3887,115"/>
-<area shape="rect" href="Transformer__Y__Delta_8h.html" title="Wye&#45;delta (Y&#45;Δ) classic transformer topology." alt="" coords="4108,182,4280,227"/>
-<area shape="poly" title=" " alt="" coords="4016,124,4133,176,4128,175,4015,129"/>
-<area shape="rect" href="Transformer__Y__Delta__real_8h.html" title="Wye&#45;delta (Y&#45;Δ) real transformer topology." alt="" coords="3256,174,3420,235"/>
-<area shape="poly" title=" " alt="" coords="3882,118,3681,138,3560,154,3436,176,3435,170,3559,149,3681,133,3888,118"/>
-<area shape="rect" href="Transformer__Delta__Y_8h.html" title="Delta&#45;wye (Δ&#45;Y) classic transformer topology." alt="" coords="4304,182,4474,227"/>
-<area shape="poly" title=" " alt="" coords="4063,124,4173,144,4294,171,4310,178,4305,177,4292,176,4172,149,4063,129"/>
-<area shape="rect" href="Transformer__Delta__Y__real_8h.html" title="Delta&#45;wye (Δ&#45;Y) real transformer topology." alt="" coords="3444,174,3608,235"/>
-<area shape="poly" title=" " alt="" coords="3888,125,3764,147,3624,176,3623,170,3763,142,3882,126"/>
-<area shape="rect" href="Transformer__Y__Y_8h.html" title="Wye&#45;wye (Y&#45;Y) classic transformer topology." alt="" coords="4498,182,4662,227"/>
-<area shape="poly" title=" " alt="" coords="4085,117,4273,136,4381,151,4487,171,4505,178,4500,177,4486,176,4380,156,4272,141,4085,122"/>
-<area shape="rect" href="Transformer__Y__Y__real_8h.html" title="Wye&#45;wye (Y&#45;Y) real transformer topology." alt="" coords="3632,182,3810,227"/>
-<area shape="poly" title=" " alt="" coords="3949,126,3799,179,3798,174,3944,127"/>
-<area shape="rect" href="AC__source_8h.html" title="Ideal AC voltage source with series internal impedance." alt="" coords="6574,182,6726,227"/>
-<area shape="poly" title=" " alt="" coords="4085,111,4625,116,5398,126,6134,144,6404,156,6563,171,6582,178,6577,177,6562,176,6403,161,6134,149,5398,131,4625,121,4085,116"/>
-<area shape="rect" href="Generator_8h.html" title="Synchronous generator source model." alt="" coords="6750,191,6961,218"/>
-<area shape="poly" title=" " alt="" coords="4085,111,5485,129,6277,147,6567,158,6739,171,6801,186,6796,186,6738,176,6567,164,6276,152,5485,135,4085,117"/>
-<area shape="rect" href="DC__source_8h.html" title="Ideal DC voltage source with optional series impedance." alt="" coords="6984,182,7138,227"/>
-<area shape="poly" title=" " alt="" coords="4085,111,4701,114,5603,123,6061,130,6468,141,6786,154,6899,162,6973,171,6993,178,6988,177,6973,176,6898,167,6786,159,6468,146,6060,136,5603,128,4701,119,4085,116"/>
-<area shape="rect" href="Transmissionline_8h.html" title="Lumped&#45;parameter transmission line model with distributed R, L, G, C." alt="" coords="4604,283,4784,328"/>
-<area shape="poly" title=" " alt="" coords="4085,113,4248,118,4432,129,4590,146,4645,157,4676,172,4692,193,4700,218,4702,270,4698,266,4695,219,4687,195,4673,176,4644,163,4590,151,4432,134,4247,123,4085,118"/>
-<area shape="rect" href="overhead__line_8h.html" title="Overhead transmission line with conductor bundle and ground&#45;wire geometry." alt="" coords="4737,182,4908,227"/>
-<area shape="poly" title=" " alt="" coords="4085,113,4212,118,4371,128,4545,145,4719,171,4741,178,4736,178,4718,176,4544,151,4371,134,4212,123,4085,118"/>
-<area shape="rect" href="Cable_8h.html" title="Underground or aerial multi&#45;conductor cable with layered geometry." alt="" coords="4859,376,5031,421"/>
-<area shape="poly" title=" " alt="" coords="4085,110,4304,111,4566,119,4690,127,4797,138,4877,152,4904,161,4921,172,4938,192,4950,215,4961,266,4962,318,4955,363,4952,359,4956,317,4956,267,4945,217,4934,195,4918,176,4902,166,4875,157,4796,143,4690,132,4566,124,4304,117,4085,115"/>
-<area shape="rect" href="Converter_8h.html" title="Base class for power electronic converters with state&#45;space models." alt="" coords="5023,283,5174,328"/>
-<area shape="poly" title=" " alt="" coords="4085,112,4310,119,4583,130,4827,147,4914,158,4965,171,4985,184,4997,199,5008,215,5023,233,5064,274,5059,272,5019,237,5003,218,4993,202,4981,188,4963,176,4913,163,4826,152,4583,135,4310,124,4085,118"/>
-<area shape="rect" href="MMC_8h.html" title="Modular Multilevel Converter (MMC) state&#45;space and MNA model." alt="" coords="5032,182,5183,227"/>
-<area shape="poly" title=" " alt="" coords="4085,113,4567,132,4826,149,4933,159,5015,171,5035,178,5030,177,5014,176,4933,165,4826,155,4567,138,4085,119"/>
-<area shape="rect" href="TwoLC_8h.html" title="Two&#45;level converter (2LC) state&#45;space model." alt="" coords="5207,182,5358,227"/>
-<area shape="poly" title=" " alt="" coords="4085,112,4334,117,4654,128,4967,146,5096,157,5195,171,5213,178,5208,177,5194,176,5096,162,4967,151,4654,133,4334,123,4085,117"/>
-<area shape="rect" href="RES__base_8h.html" title="Base class for renewable energy source (RES) plant models." alt="" coords="5660,292,5851,320"/>
-<area shape="poly" title=" " alt="" coords="4085,110,4396,112,4796,119,4992,127,5163,137,5294,152,5340,161,5370,171,5388,186,5397,202,5406,219,5421,233,5475,259,5533,278,5591,290,5648,300,5643,300,5590,296,5531,283,5473,264,5418,238,5401,222,5392,205,5384,189,5368,176,5338,166,5293,157,5162,143,4991,132,4796,125,4396,117,4085,116"/>
-<area shape="rect" href="WT__type__3_8h.html" title="Type 3 doubly&#45;fed induction generator (DFIG) wind turbine model." alt="" coords="5432,191,5631,218"/>
-<area shape="poly" title=" " alt="" coords="4085,112,4758,130,5137,147,5294,158,5413,171,5476,186,5471,186,5413,176,5293,163,5137,152,4758,135,4085,117"/>
-<area shape="rect" href="WT__type__4_8h.html" title="Type 4 full&#45;converter wind turbine model." alt="" coords="5656,191,5855,218"/>
-<area shape="poly" title=" " alt="" coords="4085,111,4417,115,4867,125,5316,143,5503,156,5644,171,5703,186,5698,186,5643,176,5502,161,5316,148,4867,131,4417,121,4085,117"/>
-<area shape="rect" href="WP__plant_8h.html" title="Wind power plant aggregating one or more wind turbine models." alt="" coords="5879,191,6067,218"/>
-<area shape="poly" title=" " alt="" coords="4085,111,4457,113,4973,121,5490,139,5705,153,5868,171,5923,186,5918,186,5867,176,5705,158,5490,144,4973,126,4457,118,4085,116"/>
-<area shape="rect" href="PV__plant_8h.html" title="Aggregated PV plant with boost converter and grid&#45;connected inverter." alt="" coords="6092,191,6276,218"/>
-<area shape="poly" title=" " alt="" coords="4085,110,4494,111,5071,118,5372,125,5654,136,5897,151,6080,171,6134,186,6129,185,6079,176,5896,156,5654,141,5372,130,5071,123,4494,116,4085,115"/>
-<area shape="rect" href="PV__generic_8h.html" title="PSCAD generic PV array and its ODE plant model." alt="" coords="6351,191,6550,218"/>
-<area shape="poly" title=" " alt="" coords="4085,110,4537,111,5188,118,5528,125,5848,136,6124,151,6332,171,6395,186,6390,186,6331,176,6123,156,5848,141,5528,130,5187,123,4537,116,4085,116"/>
-<area shape="rect" href="State__Space__Model_8h.html" title="State&#45;space model assembly from network MNA formulation." alt="" coords="5822,376,6033,421"/>
-<area shape="poly" title=" " alt="" coords="4085,111,4608,116,5336,127,5989,145,6200,157,6262,164,6289,171,6303,189,6311,207,6312,223,6308,240,6287,269,6250,296,6203,320,6150,341,6041,374,6040,369,6148,336,6201,315,6247,292,6283,266,6304,237,6307,223,6306,208,6299,192,6286,176,6261,169,6200,162,5988,151,5336,133,4608,122,4085,117"/>
-<area shape="poly" title=" " alt="" coords="3346,495,3363,532,3358,529,3343,499"/>
-<area shape="rect" title=" " alt="" coords="5,628,149,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2680,567,1694,577,728,596,371,608,161,623,137,627,136,622,161,617,371,603,728,590,1694,572,2680,562,3310,560"/>
-<area shape="rect" title=" " alt="" coords="173,628,330,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,1783,580,875,598,540,609,343,623,315,627,314,622,342,617,540,604,875,592,1783,574,3310,560"/>
-<area shape="rect" title=" " alt="" coords="354,628,488,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2740,567,1860,578,1003,597,686,609,500,623,478,627,477,622,499,617,686,603,1003,591,1860,573,2740,562,3310,560"/>
-<area shape="rect" title=" " alt="" coords="511,628,646,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2767,568,1938,579,1130,598,832,609,657,623,635,627,635,622,657,617,832,604,1130,592,1938,574,2767,563,3310,560"/>
-<area shape="rect" title=" " alt="" coords="669,628,805,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2016,581,1259,599,980,610,816,623,794,627,793,622,815,617,980,605,1259,593,2016,575,3310,560"/>
-<area shape="rect" title=" " alt="" coords="828,628,1014,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2876,565,2215,573,1529,591,1242,605,1025,623,992,628,991,622,1025,617,1241,600,1529,586,2215,568,2876,560,3310,560"/>
-<area shape="rect" title=" " alt="" coords="1038,628,1226,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2911,566,2311,576,1692,594,1433,607,1237,623,1204,628,1203,622,1237,617,1432,601,1692,588,2311,570,2911,561,3310,560"/>
-<area shape="rect" title=" " alt="" coords="1250,628,1387,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2937,564,2384,572,2091,579,1816,590,1578,604,1399,623,1376,627,1375,622,1398,617,1577,599,1815,585,2091,574,2384,567,2937,559,3310,559"/>
-<area shape="rect" title=" " alt="" coords="1411,628,1580,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2970,568,2474,578,1966,596,1753,608,1593,623,1563,628,1563,622,1593,617,1753,603,1966,591,2474,573,2970,562,3310,560"/>
-<area shape="rect" title=" " alt="" coords="1605,628,1770,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,2561,580,2112,597,1924,609,1783,623,1754,627,1753,622,1782,617,1924,604,2111,592,2561,574,3310,560"/>
-<area shape="rect" title=" " alt="" coords="1794,628,2010,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,3093,564,2776,572,2403,591,2211,605,2023,623,1983,628,1983,623,2022,617,2210,599,2403,585,2776,567,3093,559,3310,559"/>
-<area shape="rect" title=" " alt="" coords="2035,628,2215,656"/>
-<area shape="poly" title=" " alt="" coords="3305,560,3122,564,2854,573,2543,591,2383,605,2227,623,2196,628,2195,622,2226,617,2383,600,2543,586,2854,568,3122,559,3310,559"/>
-<area shape="rect" title=" " alt="" coords="2239,620,2408,665"/>
-<area shape="poly" title=" " alt="" coords="3305,560,3153,567,2936,576,2684,594,2424,622,2424,617,2684,589,2936,571,3153,562,3310,560"/>
-<area shape="rect" title=" " alt="" coords="2433,628,2585,656"/>
-<area shape="poly" title=" " alt="" coords="3310,561,3000,579,2799,597,2597,623,2573,627,2572,622,2597,617,2799,591,2999,574,3305,561"/>
-<area shape="rect" title=" " alt="" coords="2609,628,2748,656"/>
-<area shape="poly" title=" " alt="" coords="3310,563,3065,583,2913,600,2760,623,2739,627,2738,622,2759,617,2912,594,3065,578,3305,563"/>
-<area shape="rect" title=" " alt="" coords="2772,628,2931,656"/>
-<area shape="poly" title=" " alt="" coords="3310,567,3142,591,2944,623,2921,627,2920,622,2943,617,3141,586,3305,567"/>
-<area shape="rect" title=" " alt="" coords="2956,620,3110,665"/>
-<area shape="poly" title=" " alt="" coords="3321,572,3126,622,3125,616,3316,573"/>
-<area shape="rect" title=" " alt="" coords="3134,620,3289,665"/>
-<area shape="poly" title=" " alt="" coords="3350,572,3269,615,3267,610,3344,573"/>
-<area shape="rect" title=" " alt="" coords="3313,620,3468,665"/>
-<area shape="poly" title=" " alt="" coords="3377,571,3385,606,3380,603,3374,575"/>
-<area shape="rect" title=" " alt="" coords="3492,628,3729,656"/>
-<area shape="poly" title=" " alt="" coords="3412,570,3561,623,3555,623,3411,575"/>
-<area shape="rect" title=" " alt="" coords="3754,620,3958,665"/>
-<area shape="poly" title=" " alt="" coords="3439,567,3741,620,3736,619,3438,573"/>
-<area shape="rect" title=" " alt="" coords="3982,620,4153,665"/>
-<area shape="poly" title=" " alt="" coords="3439,561,3669,580,3816,596,3970,620,3965,620,3815,602,3668,586,3439,566"/>
-<area shape="rect" title=" " alt="" coords="4177,628,4337,656"/>
-<area shape="poly" title=" " alt="" coords="3439,559,3753,574,3958,592,4165,617,4194,625,4189,625,4165,623,3957,597,3752,580,3439,564"/>
-<area shape="rect" title=" " alt="" coords="4361,628,4532,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,3599,561,3825,571,4085,588,4349,617,4380,625,4375,625,4349,623,4085,594,3825,576,3599,567,3438,563"/>
-<area shape="rect" title=" " alt="" coords="4556,628,4659,656"/>
-<area shape="poly" title=" " alt="" coords="3439,558,3672,563,3991,574,4311,592,4444,603,4544,617,4561,624,4556,623,4543,623,4443,609,4310,597,3991,579,3672,569,3439,563"/>
-<area shape="rect" title=" " alt="" coords="4683,628,4788,656"/>
-<area shape="poly" title=" " alt="" coords="3439,558,3694,562,4050,572,4409,590,4558,602,4671,617,4689,624,4684,623,4670,623,4558,608,4408,595,4050,578,3694,567,3439,563"/>
-<area shape="rect" title=" " alt="" coords="4812,620,5000,665"/>
-<area shape="poly" title=" " alt="" coords="3439,556,3661,556,3995,562,4390,581,4595,596,4800,620,4794,620,4594,602,4389,586,3995,568,3661,561,3439,561"/>
-<area shape="rect" title=" " alt="" coords="5024,620,5236,665"/>
-<area shape="poly" title=" " alt="" coords="3439,558,4195,577,4657,594,4855,605,5011,620,5006,620,4854,610,4657,599,4194,582,3439,563"/>
-<area shape="rect" title=" " alt="" coords="5260,628,5496,656"/>
-<area shape="poly" title=" " alt="" coords="3439,558,4316,576,4854,594,5079,605,5249,617,5295,626,5290,625,5249,623,5079,610,4854,599,4316,581,3438,563"/>
-<area shape="rect" title=" " alt="" coords="5521,628,5588,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,3875,560,4523,570,5146,588,5375,601,5456,609,5510,617,5520,623,5514,622,5508,623,5455,614,5375,606,5146,593,4523,575,3875,566,3438,562"/>
-<area shape="rect" title=" " alt="" coords="5612,628,5670,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,3891,559,4568,567,4913,574,5220,585,5460,599,5544,608,5600,617,5609,622,5603,622,5599,623,5544,613,5459,604,5220,590,4913,580,4568,572,3891,564,3438,562"/>
-<area shape="rect" title=" " alt="" coords="5695,628,5774,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,3906,561,4608,570,5287,589,5536,601,5624,609,5683,617,5696,623,5690,622,5682,623,5624,614,5536,607,5286,594,4608,576,3906,566,3438,562"/>
-<area shape="rect" title=" " alt="" coords="5798,628,5870,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,3925,559,4660,568,5036,576,5371,586,5633,600,5726,608,5787,617,5798,623,5793,622,5786,623,5725,613,5633,605,5371,591,5036,581,4660,573,3925,565,3438,562"/>
-<area shape="rect" title=" " alt="" coords="6258,628,6320,656"/>
-<area shape="poly" title=" " alt="" coords="3439,557,3941,560,4730,568,5554,586,5900,600,6161,617,6245,632,6240,632,6161,623,5900,605,5554,592,4730,574,3941,565,3439,562"/>
-<area shape="rect" title=" " alt="" coords="6385,628,6462,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,4927,575,5812,593,6139,604,6332,617,6373,627,6367,627,6331,623,6139,610,5812,598,4927,580,3438,563"/>
-<area shape="rect" title=" " alt="" coords="5894,628,5980,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,3942,560,4707,570,5449,588,5722,601,5819,609,5883,617,5897,623,5892,623,5882,623,5818,614,5722,606,5449,593,4707,575,3942,566,3438,562"/>
-<area shape="rect" title=" " alt="" coords="6003,628,6058,656"/>
-<area shape="poly" title=" " alt="" coords="3438,557,3962,556,4763,561,5173,568,5539,579,5825,595,5926,606,5992,617,6000,622,5995,621,5991,623,5925,611,5825,601,5539,584,5173,573,4762,566,3962,561,3438,562"/>
-<area shape="rect" title=" " alt="" coords="6082,628,6149,656"/>
-<area shape="poly" title=" " alt="" coords="3439,557,3976,558,4801,565,5223,572,5602,583,5896,598,6001,607,6070,617,6080,623,6075,622,6068,623,6000,612,5896,603,5601,588,5223,577,4801,570,3976,563,3439,562"/>
-<area shape="poly" title=" " alt="" coords="2111,326,2156,375,2185,400,2218,418,2278,432,2382,443,2673,461,2993,472,3249,480,3244,480,2993,477,2673,466,2382,449,2277,437,2216,423,2182,404,2152,379,2109,331"/>
-<area shape="poly" title=" " alt="" coords="2023,225,2067,273,2061,271,2021,230"/>
-<area shape="poly" title=" " alt="" coords="2168,226,2126,274,2123,270,2163,228"/>
-<area shape="poly" title=" " alt="" coords="2387,415,2408,418,2644,444,2879,462,3088,472,3250,479,3244,480,3088,477,2879,467,2644,450,2407,423,2387,420"/>
-<area shape="poly" title=" " alt="" coords="2578,409,2647,418,2978,451,3249,475,3244,475,2977,456,2646,423,2578,414"/>
-<area shape="poly" title=" " alt="" coords="2817,411,2863,418,3249,471,3244,471,2862,423,2817,416"/>
-<area shape="poly" title=" " alt="" coords="2723,326,2829,374,2874,398,2921,418,3005,440,3092,456,3249,476,3244,476,3091,461,3004,445,2919,423,2872,403,2826,378,2722,331"/>
-<area shape="poly" title=" " alt="" coords="2587,216,2643,273,2638,271,2585,221"/>
-<area shape="poly" title=" " alt="" coords="2763,218,2707,275,2704,270,2759,220"/>
-<area shape="poly" title=" " alt="" coords="3077,410,3276,464,3271,464,3076,415"/>
-<area shape="poly" title=" " alt="" coords="3340,419,3340,455,3336,451,3336,423"/>
-<area shape="poly" title=" " alt="" coords="3340,326,3340,362,3336,359,3337,330"/>
-<area shape="poly" title=" " alt="" coords="4008,317,3436,388,3435,383,4003,317"/>
-<area shape="poly" title=" " alt="" coords="4008,225,4058,274,4053,272,4007,230"/>
-<area shape="poly" title=" " alt="" coords="3200,233,3284,277,3278,276,3199,239"/>
-<area shape="poly" title=" " alt="" coords="4174,226,4124,275,4122,270,4169,228"/>
-<area shape="poly" title=" " alt="" coords="3340,234,3340,270,3336,266,3337,238"/>
-<area shape="poly" title=" " alt="" coords="4326,227,4170,281,4169,275,4321,228"/>
-<area shape="poly" title=" " alt="" coords="3471,235,3394,278,3392,273,3466,237"/>
-<area shape="poly" title=" " alt="" coords="4518,227,4487,238,4330,271,4188,294,4187,288,4329,265,4486,233,4513,228"/>
-<area shape="poly" title=" " alt="" coords="3652,227,3622,238,3436,284,3435,279,3620,233,3647,228"/>
-<area shape="poly" title=" " alt="" coords="4606,318,3430,472,3430,467,4601,319"/>
-<area shape="poly" title=" " alt="" coords="4827,225,4828,251,4825,279,4816,307,4799,330,4769,347,4722,363,4584,391,4401,415,4190,436,3758,465,3430,480,3430,475,3758,460,4190,430,4400,410,4583,386,4721,358,4767,342,4795,326,4811,304,4819,278,4822,251,4823,229"/>
-<area shape="poly" title=" " alt="" coords="4797,226,4735,276,4733,272,4792,228"/>
-<area shape="poly" title=" " alt="" coords="4862,418,4841,423,4713,435,4544,446,4138,463,3430,482,3430,477,4138,458,4544,440,4713,430,4841,418,4856,418"/>
-<area shape="poly" title=" " alt="" coords="5097,327,5081,378,5065,403,5044,423,5017,431,4968,438,4810,451,4340,469,3818,479,3430,483,3430,478,3817,473,4340,463,4810,446,4967,433,5016,426,5041,418,5061,400,5076,376,5092,330"/>
-<area shape="poly" title=" " alt="" coords="5108,225,5104,270,5100,266,5104,229"/>
-<area shape="poly" title=" " alt="" coords="5245,227,5153,278,5151,273,5239,228"/>
-<area shape="poly" title=" " alt="" coords="5697,320,5429,374,5256,401,5080,423,4929,435,4729,446,4250,463,3430,482,3430,477,4250,458,4729,440,4928,430,5079,418,5255,396,5428,368,5691,320"/>
-<area shape="poly" title=" " alt="" coords="5562,216,5715,286,5710,285,5561,222"/>
-<area shape="poly" title=" " alt="" coords="5757,217,5758,279,5754,275,5754,221"/>
-<area shape="poly" title=" " alt="" coords="5947,218,5799,288,5798,282,5942,220"/>
-<area shape="poly" title=" " alt="" coords="6142,219,6080,238,5839,291,5838,286,6079,233,6137,219"/>
-<area shape="poly" title=" " alt="" coords="6444,217,6427,250,6407,293,6391,344,6384,397,6384,484,6377,524,6360,561,6338,593,6315,620,6313,615,6334,590,6355,559,6372,522,6378,484,6378,397,6385,343,6402,291,6422,248,6440,220"/>
-<area shape="poly" title=" " alt="" coords="6451,217,6447,294,6444,397,6444,484,6439,554,6430,615,6427,611,6434,553,6438,484,6438,397,6442,294,6447,221"/>
-<area shape="poly" title=" " alt="" coords="6385,219,6288,238,6063,270,5867,294,5866,289,6063,265,6287,233,6380,219"/>
-<area shape="poly" title=" " alt="" coords="5824,405,5476,423,4267,461,3430,482,3430,476,4267,456,5476,418,5819,405"/>
+<area shape="rect" title="PV plant with the same constructor shape as MMC." alt="" coords="2294,5,2468,50"/>
+<area shape="rect" href="Examples_8h.html" title="Declarations for runnable demonstration programs." alt="" coords="939,544,1036,572"/>
+<area shape="poly" title=" " alt="" coords="2291,29,1852,34,1551,39,1232,50,925,68,656,94,545,110,454,129,387,151,363,163,347,176,321,211,315,229,314,247,321,285,342,327,360,352,379,369,399,381,420,389,469,400,529,418,636,457,744,490,926,541,921,542,743,496,634,462,527,423,468,406,419,394,397,386,376,373,356,355,338,329,316,287,308,248,310,228,317,209,343,172,360,159,385,146,453,124,544,105,655,89,924,63,1232,45,1550,34,1852,28,2297,28"/>
+<area shape="rect" href="Include__components_8h.html" title="Umbrella header for network element models and the state&#45;space model." alt="" coords="2281,98,2481,126"/>
+<area shape="poly" title=" " alt="" coords="2383,48,2383,84,2379,81,2379,53"/>
+<area shape="rect" href="Constants_8h.html" title="Central include hub for Harmony: math libraries, standard headers, and shared type aliases." alt="" coords="4143,544,4273,572"/>
+<area shape="poly" title=" " alt="" coords="2468,27,2998,36,3371,46,3770,59,4160,78,4506,103,4652,117,4773,133,4866,151,4926,171,4945,183,4951,191,4953,203,4953,307,4948,333,4932,358,4907,381,4875,402,4792,440,4692,472,4583,499,4473,521,4288,550,4288,545,4472,516,4581,494,4691,467,4791,435,4873,397,4904,376,4928,354,4943,331,4948,307,4948,203,4946,193,4942,187,4924,176,4865,156,4772,139,4651,122,4506,108,4160,83,3770,65,3371,51,2998,42,2468,33"/>
+<area shape="rect" title=" " alt="" coords="775,628,833,656"/>
+<area shape="poly" title=" " alt="" coords="961,572,848,624,846,619,956,573"/>
+<area shape="rect" title=" " alt="" coords="907,628,967,656"/>
+<area shape="poly" title=" " alt="" coords="982,571,955,618,952,613,977,574"/>
+<area shape="rect" title=" " alt="" coords="650,628,712,656"/>
+<area shape="poly" title=" " alt="" coords="941,572,728,631,727,626,936,573"/>
+<area shape="rect" href="Element_8h.html" title="Abstract base class for all electrical network components." alt="" coords="3505,469,3657,496"/>
+<area shape="poly" title=" " alt="" coords="2481,112,2957,118,3607,130,4187,147,4374,158,4429,165,4453,171,4478,207,4485,243,4477,278,4457,312,4428,344,4391,373,4351,400,4308,423,4256,441,4186,455,4103,466,4012,474,3828,482,3673,484,3673,479,3828,477,4012,468,4102,461,4185,450,4254,436,4305,418,4348,395,4388,369,4424,340,4453,309,4473,276,4480,243,4473,209,4450,176,4428,170,4374,164,4187,153,3607,135,2957,123,2481,117"/>
+<area shape="rect" href="Impedance__base_8h.html" title="Base class for passive impedance&#45;type network elements." alt="" coords="981,283,1139,328"/>
+<area shape="poly" title=" " alt="" coords="2278,115,2052,123,1773,133,1524,151,1436,162,1385,176,1369,189,1360,205,1351,222,1335,237,1291,260,1245,277,1155,298,1153,293,1244,272,1289,255,1332,233,1347,218,1356,202,1365,186,1383,171,1435,157,1524,146,1773,128,2052,117,2284,114"/>
+<area shape="rect" href="Admittance_8h.html" title="Generic multi&#45;phase admittance element with symbolic or numeric values." alt="" coords="433,182,591,227"/>
+<area shape="poly" title=" " alt="" coords="2279,113,1928,117,1443,125,1192,132,958,143,756,157,604,176,587,180,584,175,603,171,756,152,958,138,1192,127,1443,119,1928,112,2284,112"/>
+<area shape="rect" href="Impedance_8h.html" title="Generic multi&#45;phase series impedance element with symbolic or numeric Z values." alt="" coords="615,182,774,227"/>
+<area shape="poly" title=" " alt="" coords="2278,114,1961,119,1529,128,1100,146,922,159,787,176,769,180,767,175,786,171,921,154,1099,140,1529,122,1960,114,2284,113"/>
+<area shape="rect" href="Resistor_8h.html" title="Resistor element for nodal admittance (MNA) stamping." alt="" coords="798,182,956,227"/>
+<area shape="poly" title=" " alt="" coords="2278,114,1994,121,1615,131,1241,148,1087,161,970,176,952,180,950,175,969,171,1086,156,1241,143,1615,125,1994,116,2283,114"/>
+<area shape="rect" href="Capacitor_8h.html" title="Capacitor element with frequency&#45;domain admittance Y = sC." alt="" coords="981,182,1139,227"/>
+<area shape="poly" title=" " alt="" coords="2279,115,2029,123,1703,134,1384,151,1252,163,1152,176,1135,180,1133,175,1151,171,1252,157,1384,146,1703,129,2028,118,2284,114"/>
+<area shape="rect" href="Inductor_8h.html" title="Inductor element with frequency&#45;domain admittance Y = 1/(sL)." alt="" coords="1163,182,1322,227"/>
+<area shape="poly" title=" " alt="" coords="2279,117,1794,138,1531,155,1423,165,1340,176,1321,180,1319,175,1339,171,1422,160,1531,150,1793,133,2284,115"/>
+<area shape="rect" href="Load__base_8h.html" title="Base class for load elements connected to network buses." alt="" coords="1638,283,1791,328"/>
+<area shape="poly" title=" " alt="" coords="2278,117,2167,125,2040,136,1925,152,1879,163,1845,176,1826,189,1815,202,1788,237,1750,275,1747,270,1784,234,1810,199,1823,185,1843,171,1878,158,1924,147,2040,130,2166,120,2284,116"/>
+<area shape="rect" href="Load_8h.html" title="Series R&#45;L&#45;C load model for AC and DC networks." alt="" coords="1396,191,1561,218"/>
+<area shape="poly" title=" " alt="" coords="2279,114,2141,120,1964,129,1769,147,1574,176,1529,188,1528,183,1573,171,1768,142,1964,124,2141,114,2284,113"/>
+<area shape="rect" href="Load__PQ_8h.html" title="Constant active and reactive power (PQ) load model." alt="" coords="1585,191,1774,218"/>
+<area shape="poly" title=" " alt="" coords="2279,119,2057,140,1925,156,1794,176,1739,189,1737,184,1793,171,1924,151,2057,135,2284,118"/>
+<area shape="rect" href="Switch_8h.html" title="Multi&#45;phase switch element for open/closed branch control." alt="" coords="3070,384,3258,412"/>
+<area shape="poly" title=" " alt="" coords="2278,119,2043,141,1941,157,1907,166,1890,176,1880,190,1877,204,1880,219,1890,234,1911,249,1948,265,2060,293,2212,317,2388,338,2758,370,3057,391,3052,392,2758,376,2388,344,2211,322,2059,298,1946,270,1909,254,1886,237,1875,221,1872,204,1875,188,1886,172,1905,161,1940,151,2042,136,2284,118"/>
+<area shape="rect" href="Transformer__base_8h.html" title="Base class for transformer models with winding R&#45;L parameters." alt="" coords="3438,376,3602,421"/>
+<area shape="poly" title=" " alt="" coords="2481,112,2761,118,3108,129,3410,146,3510,158,3540,164,3556,172,3571,193,3579,217,3581,243,3578,269,3563,321,3542,365,3539,360,3558,319,3573,268,3576,243,3574,218,3566,196,3553,176,3539,169,3509,163,3410,151,3108,134,2760,123,2481,117"/>
+<area shape="rect" href="Transformer__real_8h.html" title="Real transformer model with turns ratio and phase shift." alt="" coords="2396,283,2561,328"/>
+<area shape="poly" title=" " alt="" coords="2481,118,2540,125,2598,136,2647,151,2665,161,2678,172,2688,188,2691,204,2687,220,2678,237,2657,259,2633,276,2605,288,2576,297,2575,292,2603,283,2630,271,2654,255,2674,234,2682,218,2686,204,2683,190,2674,175,2662,165,2645,156,2597,141,2540,130,2481,123"/>
+<area shape="rect" href="Transformer__classic_8h.html" title="Classic two&#45;winding transformer with mutual inductance." alt="" coords="3257,283,3423,328"/>
+<area shape="poly" title=" " alt="" coords="2481,112,2755,118,3094,129,3389,147,3485,158,3515,164,3531,172,3542,188,3545,204,3541,220,3531,237,3513,257,3490,274,3439,295,3437,289,3487,269,3509,253,3527,234,3536,218,3539,203,3537,190,3527,176,3514,169,3485,163,3388,152,3094,135,2755,123,2482,117"/>
+<area shape="rect" href="Transformer__Delta__Delta_8h.html" title="Delta&#45;delta (Δ&#45;Δ) classic transformer topology." alt="" coords="2740,182,2939,227"/>
+<area shape="poly" title=" " alt="" coords="2464,124,2722,171,2744,178,2738,178,2721,176,2464,129"/>
+<area shape="rect" href="Transformer__Delta__Delta__real_8h.html" title="Delta&#45;delta (Δ&#45;Δ) real transformer topology." alt="" coords="1899,174,2087,235"/>
+<area shape="poly" title=" " alt="" coords="2311,127,2103,175,2102,170,2317,126"/>
+<area shape="rect" href="Transformer__Y__Delta_8h.html" title="Wye&#45;delta (Y&#45;Δ) classic transformer topology." alt="" coords="2963,182,3135,227"/>
+<area shape="poly" title=" " alt="" coords="2481,115,2698,133,2826,149,2952,171,2972,178,2967,178,2951,176,2825,155,2698,139,2481,121"/>
+<area shape="rect" href="Transformer__Y__Delta__real_8h.html" title="Wye&#45;delta (Y&#45;Δ) real transformer topology." alt="" coords="2111,174,2275,235"/>
+<area shape="poly" title=" " alt="" coords="2356,125,2270,169,2269,164,2351,127"/>
+<area shape="rect" href="Transformer__Delta__Y_8h.html" title="Delta&#45;wye (Δ&#45;Y) classic transformer topology." alt="" coords="3159,182,3328,227"/>
+<area shape="poly" title=" " alt="" coords="2481,111,2615,116,2781,125,2965,143,3148,171,3168,178,3163,178,3147,176,2964,148,2781,131,2614,121,2482,117"/>
+<area shape="rect" href="Transformer__Delta__Y__real_8h.html" title="Delta&#45;wye (Δ&#45;Y) real transformer topology." alt="" coords="2299,174,2463,235"/>
+<area shape="poly" title=" " alt="" coords="2383,124,2383,160,2379,156,2379,128"/>
+<area shape="rect" href="Transformer__Y__Y_8h.html" title="Wye&#45;wye (Y&#45;Y) classic transformer topology." alt="" coords="3352,182,3517,227"/>
+<area shape="poly" title=" " alt="" coords="2481,114,2929,134,3167,150,3340,171,3360,178,3355,177,3339,176,3167,156,2929,139,2482,119"/>
+<area shape="rect" href="Transformer__Y__Y__real_8h.html" title="Wye&#45;wye (Y&#45;Y) real transformer topology." alt="" coords="2487,182,2664,227"/>
+<area shape="poly" title=" " alt="" coords="2410,124,2518,175,2513,175,2409,129"/>
+<area shape="rect" href="AC__source_8h.html" title="Ideal AC voltage source with series internal impedance." alt="" coords="4082,182,4235,227"/>
+<area shape="poly" title=" " alt="" coords="2481,110,2819,112,3278,120,3515,127,3737,138,3927,152,4071,171,4090,177,4084,177,4070,176,3926,158,3736,143,3515,133,3278,125,2819,117,2481,116"/>
+<area shape="rect" href="Generator_8h.html" title="Synchronous generator: PSCAD&#45;style dq machine with exciter and governor." alt="" coords="693,544,914,572"/>
+<area shape="poly" title=" " alt="" coords="2278,114,1832,118,1221,126,924,133,669,144,485,158,427,167,398,176,370,202,354,230,349,263,348,304,348,399,350,412,357,424,382,447,420,468,469,487,582,518,695,541,690,542,581,523,467,492,418,473,379,452,352,428,345,414,342,400,342,304,343,262,349,228,365,199,396,171,426,161,484,153,669,139,924,128,1221,121,1832,113,2284,113"/>
+<area shape="rect" href="RES__base_8h.html" title="Base class for renewable energy source (RES) plant models." alt="" coords="267,628,458,656"/>
+<area shape="poly" title=" " alt="" coords="2278,114,1784,121,1092,132,462,150,248,162,181,169,146,176,92,198,48,222,32,236,20,254,12,276,9,304,9,484,11,532,18,551,34,570,69,590,123,606,254,628,250,632,122,611,67,595,30,574,13,554,5,533,4,484,4,304,7,275,15,252,28,233,45,217,89,193,144,171,181,164,248,157,462,145,1092,127,1783,116,2284,113"/>
+<area shape="rect" href="DC__source_8h.html" title="Ideal DC voltage source with optional series impedance." alt="" coords="4259,182,4412,227"/>
+<area shape="poly" title=" " alt="" coords="2481,110,2850,110,3361,117,3626,125,3873,136,4086,151,4247,171,4267,178,4261,177,4246,176,4085,156,3873,141,3625,130,3361,123,2850,116,2481,115"/>
+<area shape="rect" href="Transmissionline_8h.html" title="Lumped&#45;parameter transmission line model with distributed R, L, G, C." alt="" coords="3671,283,3851,328"/>
+<area shape="poly" title=" " alt="" coords="2481,111,2820,114,3256,124,3464,131,3641,141,3768,155,3807,162,3827,172,3837,187,3839,203,3828,236,3817,256,3801,275,3799,270,3812,254,3823,234,3833,202,3832,189,3823,176,3805,168,3767,160,3640,147,3464,137,3256,129,2819,120,2481,116"/>
+<area shape="rect" href="Pi__line_8h.html" title="Nominal pi model of a line: series R + sL, half of the shunt G + sC at each end." alt="" coords="3642,182,3813,227"/>
+<area shape="poly" title=" " alt="" coords="2481,112,3066,130,3389,147,3523,158,3624,171,3648,178,3643,178,3623,176,3522,164,3388,153,3066,136,2481,118"/>
+<area shape="rect" href="overhead__line_8h.html" title="Overhead transmission line with conductor bundle and ground&#45;wire geometry." alt="" coords="3887,182,4059,227"/>
+<area shape="poly" title=" " alt="" coords="2481,112,2782,116,3183,126,3580,144,3745,156,3870,171,3894,178,3889,178,3869,176,3744,162,3579,149,3183,132,2782,122,2481,117"/>
+<area shape="rect" href="Cable_8h.html" title="Underground or aerial multi&#45;conductor cable with layered geometry." alt="" coords="4123,376,4295,421"/>
+<area shape="poly" title=" " alt="" coords="2481,112,2951,118,3592,130,4163,148,4347,159,4401,165,4425,172,4443,200,4443,228,4430,256,4407,283,4376,309,4342,332,4272,371,4270,366,4339,328,4373,305,4403,280,4426,253,4438,227,4438,201,4422,176,4400,170,4347,164,4163,153,3592,135,2951,123,2481,117"/>
+<area shape="rect" href="Converter_8h.html" title="Base class for power electronic converters with state&#45;space models." alt="" coords="4538,283,4688,328"/>
+<area shape="poly" title=" " alt="" coords="2481,111,2960,114,3620,123,3943,131,4221,141,4423,155,4487,162,4521,171,4539,187,4559,211,4596,271,4591,269,4554,214,4535,190,4519,176,4486,168,4423,160,4221,147,3943,137,3620,129,2960,120,2481,116"/>
+<area shape="rect" href="MMC_8h.html" title="Modular Multilevel Converter (MMC) state&#45;space and MNA model." alt="" coords="4763,182,4914,227"/>
+<area shape="poly" title=" " alt="" coords="2481,111,2982,117,3690,128,4360,145,4606,157,4751,171,4771,178,4765,177,4750,176,4605,163,4360,151,3690,133,2982,122,2482,117"/>
+<area shape="rect" href="TwoLC_8h.html" title="Two&#45;level converter (2LC) state&#45;space model." alt="" coords="4589,182,4739,227"/>
+<area shape="poly" title=" " alt="" coords="2481,112,3599,130,4213,148,4438,159,4571,171,4592,178,4587,178,4570,176,4438,164,4213,153,3599,135,2482,117"/>
+<area shape="rect" href="WT4__plant_8h.html" title="Averaged PSCAD type&#45;4 plant." alt="" coords="44,544,241,572"/>
+<area shape="poly" title=" " alt="" coords="2278,114,1793,117,1119,124,789,132,506,142,300,157,236,166,204,176,173,202,155,229,147,262,145,304,145,400,145,529,140,528,140,400,140,304,142,262,150,227,169,198,201,171,235,161,300,152,506,137,789,126,1119,119,1793,112,2284,112"/>
+<area shape="rect" href="WT3__plant_8h.html" title="Averaged PSCAD type&#45;3 plant (knowledge&#45;base example, November 2018)." alt="" coords="264,544,461,572"/>
+<area shape="poly" title=" " alt="" coords="2278,114,1809,119,1160,128,843,136,570,146,372,160,310,167,278,176,240,201,215,227,200,260,196,304,196,399,199,423,208,445,221,465,237,483,277,513,318,537,313,538,274,517,234,487,217,468,203,447,194,425,190,400,190,304,195,259,210,224,237,197,276,171,309,162,372,154,570,141,843,130,1160,123,1809,114,2284,113"/>
+<area shape="rect" href="PV__plant_8h.html" title=" " alt="" coords="485,544,669,572"/>
+<area shape="poly" title=" " alt="" coords="2278,113,1821,116,1192,122,886,130,624,141,434,156,376,165,347,176,308,211,275,249,251,288,236,328,230,369,234,410,250,452,278,494,301,506,347,518,472,541,467,543,346,523,299,511,274,498,245,455,229,412,224,369,230,327,246,285,271,246,304,208,344,171,374,160,433,151,623,135,885,124,1192,117,1821,110,2284,112"/>
+<area shape="rect" href="State__Space__Model_8h.html" title="State&#45;space model assembly from network MNA formulation." alt="" coords="539,376,751,421"/>
+<area shape="poly" title=" " alt="" coords="2278,115,1828,124,1215,136,670,154,494,164,444,170,423,176,413,189,407,201,407,228,420,254,444,280,475,305,510,328,583,369,578,369,507,333,472,310,440,284,416,257,402,229,402,200,408,186,420,171,443,165,494,159,670,148,1215,131,1828,118,2284,114"/>
+<area shape="poly" title=" " alt="" coords="3657,490,4130,547,4124,547,3657,495"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3978,584,3809,590,3418,595,2509,588,2042,585,1600,587,1210,598,1042,609,896,623,848,632,848,626,895,617,1041,603,1210,593,1600,582,2042,580,2509,583,3418,589,3809,585,3977,579,4124,569,4140,570"/>
+<area shape="poly" title=" " alt="" coords="4139,560,3474,566,2415,575,1374,594,989,607,853,614,763,623,728,630,727,624,762,617,852,609,989,601,1374,588,2415,570,3474,561,4145,560"/>
+<area shape="rect" title=" " alt="" coords="6800,628,6943,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,5628,584,6396,602,6659,610,6788,617,6815,625,6810,624,6787,623,6659,615,6395,607,5628,589,4273,563"/>
+<area shape="rect" title=" " alt="" coords="990,628,1148,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3990,583,3835,589,3476,594,2641,589,2212,586,1806,589,1448,600,1294,610,1160,623,1132,627,1132,622,1159,617,1293,604,1448,594,1806,584,2212,581,2641,584,3476,588,3835,584,3989,578,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="1172,628,1305,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3850,588,3510,592,2719,586,2313,583,1929,586,1590,598,1444,608,1318,623,1295,627,1295,622,1317,617,1443,603,1589,593,1929,581,2313,578,2719,580,3510,586,3850,583,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="1329,628,1463,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3865,587,3544,591,2798,586,2414,584,2052,587,1732,599,1594,609,1475,623,1453,627,1452,622,1474,617,1594,604,1732,594,2052,582,2414,579,2798,581,3544,586,3865,582,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="1487,628,1622,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3881,587,3579,591,2877,587,2517,586,2176,589,1875,600,1746,610,1634,623,1611,627,1611,622,1633,617,1745,605,1875,595,2176,584,2517,580,2877,582,3579,585,3881,581,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="1646,628,1831,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3777,597,3483,603,3224,598,2982,589,2741,581,2482,580,2189,592,2023,605,1843,623,1809,628,1809,622,1842,617,2023,599,2188,587,2482,575,2741,576,2982,584,3224,593,3483,597,3777,591,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="1855,628,2043,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3809,595,3542,601,3307,598,3088,590,2869,584,2635,584,2368,595,2055,623,2021,628,2021,622,2054,617,2368,590,2635,578,2869,578,3088,585,3307,592,3542,596,3809,590,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="2067,628,2204,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3938,585,3706,589,3169,590,2893,591,2632,595,2401,605,2216,623,2193,627,2192,622,2215,617,2401,600,2632,590,2893,586,3169,585,3706,584,3938,579,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="2228,628,2398,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3863,592,3642,598,3448,595,3266,589,3085,585,2891,586,2670,597,2411,623,2381,627,2380,622,2410,617,2670,592,2890,581,3085,580,3266,584,3448,590,3642,592,3863,587,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="2422,628,2588,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3892,591,3696,596,3522,594,3361,590,3200,586,3027,588,2831,599,2600,623,2571,627,2571,622,2599,617,2830,594,3027,583,3200,581,3361,584,3522,589,3695,591,3892,585,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="2612,628,2828,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3929,589,3763,596,3482,596,3346,595,3200,597,3035,606,2840,623,2800,628,2800,623,2840,617,3035,600,3200,592,3346,590,3482,591,3763,591,3929,584,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="2852,628,3033,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3960,588,3820,593,3583,594,3347,596,3208,605,3044,623,3013,628,3013,622,3043,617,3207,600,3346,591,3583,588,3820,588,3959,582,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="3056,620,3226,665"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3991,586,3878,591,3684,594,3490,599,3376,607,3242,622,3241,617,3375,602,3489,594,3684,589,3877,586,3991,581,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="3250,628,3403,656"/>
+<area shape="poly" title=" " alt="" coords="4145,570,4124,575,3924,590,3769,594,3613,600,3522,608,3415,623,3390,627,3389,622,3414,617,3521,603,3613,595,3768,588,3924,584,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="3426,628,3565,656"/>
+<area shape="poly" title=" " alt="" coords="4145,569,4124,575,3970,588,3850,594,3730,602,3578,623,3556,627,3555,622,3577,617,3730,596,3850,589,3970,583,4124,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="3589,628,3749,656"/>
+<area shape="poly" title=" " alt="" coords="4145,569,4124,575,3942,596,3863,606,3762,623,3737,627,3737,622,3761,617,3862,601,3942,591,4123,569,4140,570"/>
+<area shape="rect" title=" " alt="" coords="3773,620,3928,665"/>
+<area shape="poly" title=" " alt="" coords="4152,572,3943,622,3942,617,4147,573"/>
+<area shape="rect" title=" " alt="" coords="3952,620,4106,665"/>
+<area shape="poly" title=" " alt="" coords="4182,572,4091,616,4090,610,4176,573"/>
+<area shape="rect" title=" " alt="" coords="4131,620,4285,665"/>
+<area shape="poly" title=" " alt="" coords="4210,571,4210,606,4206,602,4206,574"/>
+<area shape="rect" title=" " alt="" coords="4309,628,4546,656"/>
+<area shape="poly" title=" " alt="" coords="4244,570,4381,623,4376,622,4243,575"/>
+<area shape="rect" title=" " alt="" coords="4571,620,4775,665"/>
+<area shape="poly" title=" " alt="" coords="4273,568,4558,620,4553,619,4273,573"/>
+<area shape="rect" title=" " alt="" coords="4800,620,4970,665"/>
+<area shape="poly" title=" " alt="" coords="4273,561,4496,581,4638,597,4787,620,4782,619,4638,602,4496,586,4273,567"/>
+<area shape="rect" title=" " alt="" coords="4995,628,5154,656"/>
+<area shape="poly" title=" " alt="" coords="4274,559,4581,575,4781,592,4983,617,5011,625,5006,625,4982,623,4780,597,4580,580,4273,564"/>
+<area shape="rect" title=" " alt="" coords="5178,628,5349,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,4432,562,4653,571,4908,589,5167,617,5198,625,5192,625,5166,623,4908,594,4653,576,4431,567,4273,563"/>
+<area shape="rect" title=" " alt="" coords="5374,628,5476,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,4503,563,4818,574,5132,592,5263,604,5362,617,5379,624,5373,623,5361,623,5262,609,5132,597,4817,580,4503,569,4273,563"/>
+<area shape="rect" title=" " alt="" coords="5500,628,5606,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,4525,562,4877,573,5230,590,5377,603,5488,617,5506,624,5501,623,5487,623,5377,608,5230,596,4877,578,4525,568,4273,563"/>
+<area shape="rect" title=" " alt="" coords="5630,620,5818,665"/>
+<area shape="poly" title=" " alt="" coords="4273,558,4924,578,5316,595,5483,605,5617,620,5611,620,5483,611,5315,600,4924,583,4273,564"/>
+<area shape="rect" title=" " alt="" coords="5842,620,6054,665"/>
+<area shape="poly" title=" " alt="" coords="4274,558,5022,577,5479,594,5674,605,5829,620,5823,620,5674,610,5479,600,5022,582,4274,563"/>
+<area shape="rect" title=" " alt="" coords="6078,628,6314,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,5143,576,5675,594,5898,605,6067,617,6113,626,6108,625,6066,623,5898,610,5675,599,5143,582,4273,563"/>
+<area shape="rect" title=" " alt="" coords="6338,628,6405,656"/>
+<area shape="poly" title=" " alt="" coords="4274,558,5392,581,6011,599,6223,608,6327,617,6337,623,6332,622,6326,623,6223,613,6011,604,5392,586,4273,563"/>
+<area shape="rect" title=" " alt="" coords="6429,628,6509,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,5438,582,6087,599,6309,609,6418,617,6431,623,6425,622,6417,623,6309,614,6087,605,5438,587,4273,563"/>
+<area shape="rect" title=" " alt="" coords="6533,628,6605,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,5515,586,6198,604,6522,617,6533,623,6528,622,6521,623,6198,609,5515,591,4273,564"/>
+<area shape="rect" title=" " alt="" coords="509,628,586,656"/>
+<area shape="poly" title=" " alt="" coords="4140,560,3453,566,2355,577,1274,595,874,607,639,623,602,629,601,624,638,617,874,602,1274,590,2355,571,3453,561,4145,560"/>
+<area shape="rect" title=" " alt="" coords="6968,628,7053,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,5743,585,6566,603,6838,611,6956,617,6971,623,6965,623,6955,623,6838,617,6566,609,5743,591,4273,563"/>
+<area shape="rect" title=" " alt="" coords="6630,628,6684,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,5565,585,6280,603,6515,611,6618,617,6625,622,6620,621,6617,623,6515,616,6280,608,5565,590,4273,563"/>
+<area shape="rect" title=" " alt="" coords="6709,628,6776,656"/>
+<area shape="poly" title=" " alt="" coords="4273,558,5607,585,6346,603,6590,611,6696,617,6707,623,6702,622,6695,623,6590,616,6346,609,5607,591,4273,563"/>
+<area shape="poly" title=" " alt="" coords="1139,313,1616,362,1938,392,2267,418,2621,440,2970,456,3492,478,3487,479,2970,462,2621,445,2266,423,1938,397,1616,368,1139,319"/>
+<area shape="poly" title=" " alt="" coords="574,225,604,233,700,253,796,269,968,294,962,295,795,274,699,258,603,238,575,230"/>
+<area shape="poly" title=" " alt="" coords="760,225,787,233,968,282,963,283,786,238,760,230"/>
+<area shape="poly" title=" " alt="" coords="917,225,1009,275,1004,276,917,230"/>
+<area shape="poly" title=" " alt="" coords="1061,225,1062,269,1058,266,1058,229"/>
+<area shape="poly" title=" " alt="" coords="1205,226,1114,278,1112,273,1200,229"/>
+<area shape="poly" title=" " alt="" coords="1791,318,1844,325,2329,379,2805,422,3211,454,3492,475,3487,475,3211,459,2804,428,2329,384,1843,331,1791,323"/>
+<area shape="poly" title=" " alt="" coords="1510,216,1652,277,1646,277,1510,222"/>
+<area shape="poly" title=" " alt="" coords="1686,216,1704,270,1699,267,1683,221"/>
+<area shape="poly" title=" " alt="" coords="3231,410,3502,465,3497,465,3231,415"/>
+<area shape="poly" title=" " alt="" coords="3537,419,3565,457,3560,455,3535,423"/>
+<area shape="poly" title=" " alt="" coords="2561,311,3425,388,3420,389,2561,317"/>
+<area shape="poly" title=" " alt="" coords="3383,326,3466,369,3461,368,3382,331"/>
+<area shape="poly" title=" " alt="" coords="2918,225,2951,233,3104,263,3244,289,3239,289,3103,268,2950,238,2917,230"/>
+<area shape="poly" title=" " alt="" coords="2087,230,2099,233,2247,263,2383,289,2378,289,2246,268,2098,238,2087,235"/>
+<area shape="poly" title=" " alt="" coords="3113,225,3265,278,3259,278,3113,230"/>
+<area shape="poly" title=" " alt="" coords="2276,232,2404,278,2399,278,2275,237"/>
+<area shape="poly" title=" " alt="" coords="3266,225,3311,273,3306,271,3264,230"/>
+<area shape="poly" title=" " alt="" coords="2412,233,2449,273,2444,271,2410,238"/>
+<area shape="poly" title=" " alt="" coords="3416,226,3372,275,3369,270,3412,228"/>
+<area shape="poly" title=" " alt="" coords="2557,226,2511,275,2509,270,2552,228"/>
+<area shape="poly" title=" " alt="" coords="806,571,806,615,802,611,802,574"/>
+<area shape="poly" title=" " alt="" coords="787,572,714,622,712,617,782,573"/>
+<area shape="poly" title=" " alt="" coords="736,572,449,628,448,622,730,573"/>
+<area shape="poly" title=" " alt="" coords="3742,327,3606,460,3604,455,3737,329"/>
+<area shape="poly" title=" " alt="" coords="3736,225,3751,270,3747,267,3734,229"/>
+<area shape="poly" title=" " alt="" coords="3960,226,3920,278,3865,330,3805,373,3740,410,3628,465,3627,460,3738,406,3802,368,3862,326,3916,274,3955,229"/>
+<area shape="poly" title=" " alt="" coords="3929,227,3822,279,3821,274,3924,228"/>
+<area shape="poly" title=" " alt="" coords="4126,411,3673,472,3672,467,4120,411"/>
+<area shape="poly" title=" " alt="" coords="4822,226,4771,280,4737,307,4701,330,4558,400,4432,445,4317,471,4205,484,4091,488,3968,489,3830,491,3669,499,3247,525,2889,535,2573,536,2280,534,1986,536,1672,547,1316,574,1115,595,896,623,849,632,848,627,895,617,1115,590,1315,568,1672,542,1986,530,2280,529,2573,531,2889,530,3247,519,3669,494,3829,485,3968,483,4091,483,4205,479,4316,466,4431,440,4556,395,4698,326,4734,303,4767,276,4818,228"/>
+<area shape="poly" title=" " alt="" coords="4904,225,4932,233,5238,303,5499,352,5731,387,5947,415,6163,445,6393,483,6653,538,6957,617,6968,623,6963,623,6955,623,6652,543,6392,488,6162,450,5946,420,5730,392,5498,357,5237,308,4931,238,4903,230"/>
+<area shape="poly" title=" " alt="" coords="4792,227,4677,279,4676,274,4786,228"/>
+<area shape="poly" title=" " alt="" coords="4655,226,4632,272,4629,267,4651,229"/>
+<area shape="poly" title=" " alt="" coords="240,568,252,569,385,581,489,588,592,597,724,617,762,628,757,628,723,623,592,602,488,593,385,586,252,575,241,573"/>
+<area shape="poly" title=" " alt="" coords="241,569,438,593,599,617,637,628,632,628,598,623,437,599,241,574"/>
+<area shape="poly" title=" " alt="" coords="223,570,340,591,470,617,497,626,491,626,469,623,339,596,223,575"/>
+<area shape="poly" title=" " alt="" coords="178,570,315,621,311,624,177,575"/>
+<area shape="poly" title=" " alt="" coords="455,570,583,590,724,617,762,629,757,628,723,623,582,596,455,575"/>
+<area shape="poly" title=" " alt="" coords="414,570,637,629,632,630,413,575"/>
+<area shape="poly" title=" " alt="" coords="393,570,507,622,502,622,392,575"/>
+<area shape="poly" title=" " alt="" coords="364,571,365,615,360,612,361,575"/>
+<area shape="poly" title=" " alt="" coords="614,570,763,625,757,625,613,575"/>
+<area shape="poly" title=" " alt="" coords="595,570,655,619,650,618,593,575"/>
+<area shape="poly" title=" " alt="" coords="575,571,559,616,556,612,570,574"/>
+<area shape="poly" title=" " alt="" coords="545,572,412,625,410,620,540,573"/>
+<area shape="poly" title=" " alt="" coords="751,400,3490,476,3489,481,751,405"/>
 </map>
 </div>
 </div><table class="memberdecls">
@@ -309,7 +320,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga88fcdce69f55f615df24cf2630f738a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Photovoltaic plant model demonstration.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Runnable example: Photovoltaic plant model demonstration. </p>
+<div class="textblock"><p>PV plant with the same constructor shape as <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a>. </p>
 </div></div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">

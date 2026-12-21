@@ -111,6 +111,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a612575995bf42c7ac3e18b04ee935f63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the parsed <span class="tt">simulation</span> configuration object.  <br /></td></tr>
 <tr class="memitem:aa67f1169884f0a04a1dd282f9f3561d9" id="r_aa67f1169884f0a04a1dd282f9f3561d9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa67f1169884f0a04a1dd282f9f3561d9">validateJSON</a> (const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;simJSON) const</td></tr>
 <tr class="memdesc:aa67f1169884f0a04a1dd282f9f3561d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validate required top-level <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> sections and unique IDs.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:adaa877f74da5cf5462cdbf9a97a4e547" id="r_adaa877f74da5cf5462cdbf9a97a4e547"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adaa877f74da5cf5462cdbf9a97a4e547">networkFrequencyHz</a> (const <a class="el" href="classNetwork.html">Network</a> &amp;network, const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;simCfg)</td></tr>
+<tr class="memdesc:adaa877f74da5cf5462cdbf9a97a4e547"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classNetwork.html" title="Root network model holding buses, elements, and AC/DC grid hierarchy.">Network</a> frequency [Hz]: <span class="tt">simulation.omega</span> when given, otherwise the rated frequency of the plants, machines and two-level converters when they all agree (a 60 Hz case), otherwise 50 Hz.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Orchestrates <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> validation, network assembly, and post-build computations. </p>
@@ -194,9 +199,9 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classNetwork.html#a7698cbd994aa80942a5107c4f582ef05">Network::addElement()</a>, <a class="el" href="classComponentBuilder.html#a312e4ccb1bfe1e9eccae18e5afa71edb">ComponentBuilder::buildFromJSON()</a>, <a class="el" href="classJsonParameterTable.html#ae5082b1022ec933df43c7c00d8781030">JsonParameterTable::mergeFromObject()</a>, and <a class="el" href="classJsonValidator.html#a07e3bd7674417ac5b450aaca046aa424">JsonValidator::validateRoot()</a>.</p>
+<p class="reference">References <a class="el" href="classNetwork.html#a7698cbd994aa80942a5107c4f582ef05">Network::addElement()</a>, <a class="el" href="classComponentBuilder.html#a312e4ccb1bfe1e9eccae18e5afa71edb">ComponentBuilder::buildFromJSON()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="namespacenamed__blocks.html#aa57ae98d55ca4abea2374e86f7ce99c0">named_blocks::groupVector()</a>, <a class="el" href="Constants_8h.html#ad6a07f7a3131aa3cb3856c7eaada28c5">kPi</a>, <a class="el" href="classJsonParameterTable.html#ae5082b1022ec933df43c7c00d8781030">JsonParameterTable::mergeFromObject()</a>, <a class="el" href="#adaa877f74da5cf5462cdbf9a97a4e547">networkFrequencyHz()</a>, and <a class="el" href="classJsonValidator.html#a07e3bd7674417ac5b450aaca046aa424">JsonValidator::validateRoot()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#ab13468cb61957fb6003f6733d5d8c19b">runJsonSimulation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#ab676cdbab58a059d16103ddb0e6d8074">printStateNames()</a>, and <a class="el" href="cli_8cpp.html#afd7edf776f0c7259835b72472dfac44c">runJsonSimulation()</a>.</p>
 
 </div>
 </div>
@@ -224,6 +229,43 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Return the parsed <span class="tt">simulation</span> configuration object. </p>
+
+</div>
+</div>
+<a id="adaa877f74da5cf5462cdbf9a97a4e547" name="adaa877f74da5cf5462cdbf9a97a4e547"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adaa877f74da5cf5462cdbf9a97a4e547">&#9670;&#160;</a></span>networkFrequencyHz()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double SimulationBuilder::networkFrequencyHz </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classNetwork.html">Network</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>network</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>simCfg</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="classNetwork.html" title="Root network model holding buses, elements, and AC/DC grid hierarchy.">Network</a> frequency [Hz]: <span class="tt">simulation.omega</span> when given, otherwise the rated frequency of the plants, machines and two-level converters when they all agree (a 60 Hz case), otherwise 50 Hz. </p>
+<p>buildFromJSON also takes the <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a> omega_0 into account (it sets <span class="tt">simulation.omega</span> of its configuration when the MMCs decide it) and reports devices that disagree.</p>
+<p>Used for the dq transformation of every element, the numeric impedances (L = X/omega_0) and the default frequency of a time-domain run. </p>
+
+<p class="reference">References <a class="el" href="classElement.html#ab251f8f4919f5cb7e4daa4d60ffd4c0b">Element::dqInjectionOmega()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="classElement.html#a050875738472fc3efae43f75ec2a6581">Element::hasDqInjection()</a>, and <a class="el" href="Constants_8h.html#ad6a07f7a3131aa3cb3856c7eaada28c5">kPi</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a67d8582dac04d2ac5199f732d6e8ed97">buildFromJSON()</a>.</p>
 
 </div>
 </div>
@@ -290,9 +332,9 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>Number of failed computation steps (0 if none or no computations section). </dd></dl>
 
-<p class="reference">References <a class="el" href="classComputationRunner.html#a5af6cd6157922e7665017839b51e56d8">ComputationRunner::runAll()</a>.</p>
+<p class="reference">References <a class="el" href="classComputationRunner.html#a5af6cd6157922e7665017839b51e56d8">ComputationRunner::runAll()</a>, and <a class="el" href="classComputationRunner.html#ae5589d49f028d2a33d6322d620be70dd">ComputationRunner::setRatedFrequencyConflict()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a04a35d4d6ef72d629cc38c898e1da6d4">runComputations()</a>, and <a class="el" href="cli_8cpp.html#ab13468cb61957fb6003f6733d5d8c19b">runJsonSimulation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a04a35d4d6ef72d629cc38c898e1da6d4">runComputations()</a>, and <a class="el" href="cli_8cpp.html#afd7edf776f0c7259835b72472dfac44c">runJsonSimulation()</a>.</p>
 
 </div>
 </div>

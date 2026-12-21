@@ -1,0 +1,26 @@
+var structSgExciterData =
+[
+    [ "E1", "structSgExciterData.html#a716a814bda2444d2cddbda0a77acecd5", null ],
+    [ "E2", "structSgExciterData.html#a5b555546c740beb08f689a295a6715c0", null ],
+    [ "Efd_max", "structSgExciterData.html#a9fddf23e85f535f457de436cf2f4b5ca", null ],
+    [ "Efd_min", "structSgExciterData.html#a22f38eec5bfd05662dcb6f0ca27a49e2", null ],
+    [ "KA", "structSgExciterData.html#ace39b3a6c41ec514c3a84c4d02bd4a62", null ],
+    [ "KC", "structSgExciterData.html#a6a05c88f6b31f1854ebfb0b1a643a909", null ],
+    [ "KD", "structSgExciterData.html#a192df0b4fa69bfdc1c49ddd2a99c656c", null ],
+    [ "KE", "structSgExciterData.html#a744d63ca44d28c2d581ab23c60bce5da", null ],
+    [ "KF", "structSgExciterData.html#ab983b60b93859c562795ebf072cda5c6", null ],
+    [ "SE1", "structSgExciterData.html#a9bb5f729ef2ed555db7622233a151835", null ],
+    [ "SE2", "structSgExciterData.html#a3ce7f7b47edd3fc8baa6850d95cf5c83", null ],
+    [ "TA", "structSgExciterData.html#a92e9525d64be3608a2b3267aee8c0d63", null ],
+    [ "TB", "structSgExciterData.html#ad9ff5020a34f6e7cbbb5485caac1675b", null ],
+    [ "TC", "structSgExciterData.html#a79a40a00b1056d3780e44ad535eacbff", null ],
+    [ "TE", "structSgExciterData.html#a72de40fe8f9010495558fb1c618e9216", null ],
+    [ "TF", "structSgExciterData.html#aecf55a86768298c7c71c8b28f698b264", null ],
+    [ "TR", "structSgExciterData.html#a64da9398999c13593ff60140c22db07d", null ],
+    [ "TS", "structSgExciterData.html#a6a78bf20bec6267e9d194cb79aec17f5", null ],
+    [ "type", "structSgExciterData.html#a6ead49e1bc9ea4683f7cb4e51faa6743", null ],
+    [ "VA_max", "structSgExciterData.html#ace2862b7440fdf768d81f820501f12f4", null ],
+    [ "VA_min", "structSgExciterData.html#af2a79d80176c357e2ad5b60092fd77b2", null ],
+    [ "VR_max", "structSgExciterData.html#a92fbb7f1c0a409cb5ae2ac340018cebc", null ],
+    [ "VR_min", "structSgExciterData.html#a5bbea10a18df41cec7957dafbf030ec2", null ]
+];

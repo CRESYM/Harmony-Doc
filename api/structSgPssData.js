@@ -1,0 +1,27 @@
+var structSgPssData =
+[
+    [ "Ks", "structSgPssData.html#af7962dd4825c5bfaf10c1b1396ee89dc", null ],
+    [ "Ks1", "structSgPssData.html#aba07ef316999506555d6e63ebe83d511", null ],
+    [ "Ks2", "structSgPssData.html#a83bfaf414a9bd6d97242dcdf7e6e6c34", null ],
+    [ "Ks3", "structSgPssData.html#a72aca328dd97b1aeda2ad858a2acb3f5", null ],
+    [ "M", "structSgPssData.html#a7c76a89a78412a5222cbab6402024da6", null ],
+    [ "N", "structSgPssData.html#a4595cf75379898bc3d7c772635b3f618", null ],
+    [ "T1", "structSgPssData.html#aad0574758ac0bb1d70f05475e2addbf6", null ],
+    [ "T10", "structSgPssData.html#aee72c24ff2e5fbb50591c47edb94fd08", null ],
+    [ "T11", "structSgPssData.html#a5f6db998c18afad159a55fc0448fc56f", null ],
+    [ "T2", "structSgPssData.html#a1accce5e303679616b0110dbeae43316", null ],
+    [ "T3", "structSgPssData.html#afffb08faca8984a1e000f7b28939aff7", null ],
+    [ "T4", "structSgPssData.html#a098170b23f4f67c9df5bb8dd0b7ad628", null ],
+    [ "T6", "structSgPssData.html#ae851f7740856e5d29a6c3742722e842c", null ],
+    [ "T7", "structSgPssData.html#a8fcbe36a0ba6cd6df3022232ece84535", null ],
+    [ "T8", "structSgPssData.html#a91364933fe5fdbbb3610520a19fc045f", null ],
+    [ "T9", "structSgPssData.html#ab23b33ab7cde24291e8065d35edf3259", null ],
+    [ "Tw", "structSgPssData.html#a998b264f7fafbcf1f5333a4e0233cb4c", null ],
+    [ "Tw1", "structSgPssData.html#adcb95a1c9f702d57331e32ef2516ca90", null ],
+    [ "Tw2", "structSgPssData.html#a04f042a4f877d53e32d57dad3aedfb6d", null ],
+    [ "Tw3", "structSgPssData.html#a9bfebc1f5589e51279cf9de39bb023ae", null ],
+    [ "Tw4", "structSgPssData.html#ae07775fd49d12feca68ad82157ec93c3", null ],
+    [ "type", "structSgPssData.html#aaa4258b6a8f1c62688ecbc9cd6674487", null ],
+    [ "Vs_max", "structSgPssData.html#a69d06f91b45bb7e653323fea140ded3d", null ],
+    [ "Vs_min", "structSgPssData.html#aea84b4cfe129c96b2133a12fce358cfa", null ]
+];

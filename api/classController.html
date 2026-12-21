@@ -105,7 +105,7 @@ Inheritance diagram for Controller:</div>
 <area shape="rect" title="Abstract controller with per&#45;channel reference values." alt="" coords="152,81,237,109"/>
 <area shape="rect" href="classProportionalController.html" title="Single&#45;gain proportional controller: output = K * (reference &#45; u) + c." alt="" coords="5,157,170,184"/>
 <area shape="poly" title=" " alt="" coords="165,117,108,159,105,154,160,118"/>
-<area shape="rect" href="classProportionalIntegralController.html" title="PI controller with optional damping and bandwidth metadata." alt="" coords="194,157,408,184"/>
+<area shape="rect" href="classProportionalIntegralController.html" title="PI controller: output per channel y = Kp e + Ki x + c, state derivative dx/dt = e,..." alt="" coords="194,157,408,184"/>
 <area shape="poly" title=" " alt="" coords="226,115,285,156,279,156,225,120"/>
 <area shape="rect" href="classControlBlock.html" title="Abstract base for filters, integrators, and controllers." alt="" coords="142,5,246,33"/>
 <area shape="poly" title=" " alt="" coords="196,47,197,82,192,79,193,51"/>
@@ -134,8 +134,8 @@ Collaboration diagram for Controller:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a116c5a4e9b5fdc3571cf92b09a3b2de7" id="r_a116c5a4e9b5fdc3571cf92b09a3b2de7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a116c5a4e9b5fdc3571cf92b09a3b2de7">Controller</a> (const std::string &amp;symbol, const vector&lt; double &gt; &amp;value, int number_signals, std::vector&lt; double &gt; refs={ 0 })</td></tr>
-<tr class="memdesc:a116c5a4e9b5fdc3571cf92b09a3b2de7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a controller with reference setpoints.  <br /></td></tr>
+<tr class="memitem:aa603cdeedd57427bf416ee058966f612" id="r_aa603cdeedd57427bf416ee058966f612"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa603cdeedd57427bf416ee058966f612">Controller</a> (const std::string &amp;symbol, const std::vector&lt; double &gt; &amp;value, int number_signals, std::vector&lt; double &gt; refs={ 0 })</td></tr>
+<tr class="memdesc:aa603cdeedd57427bf416ee058966f612"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a controller with reference setpoints.  <br /></td></tr>
 <tr class="memitem:ae738c8e9213f98eb6233795b0bbb642d" id="r_ae738c8e9213f98eb6233795b0bbb642d"><td class="memItemLeft" align="right" valign="top">virtual Eigen::VectorXd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae738c8e9213f98eb6233795b0bbb642d">define_equations</a> (const Eigen::VectorXd &amp;x, const Eigen::VectorXd &amp;u, const Eigen::VectorXd &amp;c)</td></tr>
 <tr class="memdesc:ae738c8e9213f98eb6233795b0bbb642d"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classController.html" title="Abstract controller with per-channel reference values.">Controller</a> dynamics for vector states and signals.  <br /></td></tr>
 <tr class="memitem:aafcd544b085a9eb93ba22bae54107abd" id="r_aafcd544b085a9eb93ba22bae54107abd"><td class="memItemLeft" align="right" valign="top">virtual Eigen::VectorXd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafcd544b085a9eb93ba22bae54107abd">define_equations</a> (const double x, const double u, const double c)</td></tr>
@@ -143,7 +143,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab948554e98201f461dbad6baa19a2c75" id="r_ab948554e98201f461dbad6baa19a2c75"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab948554e98201f461dbad6baa19a2c75">printValues</a> () override</td></tr>
 <tr class="memdesc:ab948554e98201f461dbad6baa19a2c75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print reference values to standard output.  <br /></td></tr>
 <tr class="memitem:aad4532e31505639b044a25105f04d46c" id="r_aad4532e31505639b044a25105f04d46c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad4532e31505639b044a25105f04d46c">setReference</a> (const std::vector&lt; double &gt; &amp;ref)</td></tr>
-<tr class="memdesc:aad4532e31505639b044a25105f04d46c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace all reference setpoints.  <br /></td></tr>
+<tr class="memdesc:aad4532e31505639b044a25105f04d46c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace the first ref.size() reference setpoints.  <br /></td></tr>
 <tr class="memitem:acd264b04bbb86973d470829f4f83dfd3" id="r_acd264b04bbb86973d470829f4f83dfd3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd264b04bbb86973d470829f4f83dfd3">setReference</a> (const double ref, int i)</td></tr>
 <tr class="memdesc:acd264b04bbb86973d470829f4f83dfd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set one reference channel.  <br /></td></tr>
 <tr class="memitem:a363a662fcb7f313b5cc32923bccffcb5" id="r_a363a662fcb7f313b5cc32923bccffcb5"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a363a662fcb7f313b5cc32923bccffcb5">getReference</a> () const</td></tr>
@@ -152,11 +152,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a03c4c927dc999684901e79f5e11cb73e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the controller symbol/name.  <br /></td></tr>
 <tr class="memitem:ab9b578fc2f0eb61e9215cf94a36fa66c" id="r_ab9b578fc2f0eb61e9215cf94a36fa66c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9b578fc2f0eb61e9215cf94a36fa66c">getNumberOfSignals</a> () const</td></tr>
 <tr class="memdesc:ab9b578fc2f0eb61e9215cf94a36fa66c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the number of control channels.  <br /></td></tr>
-<tr class="memitem:a42b365d901d9360333db7bfa12a7759a" id="r_a42b365d901d9360333db7bfa12a7759a"><td class="memItemLeft" align="right" valign="top">virtual vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42b365d901d9360333db7bfa12a7759a">getParameters</a> () const</td></tr>
-<tr class="memdesc:a42b365d901d9360333db7bfa12a7759a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return controller-specific parameters (implemented by subclasses).  <br /></td></tr>
-<tr class="memitem:a97bbe6274027259e636a6918ed8bfe34" id="r_a97bbe6274027259e636a6918ed8bfe34"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97bbe6274027259e636a6918ed8bfe34">setParameters</a> (const vector&lt; double &gt; &amp;params)</td></tr>
-<tr class="memdesc:a97bbe6274027259e636a6918ed8bfe34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set controller-specific parameters (implemented by subclasses).  <br /></td></tr>
+<tr class="memitem:a4455154c89228b94f13e4d437efa5269" id="r_a4455154c89228b94f13e4d437efa5269"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4455154c89228b94f13e4d437efa5269">getParameters</a> () const</td></tr>
+<tr class="memdesc:a4455154c89228b94f13e4d437efa5269"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return controller-specific parameters (implemented by subclasses).  <br /></td></tr>
+<tr class="memitem:aa397b13a2d82bb73e8aa1f1d8ad2e965" id="r_aa397b13a2d82bb73e8aa1f1d8ad2e965"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa397b13a2d82bb73e8aa1f1d8ad2e965">setParameters</a> (const std::vector&lt; double &gt; &amp;params)</td></tr>
+<tr class="memdesc:aa397b13a2d82bb73e8aa1f1d8ad2e965"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set controller-specific parameters (implemented by subclasses).  <br /></td></tr>
 <tr class="memitem:a8d16a7a97c266dc0d5aa5685c4dcdd89" id="r_a8d16a7a97c266dc0d5aa5685c4dcdd89"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d16a7a97c266dc0d5aa5685c4dcdd89">~Controller</a> ()=default</td></tr>
+<tr class="inherit_header pub_methods_classControlBlock"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classControlBlock')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classControlBlock.html">ControlBlock</a></td></tr>
+<tr class="memitem:add97cf658b4ad73abaa4b543bcb6a387 inherit pub_methods_classControlBlock" id="r_add97cf658b4ad73abaa4b543bcb6a387"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControlBlock.html#add97cf658b4ad73abaa4b543bcb6a387">ControlBlock</a> ()=default</td></tr>
+<tr class="memitem:a26ea50d582d3229abe3a8bec8b33b6df inherit pub_methods_classControlBlock" id="r_a26ea50d582d3229abe3a8bec8b33b6df"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControlBlock.html#a26ea50d582d3229abe3a8bec8b33b6df">~ControlBlock</a> ()=default</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -168,8 +171,8 @@ Protected Attributes</h2></td></tr>
 <div class="textblock"><p>Abstract controller with per-channel reference values. </p>
 <p>Subclasses implement <a class="el" href="#ae738c8e9213f98eb6233795b0bbb642d">define_equations</a> and store gain parameters. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a116c5a4e9b5fdc3571cf92b09a3b2de7" name="a116c5a4e9b5fdc3571cf92b09a3b2de7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a116c5a4e9b5fdc3571cf92b09a3b2de7">&#9670;&#160;</a></span>Controller()</h2>
+<a id="aa603cdeedd57427bf416ee058966f612" name="aa603cdeedd57427bf416ee058966f612"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa603cdeedd57427bf416ee058966f612">&#9670;&#160;</a></span>Controller()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -185,7 +188,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -215,6 +218,8 @@ Protected Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+<p class="reference">Referenced by <a class="el" href="classProportionalIntegralController.html#af3ad263cd8d171af175b303b790dddf8">ProportionalIntegralController::ProportionalIntegralController()</a>.</p>
 
 </div>
 </div>
@@ -396,8 +401,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a42b365d901d9360333db7bfa12a7759a" name="a42b365d901d9360333db7bfa12a7759a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a42b365d901d9360333db7bfa12a7759a">&#9670;&#160;</a></span>getParameters()</h2>
+<a id="a4455154c89228b94f13e4d437efa5269" name="a4455154c89228b94f13e4d437efa5269"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4455154c89228b94f13e4d437efa5269">&#9670;&#160;</a></span>getParameters()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -406,7 +411,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual vector&lt; double &gt; Controller::getParameters </td>
+          <td class="memname">virtual std::vector&lt; double &gt; Controller::getParameters </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -421,7 +426,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Return controller-specific parameters (implemented by subclasses). </p>
 
-<p>Reimplemented in <a class="el" href="classProportionalController.html#a87ec26a1709e60d609c188097b2227ce">ProportionalController</a>, and <a class="el" href="classProportionalIntegralController.html#ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6">ProportionalIntegralController</a>.</p>
+<p>Reimplemented in <a class="el" href="classProportionalController.html#a6fcd42d4027b38f349b8b2ec377751e7">ProportionalController</a>, and <a class="el" href="classProportionalIntegralController.html#aa08e7aaf526795f5a245b0bf7eb56830">ProportionalIntegralController</a>.</p>
 
 <p class="reference">References <a class="el" href="#a5e896755453c04a41c95673cfe9b1bb0">reference</a>.</p>
 
@@ -491,8 +496,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a97bbe6274027259e636a6918ed8bfe34" name="a97bbe6274027259e636a6918ed8bfe34"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97bbe6274027259e636a6918ed8bfe34">&#9670;&#160;</a></span>setParameters()</h2>
+<a id="aa397b13a2d82bb73e8aa1f1d8ad2e965" name="aa397b13a2d82bb73e8aa1f1d8ad2e965"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa397b13a2d82bb73e8aa1f1d8ad2e965">&#9670;&#160;</a></span>setParameters()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -503,7 +508,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">virtual void Controller::setParameters </td>
           <td>(</td>
-          <td class="paramtype">const vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span></td><td>)</td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -522,7 +527,7 @@ Protected Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p>Reimplemented in <a class="el" href="classProportionalController.html#a2720631b11f4806502b2f02cedf1f3b4">ProportionalController</a>, and <a class="el" href="classProportionalIntegralController.html#af82f565fa60c0cc747936fdeb19c27cb">ProportionalIntegralController</a>.</p>
+<p>Reimplemented in <a class="el" href="classProportionalController.html#a34653764535b58289220249e2343b998">ProportionalController</a>, and <a class="el" href="classProportionalIntegralController.html#a251601888a77e61cb713b589756f807e">ProportionalIntegralController</a>.</p>
 
 </div>
 </div>
@@ -562,7 +567,7 @@ Protected Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="#a5e896755453c04a41c95673cfe9b1bb0">reference</a>.</p>
+<p class="reference">References <a class="el" href="#aea71c80c9e4e34e01068ce554df0ff28">controller_symbol</a>, and <a class="el" href="#a5e896755453c04a41c95673cfe9b1bb0">reference</a>.</p>
 
 </div>
 </div>
@@ -589,15 +594,15 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Replace all reference setpoints. </p>
+<p>Replace the first ref.size() reference setpoints. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">ref</td><td>New reference vector. </td></tr>
+    <tr><td class="paramname">ref</td><td>New reference vector (at most one per channel). </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="#a5e896755453c04a41c95673cfe9b1bb0">reference</a>.</p>
+<p class="reference">References <a class="el" href="#aea71c80c9e4e34e01068ce554df0ff28">controller_symbol</a>, and <a class="el" href="#a5e896755453c04a41c95673cfe9b1bb0">reference</a>.</p>
 
 </div>
 </div>
@@ -644,7 +649,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a03c4c927dc999684901e79f5e11cb73e">getControllerSymbol()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a03c4c927dc999684901e79f5e11cb73e">getControllerSymbol()</a>, <a class="el" href="#acd264b04bbb86973d470829f4f83dfd3">setReference()</a>, and <a class="el" href="#aad4532e31505639b044a25105f04d46c">setReference()</a>.</p>
 
 </div>
 </div>
@@ -668,7 +673,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classProportionalController.html#aa77b49e6aa5522148a65c62b24f6d139">ProportionalController::define_equations()</a>, <a class="el" href="classProportionalController.html#a8abee911226f39cada6639f2aaf221a0">ProportionalController::define_equations()</a>, <a class="el" href="classProportionalIntegralController.html#a5d3f50ef07bf0f5cadd69efcde2f166c">ProportionalIntegralController::define_equations()</a>, <a class="el" href="classProportionalIntegralController.html#accd200c3b25a055e6a3f310dd9b789ee">ProportionalIntegralController::define_equations()</a>, <a class="el" href="#ab9b578fc2f0eb61e9215cf94a36fa66c">getNumberOfSignals()</a>, <a class="el" href="#a42b365d901d9360333db7bfa12a7759a">getParameters()</a>, <a class="el" href="#a363a662fcb7f313b5cc32923bccffcb5">getReference()</a>, <a class="el" href="#ab948554e98201f461dbad6baa19a2c75">printValues()</a>, <a class="el" href="classProportionalController.html#a64e9935d1f9917938f8b845536d4a6cb">ProportionalController::printValues()</a>, <a class="el" href="classProportionalIntegralController.html#a7334feb228fc7c5c88466334ecdfcbd7">ProportionalIntegralController::printValues()</a>, <a class="el" href="#acd264b04bbb86973d470829f4f83dfd3">setReference()</a>, and <a class="el" href="#aad4532e31505639b044a25105f04d46c">setReference()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classProportionalController.html#aa77b49e6aa5522148a65c62b24f6d139">ProportionalController::define_equations()</a>, <a class="el" href="classProportionalController.html#a8abee911226f39cada6639f2aaf221a0">ProportionalController::define_equations()</a>, <a class="el" href="classProportionalIntegralController.html#a5d3f50ef07bf0f5cadd69efcde2f166c">ProportionalIntegralController::define_equations()</a>, <a class="el" href="classProportionalIntegralController.html#accd200c3b25a055e6a3f310dd9b789ee">ProportionalIntegralController::define_equations()</a>, <a class="el" href="#ab9b578fc2f0eb61e9215cf94a36fa66c">getNumberOfSignals()</a>, <a class="el" href="#a4455154c89228b94f13e4d437efa5269">getParameters()</a>, <a class="el" href="#a363a662fcb7f313b5cc32923bccffcb5">getReference()</a>, <a class="el" href="#ab948554e98201f461dbad6baa19a2c75">printValues()</a>, <a class="el" href="classProportionalController.html#a64e9935d1f9917938f8b845536d4a6cb">ProportionalController::printValues()</a>, <a class="el" href="classProportionalIntegralController.html#a7334feb228fc7c5c88466334ecdfcbd7">ProportionalIntegralController::printValues()</a>, <a class="el" href="#acd264b04bbb86973d470829f4f83dfd3">setReference()</a>, <a class="el" href="#aad4532e31505639b044a25105f04d46c">setReference()</a>, and <a class="el" href="classProportionalIntegralController.html#a691ec3bb0fa7a5f107402fef8e65ac41">ProportionalIntegralController::step()</a>.</p>
 
 </div>
 </div>

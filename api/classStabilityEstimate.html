@@ -98,40 +98,89 @@ $(function(){initNavTree('classStabilityEstimate.html','','classStabilityEstimat
 
 <p><code>#include &lt;<a class="el" href="Stability__estimate_8h_source.html">Stability_estimate.h</a>&gt;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:PeriodicOperatingPoint" id="r_PeriodicOperatingPoint"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html">PeriodicOperatingPoint</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Periodic operating point of a converter or a plant with its grid (solvePeriodicOperatingPoint).  <a href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#details">More...</a><br /></td></tr>
+<tr class="memitem:CutPort" id="r_CutPort"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStabilityEstimate_1_1CutPort.html">CutPort</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One port of a (multi-location) cut: device id and "AC", "DC" or "ALL" (every port).  <a href="structStabilityEstimate_1_1CutPort.html#details">More...</a><br /></td></tr>
+<tr class="memitem:LociData" id="r_LociData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStabilityEstimate_1_1LociData.html">LociData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Characteristic (eigenvalue) loci of H(jw) on the frequency range of a study, the distance of every locus to -1, margins and the mode shape at the closest approach.  <a href="structStabilityEstimate_1_1LociData.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ModeEstimate" id="r_ModeEstimate"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStabilityEstimate_1_1ModeEstimate.html">ModeEstimate</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closed-loop mode near jw* from samples of an analytic function g(jw) on the imaginary axis (det(I + H)).  <a href="structStabilityEstimate_1_1ModeEstimate.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aca69a398376783972bd320fd859c119b" id="r_aca69a398376783972bd320fd859c119b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca69a398376783972bd320fd859c119b">StabilityEstimate</a> ()=default</td></tr>
 <tr class="memitem:a1a93c9b0f8cd1e80f3c98a1fcdd60737" id="r_a1a93c9b0f8cd1e80f3c98a1fcdd60737"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a93c9b0f8cd1e80f3c98a1fcdd60737">~StabilityEstimate</a> ()=default</td></tr>
 <tr class="memitem:a4c75db48e63f87261364cd361b7c8fad" id="r_a4c75db48e63f87261364cd361b7c8fad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c75db48e63f87261364cd361b7c8fad">add_areas</a> (<a class="el" href="classNetwork.html">Network</a> *net)</td></tr>
 <tr class="memdesc:a4c75db48e63f87261364cd361b7c8fad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Populate AC/DC area maps from the network hierarchy.  <br /></td></tr>
-<tr class="memitem:a6cfc55d365fe2bf2bcda2db063fa7157" id="r_a6cfc55d365fe2bf2bcda2db063fa7157"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cfc55d365fe2bf2bcda2db063fa7157">compute_equivalent_admittance_parameters_num</a> (<a class="el" href="classSubNetwork.html">SubNetwork</a> *subnet, double frequency)</td></tr>
+<tr class="memitem:a6cfc55d365fe2bf2bcda2db063fa7157" id="r_a6cfc55d365fe2bf2bcda2db063fa7157"><td class="memItemLeft" align="right" valign="top">Eigen::MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cfc55d365fe2bf2bcda2db063fa7157">compute_equivalent_admittance_parameters_num</a> (<a class="el" href="classSubNetwork.html">SubNetwork</a> *subnet, double frequency)</td></tr>
 <tr class="memdesc:a6cfc55d365fe2bf2bcda2db063fa7157"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multi-port admittance parameters of a passive subnetwork.  <br /></td></tr>
-<tr class="memitem:af7f7f66c56626776decc8fc2921c624e" id="r_af7f7f66c56626776decc8fc2921c624e"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7f7f66c56626776decc8fc2921c624e">compute_equivalent_admittance_parameters_num</a> (<a class="el" href="classSubNetwork.html">SubNetwork</a> *subnet, double frequency, bool park_per_component)</td></tr>
+<tr class="memitem:af7f7f66c56626776decc8fc2921c624e" id="r_af7f7f66c56626776decc8fc2921c624e"><td class="memItemLeft" align="right" valign="top">Eigen::MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7f7f66c56626776decc8fc2921c624e">compute_equivalent_admittance_parameters_num</a> (<a class="el" href="classSubNetwork.html">SubNetwork</a> *subnet, double frequency, bool park_per_component)</td></tr>
 <tr class="memdesc:af7f7f66c56626776decc8fc2921c624e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as the two-argument overload, with an explicit Park mode.  <br /></td></tr>
-<tr class="memitem:a585f1f58ecd0a756e872a7f721ea88f9" id="r_a585f1f58ecd0a756e872a7f721ea88f9"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a585f1f58ecd0a756e872a7f721ea88f9">compute_equivalent_admittance_parameters_num</a> (<a class="el" href="classSubNetwork.html">SubNetwork</a> *subnet, double frequency, bool park_per_component, bool yeff)</td></tr>
+<tr class="memitem:a585f1f58ecd0a756e872a7f721ea88f9" id="r_a585f1f58ecd0a756e872a7f721ea88f9"><td class="memItemLeft" align="right" valign="top">Eigen::MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a585f1f58ecd0a756e872a7f721ea88f9">compute_equivalent_admittance_parameters_num</a> (<a class="el" href="classSubNetwork.html">SubNetwork</a> *subnet, double frequency, bool park_per_component, bool yeff)</td></tr>
 <tr class="memdesc:a585f1f58ecd0a756e872a7f721ea88f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as the three-argument overload, with an explicit Yeff flag.  <br /></td></tr>
 <tr class="memitem:ad645616274282be065b6cc94a62d3932" id="r_ad645616274282be065b6cc94a62d3932"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad645616274282be065b6cc94a62d3932">setParkPerComponent</a> (bool flag)</td></tr>
 <tr class="memdesc:ad645616274282be065b6cc94a62d3932"><td class="mdescLeft">&#160;</td><td class="mdescRight">Park A0 per AC element (true, default) or once per AC block (false).  <br /></td></tr>
 <tr class="memitem:a8161be95b1d46d575a625263a27c686f" id="r_a8161be95b1d46d575a625263a27c686f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8161be95b1d46d575a625263a27c686f">getParkPerComponent</a> () const</td></tr>
 <tr class="memitem:a17408fa82a981bcad9fa69cedddebd9f" id="r_a17408fa82a981bcad9fa69cedddebd9f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17408fa82a981bcad9fa69cedddebd9f">setYeff</a> (bool flag)</td></tr>
 <tr class="memdesc:a17408fa82a981bcad9fa69cedddebd9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use Yeff (paper eq.  <br /></td></tr>
+<tr class="memitem:a4575ddc50f9fb7af0b28c06d3328a7b0" id="r_a4575ddc50f9fb7af0b28c06d3328a7b0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4575ddc50f9fb7af0b28c06d3328a7b0">setOpenLoopRhp</a> (int count, std::vector&lt; std::string &gt; details={})</td></tr>
+<tr class="memdesc:a4575ddc50f9fb7af0b28c06d3328a7b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open-loop right-half-plane pole count for the exact generalized Nyquist count: number of eigenvalues with Re &gt; 0 over all devices (each driven by ideal terminal voltages).  <br /></td></tr>
+<tr class="memitem:af33d414d93fcd79fd01f1530ea8a79c8" id="r_af33d414d93fcd79fd01f1530ea8a79c8"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::string &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af33d414d93fcd79fd01f1530ea8a79c8">cutDevices</a> () const</td></tr>
+<tr class="memdesc:af33d414d93fcd79fd01f1530ea8a79c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Devices whose stamps the last general cut assembled (the connected components of the cut), sorted.  <br /></td></tr>
+<tr class="memitem:a3ef80de1b1dc27b9829a65b3b30f1ce5" id="r_a3ef80de1b1dc27b9829a65b3b30f1ce5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ef80de1b1dc27b9829a65b3b30f1ce5">setOperatingPointInfo</a> (const std::string &amp;source, int vscControl=-1, const std::string &amp;note=&quot;&quot;, bool failed=false)</td></tr>
+<tr class="memdesc:a3ef80de1b1dc27b9829a65b3b30f1ce5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Operating point of the study, written to &lt;stem&gt;_nyquist.json ("operating_point") and printed.  <br /></td></tr>
 <tr class="memitem:accefd82c9ffdc26879a7f321e0a6c443" id="r_accefd82c9ffdc26879a7f321e0a6c443"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#accefd82c9ffdc26879a7f321e0a6c443">getYeff</a> () const</td></tr>
-<tr class="memitem:a5686b77c81757b0ea385c552ab14fd46" id="r_a5686b77c81757b0ea385c552ab14fd46"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5686b77c81757b0ea385c552ab14fd46">compute_transfer_function</a> (string converter_name, string location, double frequency)</td></tr>
-<tr class="memdesc:a5686b77c81757b0ea385c552ab14fd46"><td class="mdescLeft">&#160;</td><td class="mdescRight">MIMO transfer function at a single frequency.  <br /></td></tr>
-<tr class="memitem:a26f8089f081757513ec380d51b855527" id="r_a26f8089f081757513ec380d51b855527"><td class="memItemLeft" align="right" valign="top">MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26f8089f081757513ec380d51b855527">compute_driving_point_impedance</a> (string converter_name, string location, double frequency)</td></tr>
-<tr class="memdesc:a26f8089f081757513ec380d51b855527"><td class="mdescLeft">&#160;</td><td class="mdescRight">Driving-point impedance at the converter cut: Zin = (Yn + Yeq)^{-1}.  <br /></td></tr>
-<tr class="memitem:ad48b44cef2bf2d2d116541c102fd9945" id="r_ad48b44cef2bf2d2d116541c102fd9945"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad48b44cef2bf2d2d116541c102fd9945">writeFileTF</a> (string converter_name, string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
-<tr class="memdesc:ad48b44cef2bf2d2d116541c102fd9945"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write transfer function data to a CSV file over a frequency sweep.  <br /></td></tr>
-<tr class="memitem:a9f29bd25929b8c89fca9423b724ec596" id="r_a9f29bd25929b8c89fca9423b724ec596"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f29bd25929b8c89fca9423b724ec596">writeFileZin</a> (string converter_name, string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
-<tr class="memdesc:a9f29bd25929b8c89fca9423b724ec596"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write driving-point Zin to .  <br /></td></tr>
-<tr class="memitem:a4ceaa7e2e94fd6852b9d182c68c9b604" id="r_a4ceaa7e2e94fd6852b9d182c68c9b604"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ceaa7e2e94fd6852b9d182c68c9b604">bodeplotTF</a> (string converter_name, string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
-<tr class="memdesc:a4ceaa7e2e94fd6852b9d182c68c9b604"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bode plot of the transfer function over a frequency sweep.  <br /></td></tr>
-<tr class="memitem:a50ef603d61ec6564705f4b16f7a5e8e7" id="r_a50ef603d61ec6564705f4b16f7a5e8e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50ef603d61ec6564705f4b16f7a5e8e7">nyquistplotTF</a> (string converter_name, string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
-<tr class="memdesc:a50ef603d61ec6564705f4b16f7a5e8e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nyquist plot of the transfer function over a frequency sweep.  <br /></td></tr>
+<tr class="memitem:a1f1108b5f89fdf01017e042db435c0fa" id="r_a1f1108b5f89fdf01017e042db435c0fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f1108b5f89fdf01017e042db435c0fa">setYeffZeroSequenceOpen</a> (bool flag)</td></tr>
+<tr class="memdesc:a1f1108b5f89fdf01017e042db435c0fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Yeff with the zero sequence open at the ports (true, default: no zero-sequence current, as at a converter; exact against current-injection scans) or grounded (false: zero-sequence voltage held at zero).  <br /></td></tr>
+<tr class="memitem:aed2cfaf5d39459591e9413c288c2fcf0" id="r_aed2cfaf5d39459591e9413c288c2fcf0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed2cfaf5d39459591e9413c288c2fcf0">getYeffZeroSequenceOpen</a> () const</td></tr>
+<tr class="memitem:a3cfac7a245e6b4e9cd75a4f1438e6061" id="r_a3cfac7a245e6b4e9cd75a4f1438e6061"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cfac7a245e6b4e9cd75a4f1438e6061">setYeffOrder</a> (int order)</td></tr>
+<tr class="memdesc:a3cfac7a245e6b4e9cd75a4f1438e6061"><td class="mdescLeft">&#160;</td><td class="mdescRight">Harmonic order N of Yeff (sidebands w -+ 2k wo, k = 1 .  <br /></td></tr>
+<tr class="memitem:a40903c468f6514019109382179120109" id="r_a40903c468f6514019109382179120109"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40903c468f6514019109382179120109">getYeffOrder</a> () const</td></tr>
+<tr class="memitem:a75a82390a2d4dd2709807a298a3ae74e" id="r_a75a82390a2d4dd2709807a298a3ae74e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75a82390a2d4dd2709807a298a3ae74e">setPeriodicLinearisation</a> (bool flag, int order=1)</td></tr>
+<tr class="memdesc:a75a82390a2d4dd2709807a298a3ae74e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Devices linearised about their periodic operating point (a <a class="el" href="classDynamicDevice.html" title="A device described by dx/dt = f(x, u): an operating point, its equilibrium, the linearisation (A,...">DynamicDevice</a> with hasPeriodicLinearisation(): <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a>, 2LC, the plants): the device stamp at w is the harmonic transfer function over the bands w + 2k wo, |k| &lt;= order, with the sidebands closed by the grid (blocks A0, C-+ of the device's AC area) and the DC area, reduced onto band 0.  <br /></td></tr>
+<tr class="memitem:afd15d09b03bcb7910c62f76a72c9a3af" id="r_afd15d09b03bcb7910c62f76a72c9a3af"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afd15d09b03bcb7910c62f76a72c9a3af">getPeriodicLinearisation</a> () const</td></tr>
+<tr class="memitem:aded7edec6692414de64f958e943d3ebf" id="r_aded7edec6692414de64f958e943d3ebf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html">PeriodicOperatingPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aded7edec6692414de64f958e943d3ebf">solvePeriodicOperatingPoint</a> (<a class="el" href="classDynamicDevice.html">DynamicDevice</a> *device, int points=17)</td></tr>
+<tr class="memdesc:aded7edec6692414de64f958e943d3ebf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The 100 Hz component of a device's terminal voltage from its grid, instead of a given periodic input (a converter, or a plant: then without the DC side).  <br /></td></tr>
+<tr class="memitem:ae4e0044f3665183c938a4c819d6df84a" id="r_ae4e0044f3665183c938a4c819d6df84a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4e0044f3665183c938a4c819d6df84a">setQuantity</a> (const std::string &amp;quantity)</td></tr>
+<tr class="memdesc:ae4e0044f3665183c938a4c819d6df84a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantity written by writeFileTF.  <br /></td></tr>
+<tr class="memitem:a03991629634fcfd1c04f56a8444286c7" id="r_a03991629634fcfd1c04f56a8444286c7"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03991629634fcfd1c04f56a8444286c7">getQuantity</a> () const</td></tr>
+<tr class="memitem:a42840d7ec0246b08f2378b3d2390d88b" id="r_a42840d7ec0246b08f2378b3d2390d88b"><td class="memItemLeft" align="right" valign="top">Eigen::MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42840d7ec0246b08f2378b3d2390d88b">compute_transfer_function</a> (std::string converter_name, std::string location, double frequency)</td></tr>
+<tr class="memdesc:a42840d7ec0246b08f2378b3d2390d88b"><td class="mdescLeft">&#160;</td><td class="mdescRight">MIMO transfer function at a single frequency.  <br /></td></tr>
+<tr class="memitem:aabdd749f7371af745bd74ff56fc33cdc" id="r_aabdd749f7371af745bd74ff56fc33cdc"><td class="memItemLeft" align="right" valign="top">Eigen::MatrixXcd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabdd749f7371af745bd74ff56fc33cdc">compute_driving_point_impedance</a> (std::string converter_name, std::string location, double frequency)</td></tr>
+<tr class="memdesc:aabdd749f7371af745bd74ff56fc33cdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Driving-point impedance at the converter cut: Zin = (Yn + Yeq)^{-1}.  <br /></td></tr>
+<tr class="memitem:a92cf6907325dc41666873381a0f711ff" id="r_a92cf6907325dc41666873381a0f711ff"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92cf6907325dc41666873381a0f711ff">writeFileTF</a> (std::string converter_name, std::string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
+<tr class="memdesc:a92cf6907325dc41666873381a0f711ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write transfer function data to a CSV file over a frequency sweep.  <br /></td></tr>
+<tr class="memitem:ac509469ad297ff7545acd4cb80d9f388" id="r_ac509469ad297ff7545acd4cb80d9f388"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac509469ad297ff7545acd4cb80d9f388">writeFileZin</a> (std::string converter_name, std::string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
+<tr class="memdesc:ac509469ad297ff7545acd4cb80d9f388"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write driving-point Zin to &lt;output directory&gt;/{converter}_{location}_Zin.csv.  <br /></td></tr>
+<tr class="memitem:a3ce20f80f3a333f1c5e6f2f96005c494" id="r_a3ce20f80f3a333f1c5e6f2f96005c494"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ce20f80f3a333f1c5e6f2f96005c494">writeFilesTFandZin</a> (std::string converter_name, std::string location, double start_frequency, double end_frequency, int number_of_points, bool write_zin=true)</td></tr>
+<tr class="memdesc:a3ce20f80f3a333f1c5e6f2f96005c494"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write H (or Zeq, see setQuantity) and, optionally, Zin in one sweep.  <br /></td></tr>
+<tr class="memitem:a1120ad008207071e7d89cf7ba06a0bab" id="r_a1120ad008207071e7d89cf7ba06a0bab"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1120ad008207071e7d89cf7ba06a0bab">bodeplotTF</a> (std::string converter_name, std::string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
+<tr class="memdesc:a1120ad008207071e7d89cf7ba06a0bab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bode plot of the transfer function over a frequency sweep.  <br /></td></tr>
+<tr class="memitem:ab9ee8a0e69eaf3c95c4036238416e2b3" id="r_ab9ee8a0e69eaf3c95c4036238416e2b3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9ee8a0e69eaf3c95c4036238416e2b3">nyquistplotTF</a> (std::string converter_name, std::string location, double start_frequency, double end_frequency, int number_of_points)</td></tr>
+<tr class="memdesc:ab9ee8a0e69eaf3c95c4036238416e2b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nyquist plot of the transfer function over a frequency sweep.  <br /></td></tr>
 <tr class="memitem:a3a1d99f24fbab938af8d233ca4960861" id="r_a3a1d99f24fbab938af8d233ca4960861"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a1d99f24fbab938af8d233ca4960861">print_summary</a> () const</td></tr>
 <tr class="memdesc:a3a1d99f24fbab938af8d233ca4960861"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print a summary of identified AC/DC areas and converters.  <br /></td></tr>
+<tr class="memitem:a38b6e3915cac817e45c4a3f07e0305bb" id="r_a38b6e3915cac817e45c4a3f07e0305bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38b6e3915cac817e45c4a3f07e0305bb">setCuts</a> (const std::vector&lt; <a class="el" href="structStabilityEstimate_1_1CutPort.html">CutPort</a> &gt; &amp;cuts)</td></tr>
+<tr class="memdesc:a38b6e3915cac817e45c4a3f07e0305bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cut list used when a cut function is called with location "cuts".  <br /></td></tr>
+<tr class="memitem:a33e32c4d15fb756158309bbc7a36621c" id="r_a33e32c4d15fb756158309bbc7a36621c"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::string &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33e32c4d15fb756158309bbc7a36621c">cutPortLabels</a> () const</td></tr>
+<tr class="memdesc:a33e32c4d15fb756158309bbc7a36621c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ports of the last H / Zin (one label per row, e.g. "MMC1:DC", "MMC1:AC:d"), for CSV headers.  <br /></td></tr>
 <tr class="memitem:ac23b720739d90c9f2a10f15d7abc1717" id="r_ac23b720739d90c9f2a10f15d7abc1717"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string, <a class="el" href="classSubNetwork.html">SubNetwork</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac23b720739d90c9f2a10f15d7abc1717">get_ac_grids</a> ()</td></tr>
 <tr class="memitem:a519c174f953ccd162f529bd2083b0414" id="r_a519c174f953ccd162f529bd2083b0414"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string, <a class="el" href="classSubNetwork.html">SubNetwork</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a519c174f953ccd162f529bd2083b0414">get_dc_grids</a> ()</td></tr>
+<tr class="memitem:af761893a68be5cb2cfa3354cea503f9e" id="r_af761893a68be5cb2cfa3354cea503f9e"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structStabilityEstimate_1_1LociData.html">LociData</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af761893a68be5cb2cfa3354cea503f9e">lociOf</a> (const std::string &amp;stem) const</td></tr>
+<tr class="memdesc:af761893a68be5cb2cfa3354cea503f9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loci of the last study of this cut (stem as in the file names), empty if none.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:aa6ebd3115b018c330d4104d29476c6c0" id="r_aa6ebd3115b018c330d4104d29476c6c0"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6ebd3115b018c330d4104d29476c6c0">openLoopRhpOfDevices</a> (const std::vector&lt; std::string &gt; &amp;details, int total, const std::vector&lt; std::string &gt; &amp;devices)</td></tr>
+<tr class="memdesc:aa6ebd3115b018c330d4104d29476c6c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open-loop RHP poles of the devices in <code class="param">devices</code> only, from the per-device <code class="param">details</code> of setOpenLoopRhp ("ID: n"; "ID (bands -K..K): n" replaces the entry "ID: m" of the same device).  <br /></td></tr>
+<tr class="memitem:af3b9c9084942ed37c5bd47050b3c8710" id="r_af3b9c9084942ed37c5bd47050b3c8710"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3b9c9084942ed37c5bd47050b3c8710">cutStem</a> (const std::string &amp;converter_name, const std::string &amp;location)</td></tr>
+<tr class="memdesc:af3b9c9084942ed37c5bd47050b3c8710"><td class="mdescLeft">&#160;</td><td class="mdescRight">CSV stem of a cut: "&lt;id&gt;_&lt;location&gt;", or just <code class="param">converter_name</code> for "cuts" / "system".  <br /></td></tr>
+<tr class="memitem:a25de938a4d7d4e60a89e1439299a6d36" id="r_a25de938a4d7d4e60a89e1439299a6d36"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html">ModeEstimate</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25de938a4d7d4e60a89e1439299a6d36">estimateMode</a> (const std::function&lt; bool(double, std::complex&lt; double &gt; &amp;)&gt; &amp;g, double fStarHz)</td></tr>
+<tr class="memitem:ac65b87763a13000d19fb7c89b69c0792" id="r_ac65b87763a13000d19fb7c89b69c0792"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structStabilityEstimate_1_1LociData.html">LociData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac65b87763a13000d19fb7c89b69c0792">computeLoci</a> (const std::vector&lt; double &gt; &amp;f, const std::vector&lt; Eigen::MatrixXcd &gt; &amp;H, const std::vector&lt; std::string &gt; &amp;portLabels)</td></tr>
+<tr class="memdesc:ac65b87763a13000d19fb7c89b69c0792"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loci of a sequence of H matrices with port labels (also used by the plots).  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Performs impedance-based MIMO stability assessment of AC/MTDC networks. </p>
@@ -210,14 +259,14 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="classNetwork.html#a873788f619be364da103c5cbd5a70b73">Network::get_ac_grid_names()</a>, <a class="el" href="classNetwork.html#af0d1cc957c7b0b64f894e2135b0857b9">Network::get_ac_grids()</a>, <a class="el" href="classNetwork.html#a49b31ad917e5975bdb33a69e06b2d9c0">Network::get_converters()</a>, <a class="el" href="classNetwork.html#ab95e84d80ae93aa4f90e034d2c1c5cb9">Network::get_dc_grid_names()</a>, <a class="el" href="classNetwork.html#a8a31db6f64a063845ba2d237b41c7be6">Network::get_dc_grids()</a>, and <a class="el" href="classNetwork.html#a229c363132c2dedc788f9b9551f557bd">Network::is_area_empty()</a>.</p>
+<p class="reference">References <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="classNetwork.html#a9dc54f3f79af4c64b5791ed2d828e21e">Network::get_ac_grid_names()</a>, <a class="el" href="classNetwork.html#af0d1cc957c7b0b64f894e2135b0857b9">Network::get_ac_grids()</a>, <a class="el" href="classNetwork.html#a49b31ad917e5975bdb33a69e06b2d9c0">Network::get_converters()</a>, <a class="el" href="classNetwork.html#afc2705a861ac540136b0e32114523d7b">Network::get_dc_grid_names()</a>, <a class="el" href="classNetwork.html#a8a31db6f64a063845ba2d237b41c7be6">Network::get_dc_grids()</a>, and <a class="el" href="classNetwork.html#a229c363132c2dedc788f9b9551f557bd">Network::is_area_empty()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga852c443e52c9e5bcb55e1a0d9b56cf09">example_certificate_figures()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, and <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="group__examples.html#ga852c443e52c9e5bcb55e1a0d9b56cf09">example_certificate_figures()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, <a class="el" href="example__json__counterparts_8cpp.html#ab18f4da153c4a785a9d90c13aa87b40a">example_mmc_unbalanced_rlc()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
 
 </div>
 </div>
-<a id="a4ceaa7e2e94fd6852b9d182c68c9b604" name="a4ceaa7e2e94fd6852b9d182c68c9b604"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4ceaa7e2e94fd6852b9d182c68c9b604">&#9670;&#160;</a></span>bodeplotTF()</h2>
+<a id="a1120ad008207071e7d89cf7ba06a0bab" name="a1120ad008207071e7d89cf7ba06a0bab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1120ad008207071e7d89cf7ba06a0bab">&#9670;&#160;</a></span>bodeplotTF()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -225,12 +274,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void StabilityEstimate::bodeplotTF </td>
           <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -252,14 +301,14 @@ Public Member Functions</h2></td></tr>
 
 <p>Bode plot of the transfer function over a frequency sweep. </p>
 
-<p class="reference">References <a class="el" href="Visualization_8cpp.html#a590c85047fae6fcb0f57be1d4b943a3b">bode_plot_implot()</a>, <a class="el" href="#a5686b77c81757b0ea385c552ab14fd46">compute_transfer_function()</a>, and <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>.</p>
+<p class="reference">References <a class="el" href="Visualization_8cpp.html#a590c85047fae6fcb0f57be1d4b943a3b">bode_plot_implot()</a>, <a class="el" href="#a42840d7ec0246b08f2378b3d2390d88b">compute_transfer_function()</a>, and <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, and <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
 
 </div>
 </div>
-<a id="a26f8089f081757513ec380d51b855527" name="a26f8089f081757513ec380d51b855527"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a26f8089f081757513ec380d51b855527">&#9670;&#160;</a></span>compute_driving_point_impedance()</h2>
+<a id="aabdd749f7371af745bd74ff56fc33cdc" name="aabdd749f7371af745bd74ff56fc33cdc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabdd749f7371af745bd74ff56fc33cdc">&#9670;&#160;</a></span>compute_driving_point_impedance()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -267,12 +316,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">MatrixXcd StabilityEstimate::compute_driving_point_impedance </td>
           <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -287,7 +336,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="Stability__estimate_8cpp.html#a2b9e3aeab37f0ab0162055b439056b1e">invertRegularized()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a9f29bd25929b8c89fca9423b724ec596">writeFileZin()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ac509469ad297ff7545acd4cb80d9f388">writeFileZin()</a>.</p>
 
 </div>
 </div>
@@ -324,7 +373,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a6cfc55d365fe2bf2bcda2db063fa7157">compute_equivalent_admittance_parameters_num()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a6cfc55d365fe2bf2bcda2db063fa7157">compute_equivalent_admittance_parameters_num()</a>, and <a class="el" href="#af7f7f66c56626776decc8fc2921c624e">compute_equivalent_admittance_parameters_num()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a6cfc55d365fe2bf2bcda2db063fa7157">compute_equivalent_admittance_parameters_num()</a>, <a class="el" href="#af7f7f66c56626776decc8fc2921c624e">compute_equivalent_admittance_parameters_num()</a>, and <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
 
 </div>
 </div>
@@ -401,12 +450,12 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="Standard__functions_8cpp.html#a4659a1ef7f5231b3e916b886272c3a4a">apply_park_A0()</a>, <a class="el" href="Standard__functions_8cpp.html#a0a3d8f8c6ff9f5a1ef7eece9c22e6e0d">apply_park_Yeff()</a>, <a class="el" href="Stability__estimate_8cpp.html#a04c88e65a05098543cd9e06635b0bd0d">assemblePassivePortY()</a>, <a class="el" href="classSubNetwork.html#a1971b3982ec26b93c4b14613d0b349cd">SubNetwork::getName()</a>, <a class="el" href="classSubNetwork.html#a174a8d34c9aa9a67f0f83c46c054734c">SubNetwork::getTransformation()</a>, <a class="el" href="Stability__estimate_8cpp.html#a9b838492403794ab6d24381bfc7f645a">kParkF0Hz</a>, <a class="el" href="Standard__functions_8cpp.html#a22ff35daf5644330336683fd1b4d7b41">matrixToVector()</a>, <a class="el" href="Stability__estimate_8cpp.html#aa7f90d0d4c10cb9d0de8382d869c4219">strStartsWith()</a>, and <a class="el" href="Standard__functions_8cpp.html#a4ddb6f284e9b68e9fd84f6b6bb674478">vectorToMatrix()</a>.</p>
+<p class="reference">References <a class="el" href="Stability__estimate_8cpp.html#a46c0e6ac2f8e2f03bf28b036765c8e22">uncachedPortY()</a>.</p>
 
 </div>
 </div>
-<a id="a5686b77c81757b0ea385c552ab14fd46" name="a5686b77c81757b0ea385c552ab14fd46"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5686b77c81757b0ea385c552ab14fd46">&#9670;&#160;</a></span>compute_transfer_function()</h2>
+<a id="a42840d7ec0246b08f2378b3d2390d88b" name="a42840d7ec0246b08f2378b3d2390d88b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42840d7ec0246b08f2378b3d2390d88b">&#9670;&#160;</a></span>compute_transfer_function()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -414,12 +463,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">MatrixXcd StabilityEstimate::compute_transfer_function </td>
           <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -448,7 +497,167 @@ Public Member Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="Stability__estimate_8cpp.html#ac8f5b4d9314fc6c35fd902d11b801c43">mulRightInverse()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a4ceaa7e2e94fd6852b9d182c68c9b604">bodeplotTF()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, <a class="el" href="#a50ef603d61ec6564705f4b16f7a5e8e7">nyquistplotTF()</a>, <a class="el" href="Stability__certificate_8cpp.html#a770e1110ec0521cf06c4a44301fdcb3c">sweepReturnRatioCertificate()</a>, and <a class="el" href="#ad48b44cef2bf2d2d116541c102fd9945">writeFileTF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a1120ad008207071e7d89cf7ba06a0bab">bodeplotTF()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, <a class="el" href="#ab9ee8a0e69eaf3c95c4036238416e2b3">nyquistplotTF()</a>, <a class="el" href="Stability__certificate_8cpp.html#a770e1110ec0521cf06c4a44301fdcb3c">sweepReturnRatioCertificate()</a>, and <a class="el" href="#a92cf6907325dc41666873381a0f711ff">writeFileTF()</a>.</p>
+
+</div>
+</div>
+<a id="ac65b87763a13000d19fb7c89b69c0792" name="ac65b87763a13000d19fb7c89b69c0792"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac65b87763a13000d19fb7c89b69c0792">&#9670;&#160;</a></span>computeLoci()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStabilityEstimate_1_1LociData.html">StabilityEstimate::LociData</a> StabilityEstimate::computeLoci </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>f</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; Eigen::MatrixXcd &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>H</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>portLabels</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Loci of a sequence of H matrices with port labels (also used by the plots). </p>
+
+<p class="reference">References <a class="el" href="structStabilityEstimate_1_1LociData.html#a81f11f7feb6f71bed0a4284966425a4d">StabilityEstimate::LociData::crossingsLeft</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#a633a47768958d7fa099aa3e26b5badf1">StabilityEstimate::LociData::Mode::distance</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#af7d43d0b2cad4db3651cc16b5953f81e">StabilityEstimate::LociData::f</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a17e8d53979566fa1b7474199d4ed18ae">StabilityEstimate::LociData::gainMargin</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a1516970a2244e4192711ba55e826bc36">StabilityEstimate::LociData::iMin</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#a54756dd22b18ae975d99144595f7bdad">StabilityEstimate::LociData::Mode::k</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a428a7d4ac1dc05df164523ed4ecd00ad">StabilityEstimate::LociData::kMaxModes</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a5abf1a7a5afb15739e7368cf3e36f458">StabilityEstimate::LociData::kMin</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#aad71cdd2fff80138ac47340fc7bee9cd">StabilityEstimate::LociData::lambda</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#aab8bc6786e56352fd5a26860110ba704">StabilityEstimate::LociData::Mode::locus</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a754d2e9e9483794daa66e29b595afc85">StabilityEstimate::LociData::minDist</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a39cac2c6577acbc1c349054f97475f87">StabilityEstimate::LociData::minDistance</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a25fa720e14ecb972b706a4736911a9b2">StabilityEstimate::LociData::modes</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a9866802f346d5253a7df5077a47ea4ac">StabilityEstimate::LociData::modeShape</a>, and <a class="el" href="structStabilityEstimate_1_1LociData.html#afe04ec4abc3e96262accd195fc6a30db">StabilityEstimate::LociData::phaseMarginDeg</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a3ce20f80f3a333f1c5e6f2f96005c494">writeFilesTFandZin()</a>.</p>
+
+</div>
+</div>
+<a id="af33d414d93fcd79fd01f1530ea8a79c8" name="af33d414d93fcd79fd01f1530ea8a79c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af33d414d93fcd79fd01f1530ea8a79c8">&#9670;&#160;</a></span>cutDevices()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; std::string &gt; &amp; StabilityEstimate::cutDevices </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Devices whose stamps the last general cut assembled (the connected components of the cut), sorted. </p>
+
+</div>
+</div>
+<a id="a33e32c4d15fb756158309bbc7a36621c" name="a33e32c4d15fb756158309bbc7a36621c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33e32c4d15fb756158309bbc7a36621c">&#9670;&#160;</a></span>cutPortLabels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; std::string &gt; &amp; StabilityEstimate::cutPortLabels </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ports of the last H / Zin (one label per row, e.g. "MMC1:DC", "MMC1:AC:d"), for CSV headers. </p>
+
+</div>
+</div>
+<a id="af3b9c9084942ed37c5bd47050b3c8710" name="af3b9c9084942ed37c5bd47050b3c8710"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3b9c9084942ed37c5bd47050b3c8710">&#9670;&#160;</a></span>cutStem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string StabilityEstimate::cutStem </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>location</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>CSV stem of a cut: "&lt;id&gt;_&lt;location&gt;", or just <code class="param">converter_name</code> for "cuts" / "system". </p>
+
+<p class="reference">Referenced by <a class="el" href="#a3ce20f80f3a333f1c5e6f2f96005c494">writeFilesTFandZin()</a>, <a class="el" href="#a92cf6907325dc41666873381a0f711ff">writeFileTF()</a>, and <a class="el" href="#ac509469ad297ff7545acd4cb80d9f388">writeFileZin()</a>.</p>
+
+</div>
+</div>
+<a id="a25de938a4d7d4e60a89e1439299a6d36" name="a25de938a4d7d4e60a89e1439299a6d36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25de938a4d7d4e60a89e1439299a6d36">&#9670;&#160;</a></span>estimateMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStabilityEstimate_1_1ModeEstimate.html">StabilityEstimate::ModeEstimate</a> StabilityEstimate::estimateMode </td>
+          <td>(</td>
+          <td class="paramtype">const std::function&lt; bool(double, std::complex&lt; double &gt; &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>g</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>fStarHz</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a8998642ee2f819ff3a2a58fdbfc9de00">StabilityEstimate::ModeEstimate::fitResidual</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a56555618763089a37cf8068f19aad4e2">StabilityEstimate::ModeEstimate::frequencyHz</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a9c8aa6b87d2548e6344293d8534e2f5b">StabilityEstimate::ModeEstimate::ok</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a5367f981703fb1461dbba171af36e142">StabilityEstimate::ModeEstimate::rough</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#ac147389830502518a72701e616a79a70">StabilityEstimate::ModeEstimate::sigma</a>, and <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a86db6b0d2022558196ab067e361439fc">StabilityEstimate::ModeEstimate::zeta</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a3ce20f80f3a333f1c5e6f2f96005c494">writeFilesTFandZin()</a>.</p>
 
 </div>
 </div>
@@ -475,6 +684,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p class="reference">Referenced by <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
+
 </div>
 </div>
 <a id="a519c174f953ccd162f529bd2083b0414" name="a519c174f953ccd162f529bd2083b0414"></a>
@@ -500,6 +711,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p class="reference">Referenced by <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
+
 </div>
 </div>
 <a id="a8161be95b1d46d575a625263a27c686f" name="a8161be95b1d46d575a625263a27c686f"></a>
@@ -513,6 +726,56 @@ Public Member Functions</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">bool StabilityEstimate::getParkPerComponent </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afd15d09b03bcb7910c62f76a72c9a3af" name="afd15d09b03bcb7910c62f76a72c9a3af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd15d09b03bcb7910c62f76a72c9a3af">&#9670;&#160;</a></span>getPeriodicLinearisation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool StabilityEstimate::getPeriodicLinearisation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a03991629634fcfd1c04f56a8444286c7" name="a03991629634fcfd1c04f56a8444286c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03991629634fcfd1c04f56a8444286c7">&#9670;&#160;</a></span>getQuantity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; StabilityEstimate::getQuantity </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -552,8 +815,85 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a50ef603d61ec6564705f4b16f7a5e8e7" name="a50ef603d61ec6564705f4b16f7a5e8e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50ef603d61ec6564705f4b16f7a5e8e7">&#9670;&#160;</a></span>nyquistplotTF()</h2>
+<a id="a40903c468f6514019109382179120109" name="a40903c468f6514019109382179120109"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40903c468f6514019109382179120109">&#9670;&#160;</a></span>getYeffOrder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int StabilityEstimate::getYeffOrder </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aed2cfaf5d39459591e9413c288c2fcf0" name="aed2cfaf5d39459591e9413c288c2fcf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed2cfaf5d39459591e9413c288c2fcf0">&#9670;&#160;</a></span>getYeffZeroSequenceOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool StabilityEstimate::getYeffZeroSequenceOpen </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af761893a68be5cb2cfa3354cea503f9e" name="af761893a68be5cb2cfa3354cea503f9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af761893a68be5cb2cfa3354cea503f9e">&#9670;&#160;</a></span>lociOf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structStabilityEstimate_1_1LociData.html">LociData</a> * StabilityEstimate::lociOf </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>stem</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Loci of the last study of this cut (stem as in the file names), empty if none. </p>
+
+</div>
+</div>
+<a id="ab9ee8a0e69eaf3c95c4036238416e2b3" name="ab9ee8a0e69eaf3c95c4036238416e2b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9ee8a0e69eaf3c95c4036238416e2b3">&#9670;&#160;</a></span>nyquistplotTF()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -561,12 +901,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void StabilityEstimate::nyquistplotTF </td>
           <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -588,9 +928,46 @@ Public Member Functions</h2></td></tr>
 
 <p>Nyquist plot of the transfer function over a frequency sweep. </p>
 
-<p class="reference">References <a class="el" href="#a5686b77c81757b0ea385c552ab14fd46">compute_transfer_function()</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, and <a class="el" href="Visualization_8cpp.html#a949c13c101f64f6d8afff8ce89a525f7">nyquist_plot_implot()</a>.</p>
+<p class="reference">References <a class="el" href="#a42840d7ec0246b08f2378b3d2390d88b">compute_transfer_function()</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, and <a class="el" href="Visualization_8cpp.html#a949c13c101f64f6d8afff8ce89a525f7">nyquist_plot_implot()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
+
+</div>
+</div>
+<a id="aa6ebd3115b018c330d4104d29476c6c0" name="aa6ebd3115b018c330d4104d29476c6c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6ebd3115b018c330d4104d29476c6c0">&#9670;&#160;</a></span>openLoopRhpOfDevices()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int StabilityEstimate::openLoopRhpOfDevices </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>details</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>total</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>devices</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Open-loop RHP poles of the devices in <code class="param">devices</code> only, from the per-device <code class="param">details</code> of setOpenLoopRhp ("ID: n"; "ID (bands -K..K): n" replaces the entry "ID: m" of the same device). </p>
+<dl class="section return"><dt>Returns</dt><dd>the sum, or -1 if the details do not add up to <code class="param">total</code> (then the caller keeps <code class="param">total</code>). </dd></dl>
 
 </div>
 </div>
@@ -611,7 +988,120 @@ Public Member Functions</h2></td></tr>
 
 <p>Print a summary of identified AC/DC areas and converters. </p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>, <a class="el" href="group__examples.html#gaf011602e994d4f00f6cf8815a1ca360b">example_MMC_gfm()</a>, and <a class="el" href="example__json__counterparts_8cpp.html#ab18f4da153c4a785a9d90c13aa87b40a">example_mmc_unbalanced_rlc()</a>.</p>
+
+</div>
+</div>
+<a id="a38b6e3915cac817e45c4a3f07e0305bb" name="a38b6e3915cac817e45c4a3f07e0305bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38b6e3915cac817e45c4a3f07e0305bb">&#9670;&#160;</a></span>setCuts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::setCuts </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structStabilityEstimate_1_1CutPort.html">CutPort</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>cuts</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cut list used when a cut function is called with location "cuts". </p>
+
+<p class="reference">Referenced by <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
+
+</div>
+</div>
+<a id="a4575ddc50f9fb7af0b28c06d3328a7b0" name="a4575ddc50f9fb7af0b28c06d3328a7b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4575ddc50f9fb7af0b28c06d3328a7b0">&#9670;&#160;</a></span>setOpenLoopRhp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::setOpenLoopRhp </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; std::string &gt;</td>          <td class="paramname"><span class="paramname"><em>details</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Open-loop right-half-plane pole count for the exact generalized Nyquist count: number of eigenvalues with Re &gt; 0 over all devices (each driven by ideal terminal voltages). </p>
+<p><code class="param">details</code> lists them (e.g. "MMC1: 1"). A negative count means unknown. </p>
+
+<p class="reference">Referenced by <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
+
+</div>
+</div>
+<a id="a3ef80de1b1dc27b9829a65b3b30f1ce5" name="a3ef80de1b1dc27b9829a65b3b30f1ce5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ef80de1b1dc27b9829a65b3b30f1ce5">&#9670;&#160;</a></span>setOperatingPointInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::setOperatingPointInfo </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>source</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>vscControl</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>note</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>failed</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Operating point of the study, written to &lt;stem&gt;_nyquist.json ("operating_point") and printed. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">source</td><td>e.g. "opf", "power_flow", "power_flow at the OPF dispatch", "parameters". </td></tr>
+    <tr><td class="paramname">vscControl</td><td>1 / 0: vsc_control of the OPF that gave the point; -1: no OPF. </td></tr>
+    <tr><td class="paramname">note</td><td>free text (e.g. a fallback that was taken). </td></tr>
+    <tr><td class="paramname">failed</td><td>true: no valid operating point (the OPF or the power flow failed); a stability scan reports the value as not evaluated. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -639,6 +1129,68 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Park A0 per AC element (true, default) or once per AC block (false). </p>
+
+<p class="reference">Referenced by <a class="el" href="example__json__counterparts_8cpp.html#ab18f4da153c4a785a9d90c13aa87b40a">example_mmc_unbalanced_rlc()</a>, and <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
+
+</div>
+</div>
+<a id="a75a82390a2d4dd2709807a298a3ae74e" name="a75a82390a2d4dd2709807a298a3ae74e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75a82390a2d4dd2709807a298a3ae74e">&#9670;&#160;</a></span>setPeriodicLinearisation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::setPeriodicLinearisation </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>flag</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>order</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Devices linearised about their periodic operating point (a <a class="el" href="classDynamicDevice.html" title="A device described by dx/dt = f(x, u): an operating point, its equilibrium, the linearisation (A,...">DynamicDevice</a> with hasPeriodicLinearisation(): <a class="el" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops.">MMC</a>, 2LC, the plants): the device stamp at w is the harmonic transfer function over the bands w + 2k wo, |k| &lt;= order, with the sidebands closed by the grid (blocks A0, C-+ of the device's AC area) and the DC area, reduced onto band 0. </p>
+<p>Off by default. The device must be the only one of its AC area and of its DC area. Band 0 of every AC area is then the block A0 of the assembled abc Y (park_per_component is not used) with the zero-sequence condition of yeff_zero_sequence, as the sidebands. <code class="param">order</code> &gt;= 1 when <code class="param">flag</code> is set. </p>
+
+</div>
+</div>
+<a id="ae4e0044f3665183c938a4c819d6df84a" name="ae4e0044f3665183c938a4c819d6df84a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4e0044f3665183c938a4c819d6df84a">&#9670;&#160;</a></span>setQuantity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::setQuantity </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>quantity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Quantity written by writeFileTF. </p>
+<p>"h" is Yn Zeq. "zeq" is the grid impedance Zeq = Yeq^{-1}. </p>
 
 </div>
 </div>
@@ -669,10 +1221,146 @@ Public Member Functions</h2></td></tr>
 <p>18) on the assembled AC-block abc Y.</p>
 <p>When true, Park is applied once per AC block (same as <a class="el" href="#ad645616274282be065b6cc94a62d3932">setParkPerComponent</a> false) and the C± Schur correction is included. </p>
 
+<p class="reference">Referenced by <a class="el" href="example__json__counterparts_8cpp.html#ab18f4da153c4a785a9d90c13aa87b40a">example_mmc_unbalanced_rlc()</a>, and <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>.</p>
+
 </div>
 </div>
-<a id="ad48b44cef2bf2d2d116541c102fd9945" name="ad48b44cef2bf2d2d116541c102fd9945"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad48b44cef2bf2d2d116541c102fd9945">&#9670;&#160;</a></span>writeFileTF()</h2>
+<a id="a3cfac7a245e6b4e9cd75a4f1438e6061" name="a3cfac7a245e6b4e9cd75a4f1438e6061"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cfac7a245e6b4e9cd75a4f1438e6061">&#9670;&#160;</a></span>setYeffOrder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::setYeffOrder </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>order</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Harmonic order N of Yeff (sidebands w -+ 2k wo, k = 1 . </p>
+<p>. N). Default 1. For a passive (LTI abc) grid the bands beyond the first cancel exactly in the Schur complement: every N gives the order-1 result. </p>
+
+<p class="reference">Referenced by <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
+
+</div>
+</div>
+<a id="a1f1108b5f89fdf01017e042db435c0fa" name="a1f1108b5f89fdf01017e042db435c0fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f1108b5f89fdf01017e042db435c0fa">&#9670;&#160;</a></span>setYeffZeroSequenceOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::setYeffZeroSequenceOpen </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>flag</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Yeff with the zero sequence open at the ports (true, default: no zero-sequence current, as at a converter; exact against current-injection scans) or grounded (false: zero-sequence voltage held at zero). </p>
+<p>With periodic linearisation every band follows it (band 0 is then the block A0 of the open/grounded abc Y). The plain block A0 (yeff false, no periodic linearisation) and the per-component dq stamps ignore it. </p>
+
+<p class="reference">Referenced by <a class="el" href="namespaceanalysis__computations.html#aa3d29a52f78e52da0be4ba4e89608e58">analysis_computations::runCertificate()</a>, and <a class="el" href="namespaceanalysis__computations.html#aec340d405cf5be01a82b3520fe8f13ca">analysis_computations::runEquivalentImpedance()</a>.</p>
+
+</div>
+</div>
+<a id="aded7edec6692414de64f958e943d3ebf" name="aded7edec6692414de64f958e943d3ebf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aded7edec6692414de64f958e943d3ebf">&#9670;&#160;</a></span>solvePeriodicOperatingPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html">StabilityEstimate::PeriodicOperatingPoint</a> StabilityEstimate::solvePeriodicOperatingPoint </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDynamicDevice.html">DynamicDevice</a> *</td>          <td class="paramname"><span class="paramname"><em>device</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>points</em></span><span class="paramdefsep"> = </span><span class="paramdefval">17</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The 100 Hz component of a device's terminal voltage from its grid, instead of a given periodic input (a converter, or a plant: then without the DC side). </p>
+<p>Unknowns: the 100 Hz phasors of v_d, v_q (and of v_dc) and a complex factor on the AC sources of the area. Equations at the converter's bus: the grid's abc network at w0 and 3 w0 in the dq frame (blocks A0, C-+ at 0 and 2 w0, the sources as their current at the bus) against the mean and the 100 Hz current of the converter's periodic orbit (harmonic balance, <code class="param">points</code> instants); the DC area at 2 w0 against the 100 Hz DC current. The mean terminal voltage is the converter's operating point; the factor on the sources makes the grid carry its mean current (1 when the sources and the operating point agree). Fixed-point iteration with the converter's admittance at 2 w0 as the first Jacobian, updated by Broyden's rule. Leaves the converter with that periodic input and orbit. The converter must be the only device of its areas. </p>
+
+<p class="reference">References <a class="el" href="Stability__estimate_8cpp.html#aa5bf09347fe30925b4a8b6b1dfccc39d">assemblePassivePortY()</a>, <a class="el" href="classElement.html#a8632fc54c6def5a29db3d713d05137c4">Element::compute_y_parameters_abc()</a>, <a class="el" href="classElement.html#acc1ef043c2919010234ee64fc112316c">Element::getConnections()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classSubNetwork.html#af6c1e1f70bef43dca5e7ba777c319dc2">SubNetwork::getName()</a>, <a class="el" href="classSubNetwork.html#a174a8d34c9aa9a67f0f83c46c054734c">SubNetwork::getTransformation()</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a5d6d9887a13923d347ceafc1c7e4a58c">StabilityEstimate::PeriodicOperatingPoint::I0</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a9e45f61affbdd6b6d46d83b18ee85094">StabilityEstimate::PeriodicOperatingPoint::i_neg</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a13978ccd56cd78fc51c58cca4e16cc8d">StabilityEstimate::PeriodicOperatingPoint::Id</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a6485a06dd12c4af3186d24d8c8a73864">StabilityEstimate::PeriodicOperatingPoint::Idc</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a05d3cd6a9e9ee13c0cf9938efcb783da">StabilityEstimate::PeriodicOperatingPoint::Iq</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a0bd3978c9c596a100486016ad970a537">StabilityEstimate::PeriodicOperatingPoint::iterations</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a35defbfd4db67d36563a9ed630c7b1b4">StabilityEstimate::PeriodicOperatingPoint::orbit_iterations</a>, <a class="el" href="Stability__estimate_8cpp.html#a777ca88927eb2427fba76b55f64535db">parkF0Hz()</a>, <a class="el" href="classDynamicDevice.html#a1ffeac64875692e40bc48280fb9aa6c7">DynamicDevice::periodicMeanVoltage()</a>, <a class="el" href="classDynamicDevice.html#a1678c165cb9b6dd01409bd1d77e264f7">DynamicDevice::periodicPortCurrent()</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a9735eb74d4c191a0663402ff94d6e444">StabilityEstimate::PeriodicOperatingPoint::residual</a>, <a class="el" href="classDynamicDevice.html#a2e2d56a6b0e2895efaf8d9ef6ca0dae4">DynamicDevice::setPeriodicInput()</a>, <a class="el" href="classDynamicDevice.html#a8e0d1012de9fba9e12a15b9e9fdbeaa2">DynamicDevice::solvePeriodicOrbit()</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#adb033a0673508d35c50ae231e2c42549">StabilityEstimate::PeriodicOperatingPoint::source_scale</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a0b985ec5dc6ace31bc120e5c6f5f2b8c">StabilityEstimate::PeriodicOperatingPoint::step</a>, <a class="el" href="classDynamicDevice.html#a9bbd08ab5eec383d4ba0fb2dd7cf34a5">DynamicDevice::supportsPeriodicLinearisation()</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#afd26005a3197a0e94753a64fc673187a">StabilityEstimate::PeriodicOperatingPoint::Ud</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a150f19482edc2f83b5dc09f9a9521996">StabilityEstimate::PeriodicOperatingPoint::Udc</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#ae096a72e89cdfe3b4af571d06291252a">StabilityEstimate::PeriodicOperatingPoint::Uq</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#ad669d666737439759a7b1784fd1ac181">StabilityEstimate::PeriodicOperatingPoint::V0</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#a94b59f7d19dc02c7ab3c119c112656b2">StabilityEstimate::PeriodicOperatingPoint::v_3rd</a>, <a class="el" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html#af44d606fdf212bbaed4ebbc8990fe2e8">StabilityEstimate::PeriodicOperatingPoint::v_neg</a>, <a class="el" href="Standard__functions_8cpp.html#a4ddb6f284e9b68e9fd84f6b6bb674478">vectorToMatrix()</a>, and <a class="el" href="Stability__estimate_8cpp.html#a9efac9e5837d10d70f7061b37c0eda01">zeroSequenceOpen()</a>.</p>
+
+</div>
+</div>
+<a id="a3ce20f80f3a333f1c5e6f2f96005c494" name="a3ce20f80f3a333f1c5e6f2f96005c494"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ce20f80f3a333f1c5e6f2f96005c494">&#9670;&#160;</a></span>writeFilesTFandZin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StabilityEstimate::writeFilesTFandZin </td>
+          <td>(</td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>start_frequency</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>end_frequency</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>number_of_points</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>write_zin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Write H (or Zeq, see setQuantity) and, optionally, Zin in one sweep. </p>
+<p>Same files as writeFileTF + writeFileZin, but each frequency is cut once, which halves the work for stability_assessment. </p>
+
+<p class="reference">References <a class="el" href="namespaceharmony__output.html#a96d3a891b367b2719e7b2c7e6a722f14">harmony_output::applyCsvPrecision()</a>, <a class="el" href="#ac65b87763a13000d19fb7c89b69c0792">computeLoci()</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a03e40d40d3a9754e2daad8e4397044b5">StabilityEstimate::LociData::criticalDevice</a>, <a class="el" href="#af3b9c9084942ed37c5bd47050b3c8710">cutStem()</a>, <a class="el" href="#a25de938a4d7d4e60a89e1439299a6d36">estimateMode()</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#af7d43d0b2cad4db3651cc16b5953f81e">StabilityEstimate::LociData::f</a>, <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#a56b90ab669b1b8b78c46aaf3860324d1">StabilityEstimate::LociData::Mode::fitResidual</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a8998642ee2f819ff3a2a58fdbfc9de00">StabilityEstimate::ModeEstimate::fitResidual</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#a24587a2a7710bc8c58cfdf346420ddde">StabilityEstimate::LociData::Mode::frequencyHz</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a56555618763089a37cf8068f19aad4e2">StabilityEstimate::ModeEstimate::frequencyHz</a>, <a class="el" href="Stability__estimate_8cpp.html#aebc94262323a71a44fd563fef25e7a0e">g_nonfiniteSolves</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a1516970a2244e4192711ba55e826bc36">StabilityEstimate::LociData::iMin</a>, <a class="el" href="Stability__estimate_8cpp.html#a2b9e3aeab37f0ab0162055b439056b1e">invertRegularized()</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#a54756dd22b18ae975d99144595f7bdad">StabilityEstimate::LociData::Mode::k</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a5abf1a7a5afb15739e7368cf3e36f458">StabilityEstimate::LociData::kMin</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#aad71cdd2fff80138ac47340fc7bee9cd">StabilityEstimate::LociData::lambda</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a540226af1e686c314c1277e26e5f2b12">StabilityEstimate::LociData::leastDamped</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#aab8bc6786e56352fd5a26860110ba704">StabilityEstimate::LociData::Mode::locus</a>, <a class="el" href="Stability__estimate_8cpp.html#adab05bb1da2d5f23afae35200a410e8d">logFrequency()</a>, <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a39cac2c6577acbc1c349054f97475f87">StabilityEstimate::LociData::minDistance</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a02b4bfd10ed9bfa815df6c36ffc4fd0a">StabilityEstimate::LociData::modeFrequencyHz</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a25fa720e14ecb972b706a4736911a9b2">StabilityEstimate::LociData::modes</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a9866802f346d5253a7df5077a47ea4ac">StabilityEstimate::LociData::modeShape</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a9649f4fed01904443fd91476cb261205">StabilityEstimate::LociData::modeSigma</a>, <a class="el" href="structStabilityEstimate_1_1LociData.html#a20258bd5b7ed56effa1beb75e563715b">StabilityEstimate::LociData::modeZeta</a>, <a class="el" href="Stability__estimate_8cpp.html#ac8f5b4d9314fc6c35fd902d11b801c43">mulRightInverse()</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a9c8aa6b87d2548e6344293d8534e2f5b">StabilityEstimate::ModeEstimate::ok</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#aeef5d6f57d62198a3d5c9453619bfbdf">StabilityEstimate::LociData::Mode::rough</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a5367f981703fb1461dbba171af36e142">StabilityEstimate::ModeEstimate::rough</a>, <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>, <a class="el" href="classElement.html#a625ffb43addc6a330003fcfec188599a">Element::setRationalLineAdmittance()</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#a043b6e8b11d1d44b1da38ebd59015dbe">StabilityEstimate::LociData::Mode::shape</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#aa830c485e29220bf8929e0328cc6331e">StabilityEstimate::LociData::Mode::sigma</a>, <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#ac147389830502518a72701e616a79a70">StabilityEstimate::ModeEstimate::sigma</a>, <a class="el" href="structStabilityEstimate_1_1LociData_1_1Mode.html#af05c40202fa0b76b8f09ab8f1c6d0f88">StabilityEstimate::LociData::Mode::zeta</a>, and <a class="el" href="structStabilityEstimate_1_1ModeEstimate.html#a86db6b0d2022558196ab067e361439fc">StabilityEstimate::ModeEstimate::zeta</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="example__json__counterparts_8cpp.html#ab18f4da153c4a785a9d90c13aa87b40a">example_mmc_unbalanced_rlc()</a>, and <a class="el" href="example__stability__cuts_8cpp.html#a0db0af47d7d97bc5b1cfb4c193f4f0d5">runExampleStability()</a>.</p>
+
+</div>
+</div>
+<a id="a92cf6907325dc41666873381a0f711ff" name="a92cf6907325dc41666873381a0f711ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92cf6907325dc41666873381a0f711ff">&#9670;&#160;</a></span>writeFileTF()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -680,12 +1368,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void StabilityEstimate::writeFileTF </td>
           <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -707,12 +1395,14 @@ Public Member Functions</h2></td></tr>
 
 <p>Write transfer function data to a CSV file over a frequency sweep. </p>
 
-<p class="reference">References <a class="el" href="#a5686b77c81757b0ea385c552ab14fd46">compute_transfer_function()</a>, and <a class="el" href="Stability__estimate_8cpp.html#a892b69d9fcb268989002d3af64b7a929">writeComplexMatrixCsv()</a>.</p>
+<p class="reference">References <a class="el" href="#a42840d7ec0246b08f2378b3d2390d88b">compute_transfer_function()</a>, <a class="el" href="#af3b9c9084942ed37c5bd47050b3c8710">cutStem()</a>, <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>, <a class="el" href="Stability__estimate_8cpp.html#a2b9e3aeab37f0ab0162055b439056b1e">invertRegularized()</a>, and <a class="el" href="Stability__estimate_8cpp.html#a892b69d9fcb268989002d3af64b7a929">writeComplexMatrixCsv()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="namespacedqsym__detail.html#a977637699c9b2ca758abf91616e566be">dqsym_detail::analyzeSnapshot()</a>.</p>
 
 </div>
 </div>
-<a id="a9f29bd25929b8c89fca9423b724ec596" name="a9f29bd25929b8c89fca9423b724ec596"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9f29bd25929b8c89fca9423b724ec596">&#9670;&#160;</a></span>writeFileZin()</h2>
+<a id="ac509469ad297ff7545acd4cb80d9f388" name="ac509469ad297ff7545acd4cb80d9f388"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac509469ad297ff7545acd4cb80d9f388">&#9670;&#160;</a></span>writeFileZin()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -720,12 +1410,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void StabilityEstimate::writeFileZin </td>
           <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>converter_name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>location</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -745,10 +1435,9 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Write driving-point Zin to . </p>
-<p>/files/{converter}_{location}_Zin.csv. </p>
+<p>Write driving-point Zin to &lt;output directory&gt;/{converter}_{location}_Zin.csv. </p>
 
-<p class="reference">References <a class="el" href="#a26f8089f081757513ec380d51b855527">compute_driving_point_impedance()</a>, and <a class="el" href="Stability__estimate_8cpp.html#a892b69d9fcb268989002d3af64b7a929">writeComplexMatrixCsv()</a>.</p>
+<p class="reference">References <a class="el" href="#aabdd749f7371af745bd74ff56fc33cdc">compute_driving_point_impedance()</a>, <a class="el" href="#af3b9c9084942ed37c5bd47050b3c8710">cutStem()</a>, <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>, and <a class="el" href="Stability__estimate_8cpp.html#a892b69d9fcb268989002d3af64b7a929">writeComplexMatrixCsv()</a>.</p>
 
 </div>
 </div>

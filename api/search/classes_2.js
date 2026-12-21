@@ -9,7 +9,12 @@ var searchData=
   ['computationrunner_6',['ComputationRunner',['../classComputationRunner.html',1,'']]],
   ['conductor_7',['Conductor',['../classCable_1_1Conductor.html',1,'Cable']]],
   ['config_8',['Config',['../structConfig.html',1,'']]],
-  ['controlblock_9',['ControlBlock',['../classControlBlock.html',1,'']]],
-  ['controller_10',['Controller',['../classController.html',1,'']]],
-  ['converter_11',['Converter',['../classConverter.html',1,'']]]
+  ['constraint_9',['Constraint',['../structopf_1_1Constraint.html',1,'opf']]],
+  ['control_10',['Control',['../structgsc_1_1GridConverterCore_1_1Control.html',1,'gsc::GridConverterCore']]],
+  ['controlblock_11',['ControlBlock',['../classControlBlock.html',1,'']]],
+  ['controller_12',['Controller',['../classController.html',1,'']]],
+  ['controllerslot_13',['ControllerSlot',['../structControllerSlot.html',1,'']]],
+  ['controloptions_14',['ControlOptions',['../structMMC_1_1ControlOptions.html',1,'MMC']]],
+  ['converter_15',['Converter',['../classConverter.html',1,'']]],
+  ['cutport_16',['CutPort',['../structStabilityEstimate_1_1CutPort.html',1,'StabilityEstimate']]]
 ];

@@ -2,8 +2,11 @@ var classStateSpaceModel =
 [
     [ "Tree", "classStateSpaceModel_1_1Tree.html", "classStateSpaceModel_1_1Tree" ],
     [ "StateSpaceModel", "classStateSpaceModel.html#a610b17658142cde4490cb78c9ab62bd7", null ],
-    [ "buildInputVector", "classStateSpaceModel.html#ab7b99ff129db00fbbc744035a0133fef", null ],
-    [ "buildInputVector", "classStateSpaceModel.html#a309f7a6e942a85d69e6969c113190bee", null ],
+    [ "buildInputVector", "classStateSpaceModel.html#a7d00d07d96d4e7ba67f4ac8a8f52772b", null ],
+    [ "buildInputVector", "classStateSpaceModel.html#aaf989fecb6eba947b5abcfa1f00a47e0", null ],
+    [ "busVoltageRows", "classStateSpaceModel.html#a45890716db0e9970bb0af78bb091254d", null ],
+    [ "busVoltageStateScale", "classStateSpaceModel.html#ade7f2217174971a9476dda2a5c4c0294", null ],
+    [ "expandedRowOfRawState", "classStateSpaceModel.html#a87dac00913a7b48996752ebf02430c86", null ],
     [ "findLoops", "classStateSpaceModel.html#a95992da5976007b9d458c9e7b4ee7489", null ],
     [ "form_cutset_nodes", "classStateSpaceModel.html#a4480202ef83ee5393724d82502d072a1", null ],
     [ "form_cutsets", "classStateSpaceModel.html#a9c9416e6a9ccf8f5a34b398267553eb2", null ],
@@ -21,5 +24,9 @@ var classStateSpaceModel =
     [ "getOutputMap", "classStateSpaceModel.html#a3f5b07d6ae12e96cde57062cbf2a8f07", null ],
     [ "getStateIndex", "classStateSpaceModel.html#a93c6e2feb1838f13fc413ff4b12f7bbf", null ],
     [ "getStateMap", "classStateSpaceModel.html#a4f6337b477a919a07cd7a64ab2208cf9", null ],
-    [ "printMapping", "classStateSpaceModel.html#af48a33902826b5c08054be4a564555fa", null ]
+    [ "numberOfScalarStates", "classStateSpaceModel.html#a6dcf9c163f2b722ce4b816a483974367", null ],
+    [ "printMapping", "classStateSpaceModel.html#af48a33902826b5c08054be4a564555fa", null ],
+    [ "requireTimeDomainModels", "classStateSpaceModel.html#abdf5c2ac54935d0efbce31fe948245f8", null ],
+    [ "setConstraintDecay", "classStateSpaceModel.html#a4feb53e51216342ee40f6d1585d81800", null ],
+    [ "writeCSV", "classStateSpaceModel.html#acf93fb356d2050ad406083e3d0cbbf77", null ]
 ];

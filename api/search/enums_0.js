@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['kinsolstrategy_0',['KINSOLStrategy',['../Differential__equations_8h.html#acfe44c04a6df4ea00b10689f146660ab',1,'Differential_equations.h']]]
+  ['dloop_0',['DLoop',['../classgsc_1_1GridConverterCore.html#abe12faf893adf63cdfcdf6cb2b67b99c',1,'gsc::GridConverterCore']]]
 ];

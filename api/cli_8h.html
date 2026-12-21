@@ -95,7 +95,8 @@ $(function(){initNavTree('cli_8h.html','',''); });
 
 <p>Command-line interface for the unified Harmony executable.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;filesystem&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="Repo__paths_8h_source.html">core/Repo_paths.h</a>&quot;</code><br />
+<code>#include &lt;filesystem&gt;</code><br />
 <code>#include &lt;functional&gt;</code><br />
 <code>#include &lt;optional&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
@@ -105,17 +106,21 @@ Include dependency graph for cli.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="cli_8h__incl.png" border="0" usemap="#aharmony_2src_2ui_2cli_8h" loading="lazy" alt=""/></div>
 <map name="aharmony_2src_2ui_2cli_8h" id="aharmony_2src_2ui_2cli_8h">
-<area shape="rect" title="Command&#45;line interface for the unified Harmony executable." alt="" coords="191,5,341,33"/>
-<area shape="rect" title=" " alt="" coords="5,81,95,109"/>
-<area shape="poly" title=" " alt="" coords="228,36,104,78,102,73,227,31"/>
-<area shape="rect" title=" " alt="" coords="119,81,205,109"/>
-<area shape="poly" title=" " alt="" coords="250,33,194,74,191,70,245,34"/>
-<area shape="rect" title=" " alt="" coords="229,81,303,109"/>
-<area shape="poly" title=" " alt="" coords="268,32,268,67,264,64,264,35"/>
-<area shape="rect" title=" " alt="" coords="328,81,386,109"/>
-<area shape="poly" title=" " alt="" coords="283,31,331,71,326,71,281,36"/>
-<area shape="rect" title=" " alt="" coords="410,81,472,109"/>
-<area shape="poly" title=" " alt="" coords="298,31,398,75,393,75,297,36"/>
+<area shape="rect" title="Command&#45;line interface for the unified Harmony executable." alt="" coords="230,5,379,33"/>
+<area shape="rect" href="Repo__paths_8h.html" title="Locating the Harmony repository (bundled data, examples) from the working directory or the executable..." alt="" coords="86,81,227,109"/>
+<area shape="poly" title=" " alt="" coords="276,35,198,76,195,72,281,32"/>
+<area shape="rect" title=" " alt="" coords="5,157,95,184"/>
+<area shape="poly" title=" " alt="" coords="227,23,190,30,149,40,110,58,76,83,66,96,60,111,53,142,48,140,55,109,62,93,72,79,107,53,147,35,189,24,232,20"/>
+<area shape="rect" title=" " alt="" coords="173,157,247,184"/>
+<area shape="poly" title=" " alt="" coords="299,32,228,145,224,142,294,34"/>
+<area shape="rect" title=" " alt="" coords="302,81,388,109"/>
+<area shape="poly" title=" " alt="" coords="313,31,333,68,328,67,311,36"/>
+<area shape="rect" title=" " alt="" coords="412,81,470,109"/>
+<area shape="poly" title=" " alt="" coords="329,31,406,73,400,74,329,36"/>
+<area shape="rect" title=" " alt="" coords="494,81,556,109"/>
+<area shape="poly" title=" " alt="" coords="344,31,481,78,476,79,344,36"/>
+<area shape="poly" title=" " alt="" coords="140,109,83,150,80,146,135,110"/>
+<area shape="poly" title=" " alt="" coords="167,107,194,144,189,144,165,112"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -150,10 +155,6 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a8367af4baef461be667a9c6f66792e35" id="r_a8367af4baef461be667a9c6f66792e35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8367af4baef461be667a9c6f66792e35">initCliPaths</a> (const char *argv0)</td></tr>
-<tr class="memdesc:a8367af4baef461be667a9c6f66792e35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve executable location for repo-root detection (call once from main).  <br /></td></tr>
-<tr class="memitem:a241a969979b55a90942d1358995fa0bc" id="r_a241a969979b55a90942d1358995fa0bc"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::filesystem::path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a241a969979b55a90942d1358995fa0bc">harmonyRepoRoot</a> ()</td></tr>
-<tr class="memdesc:a241a969979b55a90942d1358995fa0bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detected Harmony repository root, if any.  <br /></td></tr>
 <tr class="memitem:a2d6110b13347a3cfee48a356c72ebdb5" id="r_a2d6110b13347a3cfee48a356c72ebdb5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structCliOptions.html">CliOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d6110b13347a3cfee48a356c72ebdb5">parseCli</a> (int argc, char *argv[])</td></tr>
 <tr class="memdesc:a2d6110b13347a3cfee48a356c72ebdb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parse argc/argv into <a class="el" href="structCliOptions.html">CliOptions</a>.  <br /></td></tr>
 <tr class="memitem:a80fdd37ab6e72bf44101101bda7e4d5f" id="r_a80fdd37ab6e72bf44101101bda7e4d5f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80fdd37ab6e72bf44101101bda7e4d5f">printCliHelp</a> ()</td></tr>
@@ -168,10 +169,13 @@ Functions</h2></td></tr>
 <tr class="memdesc:a8f0d8d7355db8e9e56a012ea1099dd29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Discover <span class="tt">.json</span> files under <code class="param">searchPaths</code> (sorted, unique).  <br /></td></tr>
 <tr class="memitem:a7c2ec5fd4fae4fe68f63391c0b0991ab" id="r_a7c2ec5fd4fae4fe68f63391c0b0991ab"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c2ec5fd4fae4fe68f63391c0b0991ab">validateJsonFile</a> (const std::filesystem::path &amp;jsonPath, std::string &amp;errorOut)</td></tr>
 <tr class="memdesc:a7c2ec5fd4fae4fe68f63391c0b0991ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parse and schema-validate a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file.  <br /></td></tr>
+<tr class="memitem:a151f8c35434d0cea3708987578e4e962" id="r_a151f8c35434d0cea3708987578e4e962"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a151f8c35434d0cea3708987578e4e962">validateJsonFile</a> (const std::filesystem::path &amp;jsonPath, const std::vector&lt; std::string &gt; &amp;overrides, std::string &amp;errorOut)</td></tr>
+<tr class="memdesc:a151f8c35434d0cea3708987578e4e962"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parse, apply <span class="tt">--set</span> overrides, and schema-validate a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file.  <br /></td></tr>
 <tr class="memitem:ae4995b2ac0843ce6a07a81221670da6b" id="r_ae4995b2ac0843ce6a07a81221670da6b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4995b2ac0843ce6a07a81221670da6b">runCppExample</a> (const std::string &amp;name, bool plot, bool verbose, bool waitForPlotClose=true)</td></tr>
 <tr class="memdesc:ae4995b2ac0843ce6a07a81221670da6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a named C++ example.  <br /></td></tr>
-<tr class="memitem:a25c5e370adb89ad16ef80acf7c62d144" id="r_a25c5e370adb89ad16ef80acf7c62d144"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25c5e370adb89ad16ef80acf7c62d144">runJsonSimulation</a> (const std::filesystem::path &amp;jsonPath, bool verbose, bool plot=true, bool waitForPlotClose=true)</td></tr>
-<tr class="memdesc:a25c5e370adb89ad16ef80acf7c62d144"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file.  <br /></td></tr>
+<tr class="memitem:a4f416af9eb4b64c52538c967275d1850" id="r_a4f416af9eb4b64c52538c967275d1850"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f416af9eb4b64c52538c967275d1850">printStateNames</a> (const std::filesystem::path &amp;jsonPath, const std::vector&lt; std::string &gt; &amp;overrides={})</td></tr>
+<tr class="memdesc:a4f416af9eb4b64c52538c967275d1850"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file.  <br /></td></tr>
+<tr class="memitem:ac18f568bf440050cbd8abdc5914af0e6" id="r_ac18f568bf440050cbd8abdc5914af0e6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac18f568bf440050cbd8abdc5914af0e6">runJsonSimulation</a> (const std::filesystem::path &amp;jsonPath, bool verbose, bool plot=true, bool waitForPlotClose=true, const std::vector&lt; std::string &gt; &amp;overrides={})</td></tr>
 <tr class="memitem:a984519df5de2a6c95eea7b221669f98a" id="r_a984519df5de2a6c95eea7b221669f98a"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::filesystem::path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a984519df5de2a6c95eea7b221669f98a">builtinJsonSearchPaths</a> ()</td></tr>
 <tr class="memdesc:a984519df5de2a6c95eea7b221669f98a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Built-in <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> search directories (used when env/CLI overrides are unset).  <br /></td></tr>
 <tr class="memitem:a8633df3404a68d2d27ec7fd677ebde9f" id="r_a8633df3404a68d2d27ec7fd677ebde9f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::filesystem::path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8633df3404a68d2d27ec7fd677ebde9f">jsonSearchPathsFromEnvironment</a> ()</td></tr>
@@ -298,48 +302,6 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a241a969979b55a90942d1358995fa0bc" name="a241a969979b55a90942d1358995fa0bc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a241a969979b55a90942d1358995fa0bc">&#9670;&#160;</a></span>harmonyRepoRoot()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::optional&lt; std::filesystem::path &gt; harmonyRepoRoot </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Detected Harmony repository root, if any. </p>
-
-<p class="reference">Referenced by <a class="el" href="cli_8cpp.html#a1e18d2799f4fb059ce260c2ec2f26975">listJsonFiles()</a>, <a class="el" href="cli_8cpp.html#ad58600dbb9c295187e7fa4a13fd5484c">printJsonNotFoundHelp()</a>, and <a class="el" href="cli_8cpp.html#a2fffee35967258fe2f87385a8f47a9e9">resolveJsonPath()</a>.</p>
-
-</div>
-</div>
-<a id="a8367af4baef461be667a9c6f66792e35" name="a8367af4baef461be667a9c6f66792e35"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8367af4baef461be667a9c6f66792e35">&#9670;&#160;</a></span>initCliPaths()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void initCliPaths </td>
-          <td>(</td>
-          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>argv0</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Resolve executable location for repo-root detection (call once from main). </p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>, and <a class="el" href="harmony__launcher_8cpp.html#abc5fee331b7d5838f14231e840939f1f">runHarmonyLauncher()</a>.</p>
-
-</div>
-</div>
 <a id="a8633df3404a68d2d27ec7fd677ebde9f" name="a8633df3404a68d2d27ec7fd677ebde9f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8633df3404a68d2d27ec7fd677ebde9f">&#9670;&#160;</a></span>jsonSearchPathsFromEnvironment()</h2>
 
@@ -401,7 +363,7 @@ Functions</h2></td></tr>
 
 <p>List <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> files found under configured search paths. </p>
 
-<p class="reference">References <a class="el" href="cli_8cpp.html#a241a969979b55a90942d1358995fa0bc">harmonyRepoRoot()</a>.</p>
+<p class="reference">References <a class="el" href="Repo__paths_8cpp.html#a241a969979b55a90942d1358995fa0bc">harmonyRepoRoot()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>.</p>
 
@@ -428,7 +390,7 @@ Functions</h2></td></tr>
 
 <p>Parse argc/argv into <a class="el" href="structCliOptions.html">CliOptions</a>. </p>
 
-<p class="reference">References <a class="el" href="cli_8cpp.html#a0c05ed0f8b7f2ed65ee731b49e3542af">buildJsonSearchPaths()</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793adb4a39bf594c9fbcf318dd39ea19fed3">CliOptions::Cpp</a>, <a class="el" href="structCliOptions.html#aed8b6fcaf76cf98cc9b04022b0315272">CliOptions::extraSearchPaths</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793a6a26f548831e6a8c26bfbbd9f6ec61e0">CliOptions::Help</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793aeed8d85b888a6c015834240885ee6333">CliOptions::Json</a>, <a class="el" href="structCliOptions.html#a66d06f615dea35dd4467b842a3e31279">CliOptions::jsonPathOverrides</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793a4a22da63680ee6e5aa507d8dbda7d278">CliOptions::ListCpp</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793a783cfb3b8f5701f847b08491e7390160">CliOptions::ListJson</a>, <a class="el" href="structCliOptions.html#ab8d2244084eda846beddca403f0fc70d">CliOptions::mode</a>, <a class="el" href="structCliOptions.html#aaaa587ace1d54271cd6f08e17571ec77">CliOptions::plot</a>, <a class="el" href="structCliOptions.html#a68fac1fc80842e7904d6128db6c980bb">CliOptions::searchPaths</a>, <a class="el" href="structCliOptions.html#af927e002c304d96310a6594d329069e4">CliOptions::target</a>, and <a class="el" href="structCliOptions.html#a6e1a73bd28679f73cacf36961c57c7d7">CliOptions::verbose</a>.</p>
+<p class="reference">References <a class="el" href="namespaceopf.html#a9286e61abfc33c3cb50b38deb7562e00">opf::availableSolvers()</a>, <a class="el" href="cli_8cpp.html#a0c05ed0f8b7f2ed65ee731b49e3542af">buildJsonSearchPaths()</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793adb4a39bf594c9fbcf318dd39ea19fed3">CliOptions::Cpp</a>, <a class="el" href="structCliOptions.html#aed8b6fcaf76cf98cc9b04022b0315272">CliOptions::extraSearchPaths</a>, <a class="el" href="namespaceopf.html#aac46658584e31ceb0aee6e2e0b2128b4">opf::gurobiLibraryFound()</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793a6a26f548831e6a8c26bfbbd9f6ec61e0">CliOptions::Help</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793aeed8d85b888a6c015834240885ee6333">CliOptions::Json</a>, <a class="el" href="structCliOptions.html#a66d06f615dea35dd4467b842a3e31279">CliOptions::jsonPathOverrides</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793a4a22da63680ee6e5aa507d8dbda7d278">CliOptions::ListCpp</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793a783cfb3b8f5701f847b08491e7390160">CliOptions::ListJson</a>, <a class="el" href="structCliOptions.html#ab8d2244084eda846beddca403f0fc70d">CliOptions::mode</a>, <a class="el" href="structCliOptions.html#a9e1f118154d522e24382ef4af18a47dc">CliOptions::overrides</a>, <a class="el" href="structCliOptions.html#aaaa587ace1d54271cd6f08e17571ec77">CliOptions::plot</a>, <a class="el" href="structCliOptions.html#a68fac1fc80842e7904d6128db6c980bb">CliOptions::searchPaths</a>, <a class="el" href="namespaceharmony__output.html#ac7d0067012285e5e664f4da2786da739">harmony_output::setCsvPrecision()</a>, <a class="el" href="namespaceopf.html#a2ca059a4d6a26ac148c38ff729271b39">opf::setDefaultSolver()</a>, <a class="el" href="namespaceharmony__output.html#ae51b4855be2e37e3337dab17cb002b0c">harmony_output::setDirectory()</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793a0ec5c74d6896d0a5d198bb75cef994be">CliOptions::StateNames</a>, <a class="el" href="structCliOptions.html#af927e002c304d96310a6594d329069e4">CliOptions::target</a>, <a class="el" href="structCliOptions.html#aaa0a4fbef8bcbf14766325348f28b793aad3d06d03d94223fa652babc913de686">CliOptions::Validate</a>, and <a class="el" href="structCliOptions.html#a6e1a73bd28679f73cacf36961c57c7d7">CliOptions::verbose</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>.</p>
 
@@ -478,7 +440,42 @@ Functions</h2></td></tr>
 
 <p>Print why a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> file was not found (search paths, repo root, env). </p>
 
-<p class="reference">References <a class="el" href="cli_8cpp.html#a241a969979b55a90942d1358995fa0bc">harmonyRepoRoot()</a>.</p>
+<p class="reference">References <a class="el" href="Repo__paths_8cpp.html#a241a969979b55a90942d1358995fa0bc">harmonyRepoRoot()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>.</p>
+
+</div>
+</div>
+<a id="a4f416af9eb4b64c52538c967275d1850" name="a4f416af9eb4b64c52538c967275d1850"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f416af9eb4b64c52538c967275d1850">&#9670;&#160;</a></span>printStateNames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int printStateNames </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>jsonPath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>overrides</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Run a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file. </p>
+<dl class="section return"><dt>Returns</dt><dd>0 on success, non-zero on failure. </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">waitForPlotClose</td><td>When true (CLI default), block until the plot window closes.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Build the network of a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> file and print the <a class="el" href="classDQsym.html" title="Orchestrates phasor-domain dynamic simulation of an AC/DC network.">DQsym</a> plant state names as <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> ({"&lt;id&gt;": ["x0 name", ...]}); used by the web GUI's state-event editor. </p><dl class="section return"><dt>Returns</dt><dd>0 on success. </dd></dl>
+
+<p class="reference">References <a class="el" href="namespaceharmony__json.html#ad2f040ec7ca1858f1ec107565034ae6e">harmony_json::applyOverrides()</a>, <a class="el" href="classSimulationBuilder.html#a67d8582dac04d2ac5199f732d6e8ed97">SimulationBuilder::buildFromJSON()</a>, and <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>.</p>
 
@@ -505,7 +502,7 @@ Functions</h2></td></tr>
 
 <p>Resolve a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> path (absolute, relative, or filename in search paths). </p>
 
-<p class="reference">References <a class="el" href="cli_8cpp.html#a241a969979b55a90942d1358995fa0bc">harmonyRepoRoot()</a>.</p>
+<p class="reference">References <a class="el" href="Repo__paths_8cpp.html#a241a969979b55a90942d1358995fa0bc">harmonyRepoRoot()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>.</p>
 
@@ -555,8 +552,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a25c5e370adb89ad16ef80acf7c62d144" name="a25c5e370adb89ad16ef80acf7c62d144"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25c5e370adb89ad16ef80acf7c62d144">&#9670;&#160;</a></span>runJsonSimulation()</h2>
+<a id="ac18f568bf440050cbd8abdc5914af0e6" name="ac18f568bf440050cbd8abdc5914af0e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac18f568bf440050cbd8abdc5914af0e6">&#9670;&#160;</a></span>runJsonSimulation()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -579,28 +576,60 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>waitForPlotClose</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>waitForPlotClose</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>overrides</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Run a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file. </p>
-<dl class="section return"><dt>Returns</dt><dd>0 on success, non-zero on failure. </dd></dl>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">waitForPlotClose</td><td>When true (CLI default), block until the plot window closes. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classSimulationBuilder.html#a67d8582dac04d2ac5199f732d6e8ed97">SimulationBuilder::buildFromJSON()</a>, <a class="el" href="classNetwork.html#a30e8692e80602031ead9b8b8f3c795ea">Network::printConnections()</a>, <a class="el" href="classNetwork.html#a90d2c80dffac4a97e855d3f12097df87">Network::printElements()</a>, <a class="el" href="classSimulationBuilder.html#a90e41e19a893e11b689e17a848916b7a">SimulationBuilder::runComputationsWithStatus()</a>, <a class="el" href="Visualization_8cpp.html#aae0aeeda0d1d629f431d26a365cc2098">visualization_is_running()</a>, and <a class="el" href="Visualization_8cpp.html#ac0e774a9a69b6bb925ca5b4558160189">visualization_wait()</a>.</p>
+<p class="reference">References <a class="el" href="namespaceharmony__json.html#ad2f040ec7ca1858f1ec107565034ae6e">harmony_json::applyOverrides()</a>, <a class="el" href="classSimulationBuilder.html#a67d8582dac04d2ac5199f732d6e8ed97">SimulationBuilder::buildFromJSON()</a>, <a class="el" href="classNetwork.html#a30e8692e80602031ead9b8b8f3c795ea">Network::printConnections()</a>, <a class="el" href="classNetwork.html#a90d2c80dffac4a97e855d3f12097df87">Network::printElements()</a>, <a class="el" href="classSimulationBuilder.html#a90e41e19a893e11b689e17a848916b7a">SimulationBuilder::runComputationsWithStatus()</a>, <a class="el" href="Visualization_8cpp.html#aae0aeeda0d1d629f431d26a365cc2098">visualization_is_running()</a>, and <a class="el" href="Visualization_8cpp.html#ac0e774a9a69b6bb925ca5b4558160189">visualization_wait()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>.</p>
 
 </div>
 </div>
+<a id="a151f8c35434d0cea3708987578e4e962" name="a151f8c35434d0cea3708987578e4e962"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a151f8c35434d0cea3708987578e4e962">&#9670;&#160;</a></span>validateJsonFile() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool validateJsonFile </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>jsonPath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>overrides</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>errorOut</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Parse, apply <span class="tt">--set</span> overrides, and schema-validate a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">overrides</td><td>Expressions from <span class="tt">--set</span> (see <a class="el" href="json__overrides_8h.html" title="Command-line overrides for JSON simulation files (--set).">json/json_overrides.h</a>). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="reference">References <a class="el" href="namespaceharmony__json.html#ad2f040ec7ca1858f1ec107565034ae6e">harmony_json::applyOverrides()</a>, and <a class="el" href="classJsonValidator.html#a07e3bd7674417ac5b450aaca046aa424">JsonValidator::validateRoot()</a>.</p>
+
+</div>
+</div>
 <a id="a7c2ec5fd4fae4fe68f63391c0b0991ab" name="a7c2ec5fd4fae4fe68f63391c0b0991ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c2ec5fd4fae4fe68f63391c0b0991ab">&#9670;&#160;</a></span>validateJsonFile()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c2ec5fd4fae4fe68f63391c0b0991ab">&#9670;&#160;</a></span>validateJsonFile() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -620,7 +649,9 @@ Functions</h2></td></tr>
 
 <p>Parse and schema-validate a <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> simulation file. </p>
 
-<p class="reference">References <a class="el" href="classJsonValidator.html#a07e3bd7674417ac5b450aaca046aa424">JsonValidator::validateRoot()</a>.</p>
+<p class="reference">References <a class="el" href="cli_8cpp.html#a7c2ec5fd4fae4fe68f63391c0b0991ab">validateJsonFile()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>, and <a class="el" href="cli_8cpp.html#a7c2ec5fd4fae4fe68f63391c0b0991ab">validateJsonFile()</a>.</p>
 
 </div>
 </div>

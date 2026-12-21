@@ -106,42 +106,38 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a0381c2cd9b0be756560e6fbac040f802"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads AC grid case data from bundled CSV files.  <br /></td></tr>
 <tr class="memitem:a8dbbe17f8156f9d92583cbe4ef1e55fe" id="r_a8dbbe17f8156f9d92583cbe4ef1e55fe"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string, Eigen::MatrixXd &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dbbe17f8156f9d92583cbe4ef1e55fe">create_dc</a> (const std::string &amp;case_name)</td></tr>
 <tr class="memdesc:a8dbbe17f8156f9d92583cbe4ef1e55fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads DC grid case data from bundled CSV files.  <br /></td></tr>
-<tr class="memitem:a6de2a36e01c2034f66d099ba7d730fb8" id="r_a6de2a36e01c2034f66d099ba7d730fb8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6de2a36e01c2034f66d099ba7d730fb8">addBusAC</a> (std::vector&lt; std::vector&lt; std::string &gt; &gt; &amp;dict_ac, <a class="el" href="classBus.html">Bus</a> *bus, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:a6de2a36e01c2034f66d099ba7d730fb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends an AC bus row to the OPF bus dictionary.  <br /></td></tr>
-<tr class="memitem:a2fe9e18534c13d1972568d06c9be6049" id="r_a2fe9e18534c13d1972568d06c9be6049"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2fe9e18534c13d1972568d06c9be6049">addBusDC</a> (std::vector&lt; std::vector&lt; std::string &gt; &gt; &amp;dict_dc, <a class="el" href="classBus.html">Bus</a> *bus, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:a2fe9e18534c13d1972568d06c9be6049"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a DC bus row to the OPF bus dictionary.  <br /></td></tr>
-<tr class="memitem:a25c910a5abd9d4f15746a975a35984d0" id="r_a25c910a5abd9d4f15746a975a35984d0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25c910a5abd9d4f15746a975a35984d0">make_BranchAC</a> (<a class="el" href="classElement.html">Element</a> *element, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:a25c910a5abd9d4f15746a975a35984d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an AC branch (line/transformer) entry to the OPF data.  <br /></td></tr>
-<tr class="memitem:a3a17f6fc14d5db5ef945a81e06a60803" id="r_a3a17f6fc14d5db5ef945a81e06a60803"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a17f6fc14d5db5ef945a81e06a60803">make_BranchDC</a> (<a class="el" href="classElement.html">Element</a> *element, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:a3a17f6fc14d5db5ef945a81e06a60803"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a DC branch entry to the OPF data.  <br /></td></tr>
-<tr class="memitem:a4c4ed48fba22845e5c30b802e4abc771" id="r_a4c4ed48fba22845e5c30b802e4abc771"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c4ed48fba22845e5c30b802e4abc771">make_Generator</a> (<a class="el" href="classElement.html">Element</a> *element, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:a4c4ed48fba22845e5c30b802e4abc771"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a synchronous generator entry to the OPF data.  <br /></td></tr>
-<tr class="memitem:ac7050032818d134a4be28da88a635760" id="r_ac7050032818d134a4be28da88a635760"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7050032818d134a4be28da88a635760">make_RES</a> (<a class="el" href="classElement.html">Element</a> *element, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:ac7050032818d134a4be28da88a635760"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a renewable energy source (RES) entry to the OPF data.  <br /></td></tr>
-<tr class="memitem:a65917c3b700322cfee7141d55de131de" id="r_a65917c3b700322cfee7141d55de131de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65917c3b700322cfee7141d55de131de">make_Load</a> (<a class="el" href="classElement.html">Element</a> *element, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:a65917c3b700322cfee7141d55de131de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a load entry to the OPF data.  <br /></td></tr>
-<tr class="memitem:a50ffdd2a1e4094659f6b6d3a9b052287" id="r_a50ffdd2a1e4094659f6b6d3a9b052287"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50ffdd2a1e4094659f6b6d3a9b052287">make_Converter</a> (<a class="el" href="classElement.html">Element</a> *element, std::map&lt; std::string, double &gt; &amp;global_params, bool print_info=false)</td></tr>
-<tr class="memdesc:a50ffdd2a1e4094659f6b6d3a9b052287"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a VSC/MMC converter entry to the OPF data.  <br /></td></tr>
 <tr class="memitem:a4d601a1cb510d456cdfe2caacc72b3cb" id="r_a4d601a1cb510d456cdfe2caacc72b3cb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF</a> (<a class="el" href="classNetwork.html">Network</a> *net, std::map&lt; std::string, double &gt; &amp;global_params, bool vscControl=true, bool writeTxt=false, bool plotResult=false, bool print_info=false, bool include_dc=true, bool MISOCP=false)</td></tr>
 <tr class="memdesc:a4d601a1cb510d456cdfe2caacc72b3cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds OPF data structures from a Harmony network and runs the solver.  <br /></td></tr>
 <tr class="memitem:a9778e60064af255bdfba88cf6eac2153" id="r_a9778e60064af255bdfba88cf6eac2153"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9778e60064af255bdfba88cf6eac2153">make_AC_OPF</a> (<a class="el" href="classNetwork.html">Network</a> *net, std::map&lt; std::string, double &gt; &amp;global_params, bool writeTxt=false, bool plotResult=false, bool print_info=false)</td></tr>
 <tr class="memdesc:a9778e60064af255bdfba88cf6eac2153"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds AC-only OPF data from a Harmony network and runs the solver.  <br /></td></tr>
-<tr class="memitem:a3d1bd3761ba6fbbd2f77d011b016cac1" id="r_a3d1bd3761ba6fbbd2f77d011b016cac1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d1bd3761ba6fbbd2f77d011b016cac1">load_params_ac</a> (const std::string &amp;acgrid_name, const std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; &amp;dataOPF)</td></tr>
-<tr class="memdesc:a3d1bd3761ba6fbbd2f77d011b016cac1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies solved AC OPF parameters back to a named AC grid.  <br /></td></tr>
-<tr class="memitem:af970b9f2769318bcaa605fe8e4770573" id="r_af970b9f2769318bcaa605fe8e4770573"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af970b9f2769318bcaa605fe8e4770573">load_params_dc</a> (const std::string &amp;dcgrid_name, const std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; &amp;dataOPF)</td></tr>
-<tr class="memdesc:af970b9f2769318bcaa605fe8e4770573"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies solved DC OPF parameters back to a named DC grid.  <br /></td></tr>
 <tr class="memitem:a184a2dcad77102442985168f421df1b2" id="r_a184a2dcad77102442985168f421df1b2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> (const std::string &amp;dc_name, const std::string &amp;ac_name, std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; *dataOPF, bool vscControl, bool writeTxt, bool plotResult, bool print_info, bool MISOCP=false)</td></tr>
 <tr class="memdesc:a184a2dcad77102442985168f421df1b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the combined AC/DC OPF optimization.  <br /></td></tr>
 <tr class="memitem:aa570b82a4d110e9029667c8cbf176a0e" id="r_aa570b82a4d110e9029667c8cbf176a0e"><td class="memItemLeft" align="right" valign="top">const auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa570b82a4d110e9029667c8cbf176a0e">getNetData</a> () const</td></tr>
 <tr class="memdesc:aa570b82a4d110e9029667c8cbf176a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the nested OPF result dictionary (read-only).  <br /></td></tr>
-<tr class="memitem:a50b23e32be195e50af385864947a9b66" id="r_a50b23e32be195e50af385864947a9b66"><td class="memItemLeft" align="right" valign="top">auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50b23e32be195e50af385864947a9b66">getNetData</a> ()</td></tr>
-<tr class="memdesc:a50b23e32be195e50af385864947a9b66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the nested OPF result dictionary (mutable).  <br /></td></tr>
-<tr class="memitem:ac30951a903e3dbdc4fb918e447a03213" id="r_ac30951a903e3dbdc4fb918e447a03213"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structDCBusResult.html">DCBusResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac30951a903e3dbdc4fb918e447a03213">getDCBusResult</a> (const std::string &amp;dcBusName, const std::map&lt; std::string, double &gt; &amp;global_params) const</td></tr>
-<tr class="memdesc:ac30951a903e3dbdc4fb918e447a03213"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves solved DC bus quantities by name.  <br /></td></tr>
 <tr class="memitem:a10b1736ea3914fe3cd2cbbf189ef605f" id="r_a10b1736ea3914fe3cd2cbbf189ef605f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10b1736ea3914fe3cd2cbbf189ef605f">opfSolved</a> () const</td></tr>
 <tr class="memdesc:a10b1736ea3914fe3cd2cbbf189ef605f"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> completed with a usable solution.  <br /></td></tr>
+<tr class="memitem:a30f10f5c7645b5285da665bcfe7ae6b2" id="r_a30f10f5c7645b5285da665bcfe7ae6b2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30f10f5c7645b5285da665bcfe7ae6b2">setSolver</a> (const std::string &amp;name)</td></tr>
+<tr class="memdesc:a30f10f5c7645b5285da665bcfe7ae6b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">OPF solver: "gurobi", "clarabel", "scip", "ipopt", or "auto" (default).  <br /></td></tr>
+<tr class="memitem:aabb4c877b40d85ffd1d2220464bd1cd0" id="r_aabb4c877b40d85ffd1d2220464bd1cd0"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabb4c877b40d85ffd1d2220464bd1cd0">solver</a> () const</td></tr>
+<tr class="memitem:ad13aa34cca0d3cb6032f1d2cf44cfd10" id="r_ad13aa34cca0d3cb6032f1d2cf44cfd10"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad13aa34cca0d3cb6032f1d2cf44cfd10">solverUsed</a> () const</td></tr>
+<tr class="memdesc:ad13aa34cca0d3cb6032f1d2cf44cfd10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Solver of the last <a class="el" href="#a184a2dcad77102442985168f421df1b2" title="Runs the combined AC/DC OPF optimization.">solve_opf()</a>.  <br /></td></tr>
 <tr class="memitem:a9ded9e22788334876cf8bd11dd93682f" id="r_a9ded9e22788334876cf8bd11dd93682f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ded9e22788334876cf8bd11dd93682f">totalGenerationCost</a> () const</td></tr>
 <tr class="memdesc:a9ded9e22788334876cf8bd11dd93682f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Objective value of the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a>, in $/h.  <br /></td></tr>
+<tr class="memitem:a14539a8e6e46a6dc3dbed13f2cee70b9" id="r_a14539a8e6e46a6dc3dbed13f2cee70b9"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structOpfExactness.html">OpfExactness</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14539a8e6e46a6dc3dbed13f2cee70b9">exactness</a> () const</td></tr>
+<tr class="memdesc:a14539a8e6e46a6dc3dbed13f2cee70b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exactness measures of the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> (also printed and written to opf_exactness.csv).  <br /></td></tr>
+<tr class="memitem:a5f3c74e8c4bffa6404b329549268f5d2" id="r_a5f3c74e8c4bffa6404b329549268f5d2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f3c74e8c4bffa6404b329549268f5d2">setAcPolish</a> (bool on)</td></tr>
+<tr class="memdesc:a5f3c74e8c4bffa6404b329549268f5d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">After the solve, run an AC power flow (Newton) at the OPF dispatch and report that point instead of the relaxed one when it converges: generator buses keep the OPF voltage and P, the angle reference takes the balance, the other injections are those of the OPF.  <br /></td></tr>
+<tr class="memitem:a100d02057891c986c0c1125397cddd61" id="r_a100d02057891c986c0c1125397cddd61"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a100d02057891c986c0c1125397cddd61">setExactAc</a> (bool on)</td></tr>
+<tr class="memdesc:a100d02057891c986c0c1125397cddd61"><td class="mdescLeft">&#160;</td><td class="mdescRight">After the relaxation, solve the exact AC OPF (the same model with the AC and DC equations in place of the cones) with Ipopt, started at the relaxed point, and report its solution when it solves: an AC-feasible point inside all limits.  <br /></td></tr>
+<tr class="memitem:ab5e11ee66a2b734ac610bc2de7d1dd79" id="r_ab5e11ee66a2b734ac610bc2de7d1dd79"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5e11ee66a2b734ac610bc2de7d1dd79">setTimeLimit</a> (double seconds)</td></tr>
+<tr class="memdesc:ab5e11ee66a2b734ac610bc2de7d1dd79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Time limit of each OPF solver in seconds (default 600; values &lt;= 0 keep the default).  <br /></td></tr>
+<tr class="memitem:a32cca1d1badc44220d1cabd335c08951" id="r_a32cca1d1badc44220d1cabd335c08951"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classopf_1_1PairTable.html">opf::PairTable</a>&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32cca1d1badc44220d1cabd335c08951">acPairFlowP</a> (int ng) const</td></tr>
+<tr class="memdesc:a32cca1d1badc44220d1cabd335c08951"><td class="mdescLeft">&#160;</td><td class="mdescRight">AC flows of the last solve summed per bus pair (from row bus to column bus), pu; grid ng (0-based).  <br /></td></tr>
+<tr class="memitem:ae6e9f368b4d3458ff339fd58dbd3a9a5" id="r_ae6e9f368b4d3458ff339fd58dbd3a9a5"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classopf_1_1PairTable.html">opf::PairTable</a>&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6e9f368b4d3458ff339fd58dbd3a9a5">acPairFlowQ</a> (int ng) const</td></tr>
+<tr class="memitem:a837fc680c7651a448a2d0e3a72e880a9" id="r_a837fc680c7651a448a2d0e3a72e880a9"><td class="memItemLeft" align="right" valign="top">const Eigen::VectorXd &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a837fc680c7651a448a2d0e3a72e880a9">acBusInjectionP</a> (int ng) const</td></tr>
+<tr class="memdesc:a837fc680c7651a448a2d0e3a72e880a9"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="network_8h.html#a7ba97a2e8a0c5a31c1f7bf7359beaa27" title="Maps each bus to the elements connected at its terminals.">Net</a> AC injection of each bus at the reported point (pu) and squared voltage magnitude; grid ng.  <br /></td></tr>
+<tr class="memitem:ab63d116f0327a9d47c875735a1d109d8" id="r_ab63d116f0327a9d47c875735a1d109d8"><td class="memItemLeft" align="right" valign="top">const Eigen::VectorXd &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab63d116f0327a9d47c875735a1d109d8">acBusInjectionQ</a> (int ng) const</td></tr>
+<tr class="memitem:acfecbd446442468bc83f1b6465be8376" id="r_acfecbd446442468bc83f1b6465be8376"><td class="memItemLeft" align="right" valign="top">const Eigen::VectorXd &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acfecbd446442468bc83f1b6465be8376">acBusVoltageSquared</a> (int ng) const</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Combined AC/DC optimal power flow solver. </p>
@@ -177,117 +173,132 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a6de2a36e01c2034f66d099ba7d730fb8" name="a6de2a36e01c2034f66d099ba7d730fb8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6de2a36e01c2034f66d099ba7d730fb8">&#9670;&#160;</a></span>addBusAC()</h2>
+<a id="a837fc680c7651a448a2d0e3a72e880a9" name="a837fc680c7651a448a2d0e3a72e880a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a837fc680c7651a448a2d0e3a72e880a9">&#9670;&#160;</a></span>acBusInjectionP()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void PowerFlow::addBusAC </td>
+          <td class="memname">const Eigen::VectorXd &amp; PowerFlow::acBusInjectionP </td>
           <td>(</td>
-          <td class="paramtype">std::vector&lt; std::vector&lt; std::string &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dict_ac</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classBus.html">Bus</a> *</td>          <td class="paramname"><span class="paramname"><em>bus</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ng</em></span></td><td>)</td>
+          <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>Appends an AC bus row to the OPF bus dictionary. </p>
-<p>Add an AC bus entry to the system data table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">dict_ac</td><td>AC bus table being assembled. </td></tr>
-    <tr><td class="paramname">bus</td><td>Harmony bus object. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters (base MVA, etc.). </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Creates a new AC bus in <span class="tt">data["busAC"]</span>, initializes default parameters, and updates the bus dictionary <span class="tt">dict_ac</span> and mapping <span class="tt">busName2Id_</span>.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">dict_ac</td><td>AC bus dictionary. </td></tr>
-    <tr><td class="paramname">bus</td><td>Pointer to the <a class="el" href="classBus.html" title="A network node connecting one or more element terminals.">Bus</a> object. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print formatted bus data. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classBus.html#ac1caf02f4f150636582513317ad1305d">Bus::computePowerFlowAC()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
+<p><a class="el" href="network_8h.html#a7ba97a2e8a0c5a31c1f7bf7359beaa27" title="Maps each bus to the elements connected at its terminals.">Net</a> AC injection of each bus at the reported point (pu) and squared voltage magnitude; grid ng. </p>
 
 </div>
 </div>
-<a id="a2fe9e18534c13d1972568d06c9be6049" name="a2fe9e18534c13d1972568d06c9be6049"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2fe9e18534c13d1972568d06c9be6049">&#9670;&#160;</a></span>addBusDC()</h2>
+<a id="ab63d116f0327a9d47c875735a1d109d8" name="ab63d116f0327a9d47c875735a1d109d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab63d116f0327a9d47c875735a1d109d8">&#9670;&#160;</a></span>acBusInjectionQ()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void PowerFlow::addBusDC </td>
+          <td class="memname">const Eigen::VectorXd &amp; PowerFlow::acBusInjectionQ </td>
           <td>(</td>
-          <td class="paramtype">std::vector&lt; std::vector&lt; std::string &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dict_dc</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classBus.html">Bus</a> *</td>          <td class="paramname"><span class="paramname"><em>bus</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ng</em></span></td><td>)</td>
+          <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>Appends a DC bus row to the OPF bus dictionary. </p>
-<p>Add a DC bus entry to the system data table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">dict_dc</td><td>DC bus table being assembled. </td></tr>
-    <tr><td class="paramname">bus</td><td>Harmony bus object. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Creates and initializes a new DC bus in <span class="tt">data["busDC"]</span> with default parameters, The function also updates the DC bus dictionary <span class="tt">dict_dc</span> and mapping <span class="tt">busName2Id_</span>.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">dict_dc</td><td>DC bus dictionary. </td></tr>
-    <tr><td class="paramname">bus</td><td>Pointer to the <a class="el" href="classBus.html" title="A network node connecting one or more element terminals.">Bus</a> object. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print formatted DC bus data. </td></tr>
-  </table>
-  </dd>
-</dl>
+</div>
+</div>
+<a id="acfecbd446442468bc83f1b6465be8376" name="acfecbd446442468bc83f1b6465be8376"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfecbd446442468bc83f1b6465be8376">&#9670;&#160;</a></span>acBusVoltageSquared()</h2>
 
-<p class="reference">References <a class="el" href="classBus.html#a35e9f67bb195671668cfd3ad01aa6c99">Bus::computePowerFlowDC()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const Eigen::VectorXd &amp; PowerFlow::acBusVoltageSquared </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ng</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
+</div>
+</div>
+<a id="a32cca1d1badc44220d1cabd335c08951" name="a32cca1d1badc44220d1cabd335c08951"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32cca1d1badc44220d1cabd335c08951">&#9670;&#160;</a></span>acPairFlowP()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classopf_1_1PairTable.html">opf::PairTable</a>&lt; double &gt; &amp; PowerFlow::acPairFlowP </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ng</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>AC flows of the last solve summed per bus pair (from row bus to column bus), pu; grid ng (0-based). </p>
+
+</div>
+</div>
+<a id="ae6e9f368b4d3458ff339fd58dbd3a9a5" name="ae6e9f368b4d3458ff339fd58dbd3a9a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6e9f368b4d3458ff339fd58dbd3a9a5">&#9670;&#160;</a></span>acPairFlowQ()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classopf_1_1PairTable.html">opf::PairTable</a>&lt; double &gt; &amp; PowerFlow::acPairFlowQ </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ng</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -315,8 +326,6 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Map of matrix name to data (bus, branch, gen, gencost, res). </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="#a3d1bd3761ba6fbbd2f77d011b016cac1">load_params_ac()</a>.</p>
-
 </div>
 </div>
 <a id="a8dbbe17f8156f9d92583cbe4ef1e55fe" name="a8dbbe17f8156f9d92583cbe4ef1e55fe"></a>
@@ -343,45 +352,10 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Map of matrix name to data (bus, branch, conv). </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="#af970b9f2769318bcaa605fe8e4770573">load_params_dc()</a>.</p>
-
 </div>
 </div>
-<a id="ac30951a903e3dbdc4fb918e447a03213" name="ac30951a903e3dbdc4fb918e447a03213"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac30951a903e3dbdc4fb918e447a03213">&#9670;&#160;</a></span>getDCBusResult()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="structDCBusResult.html">DCBusResult</a> PowerFlow::getDCBusResult </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>dcBusName</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>&#160;) const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Retrieves solved DC bus quantities by name. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">dcBusName</td><td>Name of the DC bus. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters (base values, polarity). </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Populated <a class="el" href="structDCBusResult.html" title="Per-bus DC-side OPF solution quantities.">DCBusResult</a> structure. </dd></dl>
-
-<p class="reference">References <a class="el" href="structDCBusResult.html#a4a6a6778faa5c5adb6f1c47bc87afc8a">DCBusResult::busIndex</a>, <a class="el" href="structDCBusResult.html#a8197974d63c49a78ffd04f8daeb93dd0">DCBusResult::busName</a>, <a class="el" href="structDCBusResult.html#a2ed63a3bf846feaa67a6b2876ea979e5">DCBusResult::pc</a>, <a class="el" href="structDCBusResult.html#adebf76eaaf520d30717186036a1beae4">DCBusResult::pn</a>, <a class="el" href="structDCBusResult.html#a751aa9ff14b494dc986bc106cb51b935">DCBusResult::ps</a>, <a class="el" href="structDCBusResult.html#ae816e4807a4233f7bde4b44f91a3c80c">DCBusResult::qc</a>, <a class="el" href="structDCBusResult.html#a74e9b7e356ca4a97b31c4746b2345e05">DCBusResult::qs</a>, <a class="el" href="structDCBusResult.html#a925fbf31f1ecffbe044ec0c894847cfe">DCBusResult::thetac</a>, <a class="el" href="structDCBusResult.html#a71de5783f0deec59730facf8340ac394">DCBusResult::thetas</a>, <a class="el" href="structDCBusResult.html#a92005e86ee7d6bc837ad87c6e171e1ea">DCBusResult::vc</a>, <a class="el" href="structDCBusResult.html#aad81d499718201d19335f6a1ff5b5a59">DCBusResult::vn</a>, and <a class="el" href="structDCBusResult.html#af1e79322a3d26dcaf355e6142e165652">DCBusResult::vs</a>.</p>
-
-</div>
-</div>
-<a id="a50b23e32be195e50af385864947a9b66" name="a50b23e32be195e50af385864947a9b66"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50b23e32be195e50af385864947a9b66">&#9670;&#160;</a></span>getNetData() <span class="overload">[1/2]</span></h2>
+<a id="a14539a8e6e46a6dc3dbed13f2cee70b9" name="a14539a8e6e46a6dc3dbed13f2cee70b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14539a8e6e46a6dc3dbed13f2cee70b9">&#9670;&#160;</a></span>exactness()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -390,10 +364,10 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">auto &amp; PowerFlow::getNetData </td>
+          <td class="memname">const <a class="el" href="structOpfExactness.html">OpfExactness</a> &amp; PowerFlow::exactness </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
+          <td> const</td>
         </tr>
       </table>
   </td>
@@ -403,13 +377,12 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Returns the nested OPF result dictionary (mutable). </p>
-<dl class="section return"><dt>Returns</dt><dd>Reference to the result data map. </dd></dl>
+<p>Exactness measures of the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> (also printed and written to opf_exactness.csv). </p>
 
 </div>
 </div>
 <a id="aa570b82a4d110e9029667c8cbf176a0e" name="aa570b82a4d110e9029667c8cbf176a0e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa570b82a4d110e9029667c8cbf176a0e">&#9670;&#160;</a></span>getNetData() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa570b82a4d110e9029667c8cbf176a0e">&#9670;&#160;</a></span>getNetData()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -433,104 +406,6 @@ Public Member Functions</h2></td></tr>
 
 <p>Returns the nested OPF result dictionary (read-only). </p>
 <dl class="section return"><dt>Returns</dt><dd>Map of grid → element → parameter → value. </dd></dl>
-
-</div>
-</div>
-<a id="a3d1bd3761ba6fbbd2f77d011b016cac1" name="a3d1bd3761ba6fbbd2f77d011b016cac1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3d1bd3761ba6fbbd2f77d011b016cac1">&#9670;&#160;</a></span>load_params_ac()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::load_params_ac </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>acgrid_name</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dataOPF</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Applies solved AC OPF parameters back to a named AC grid. </p>
-<p>========================================== debug end</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">acgrid_name</td><td>Name of the AC sub-grid. </td></tr>
-    <tr><td class="paramname">dataOPF</td><td>Solved OPF data matrices.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p><a class="el" href="classLoad.html" title="Load with resistive, inductive, and capacitive components in series.">Load</a> and preprocess AC network parameters for OPF formulation.</p>
-<p>This function loads AC-side network data either from a predefined AC test case or from an externally constructed OPF data map. The loaded data include AC bus, branch, generator, generator cost, and renewable energy source (RES) information.</p>
-<p>After loading the data, the function identifies the number of AC grids based on the grid identifier stored in the bus data. It then partitions the full AC network dataset into individual AC subsystems and initializes the corresponding member variables used by the OPF model.</p>
-<p>For each AC grid, the function extracts local buses, branches, generators, generation costs, RES units, active/reactive loads, branch terminal indices, reference bus information, and bus-index mapping. It also builds the AC bus admittance matrix and stores its real and imaginary parts for later use in the OPF constraints.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">acgrid_name</td><td>Name of the predefined AC grid case to be loaded when <span class="tt">dataOPF</span> is empty. </td></tr>
-    <tr><td class="paramname">dataOPF</td><td>Optional OPF input data map. If non-empty, AC data are loaded directly from this map instead of external files.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section note"><dt>Note</dt><dd>The function assumes that the last column of <span class="tt">busAC</span> and <span class="tt">branchAC</span> stores the AC grid identifier, that column 21 of <span class="tt">genAC</span> stores the generator grid identifier, and that column 11 of <span class="tt">resAC</span> stores the RES grid identifier.</dd>
-<dd>
-AC load values and RES capacities are normalized by <span class="tt">baseMVA_ac</span>. </dd></dl>
-
-<p class="reference">References <a class="el" href="#a0381c2cd9b0be756560e6fbac040f802">create_ac()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>.</p>
-
-</div>
-</div>
-<a id="af970b9f2769318bcaa605fe8e4770573" name="af970b9f2769318bcaa605fe8e4770573"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af970b9f2769318bcaa605fe8e4770573">&#9670;&#160;</a></span>load_params_dc()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::load_params_dc </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>dcgrid_name</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const std::unordered_map&lt; std::string, Eigen::MatrixXd &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dataOPF</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Applies solved DC OPF parameters back to a named DC grid. </p>
-<p><a class="el" href="classLoad.html" title="Load with resistive, inductive, and capacitive components in series.">Load</a> and preprocess DC network parameters for OPF formulation.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">dcgrid_name</td><td>Name of the DC sub-grid. </td></tr>
-    <tr><td class="paramname">dataOPF</td><td>Solved OPF data matrices.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>This function loads the DC-side network data either from a predefined DC test case or from an externally constructed OPF data map. The loaded data include DC buses, DC branches, and converter information.</p>
-<p>After loading the data, the function initializes the fundamental network dimensions and extracts key converter parameters, including transformer impedance, converter impedance, filter susceptance, and converter loss coefficients. It also constructs the DC bus admittance matrix and computes the corresponding conductance matrix used in the OPF formulation.</p>
-<p>Furthermore, the function determines the operating direction of each converter (rectifier or inverter) according to its active power injection and selects the corresponding converter loss coefficients. Finally, all converter loss parameters are normalized into the per-unit system.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">dcgrid_name</td><td>Name of the predefined DC grid case to be loaded when <span class="tt">dataOPF</span> is empty. </td></tr>
-    <tr><td class="paramname">dataOPF</td><td>Optional OPF input data map. If <span class="tt">dcgrid_name</span> is empty, the DC data are loaded directly from this map.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section note"><dt>Note</dt><dd>The converter operating state (<span class="tt">convState_dc</span>) is determined from the sign of the active power injection (<span class="tt">P_g</span>), where a non-negative value denotes rectifier operation and a negative value denotes inverter operation.</dd>
-<dd>
-The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="tt">bloss_dc</span>, and <span class="tt">closs_dc</span>) are converted into the per-unit system using the system base power and converter base voltage. </dd></dl>
-<p>debug</p>
-
-<p class="reference">References <a class="el" href="Symbolic__functions_8cpp.html#a01d5a55ef940fa1cc898cfd4e9d3283a">absoluteSparseMatrix()</a>, and <a class="el" href="#a8dbbe17f8156f9d92583cbe4ef1e55fe">create_dc()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>.</p>
 
 </div>
 </div>
@@ -573,295 +448,7 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 
 <p class="reference">References <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga5cfae248de0baff4c614543a97143dd7">example_OPF_SLO()</a>.</p>
-
-</div>
-</div>
-<a id="a25c910a5abd9d4f15746a975a35984d0" name="a25c910a5abd9d4f15746a975a35984d0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25c910a5abd9d4f15746a975a35984d0">&#9670;&#160;</a></span>make_BranchAC()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::make_BranchAC </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classElement.html">Element</a> *</td>          <td class="paramname"><span class="paramname"><em>element</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Adds an AC branch (line/transformer) entry to the OPF data. </p>
-<p>Add an AC branch entry to the system data table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>Branch element (Line, Transformer, etc.). </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Creates and initializes one new AC branch row in <span class="tt">data["branchAC"]</span> with default values, then fills branch electrical parameters by calling <span class="tt">element-&gt;computePowerFlow(...)</span>. The function identifies the from-bus and to-bus IDs using <span class="tt">busName2Id_</span> based on the two terminal buses returned by <span class="tt">element-&gt;getBuses()</span>.</p>
-<p>If <span class="tt">print_info</span> is true, the function prints the formatted <span class="tt">data["branchAC"]</span> table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>Pointer to the branch element object (should connect exactly two buses). </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters used in power flow calculations (e.g., baseMVA, baseKV). </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print the formatted AC branch data table.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>If the element is not connected to exactly two buses. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
-
-</div>
-</div>
-<a id="a3a17f6fc14d5db5ef945a81e06a60803" name="a3a17f6fc14d5db5ef945a81e06a60803"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a17f6fc14d5db5ef945a81e06a60803">&#9670;&#160;</a></span>make_BranchDC()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::make_BranchDC </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classElement.html">Element</a> *</td>          <td class="paramname"><span class="paramname"><em>element</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Adds a DC branch entry to the OPF data. </p>
-<p>Add a DC branch entry to the system data table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>DC branch element. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Creates and initializes one new DC branch row in <span class="tt">data["branchDC"]</span> with default values, then computes the branch electrical parameters by calling <span class="tt">element-&gt;computePowerFlow(...)</span>.</p>
-<p>The function assumes that the DC branch element connects exactly two DC buses. The from-bus and to-bus indices are obtained via <span class="tt">busName2Id_</span> using the bus names returned by <span class="tt">element-&gt;getBuses()</span>.</p>
-<p>If <span class="tt">print_info</span> is enabled, the formatted DC branch data table is printed to stdout.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>Pointer to the DC branch element object (must connect exactly two DC buses). </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters used in DC power flow calculations. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print the formatted DC branch data table.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>If the branch element is not connected to exactly two buses. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
-
-</div>
-</div>
-<a id="a50ffdd2a1e4094659f6b6d3a9b052287" name="a50ffdd2a1e4094659f6b6d3a9b052287"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50ffdd2a1e4094659f6b6d3a9b052287">&#9670;&#160;</a></span>make_Converter()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::make_Converter </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classElement.html">Element</a> *</td>          <td class="paramname"><span class="paramname"><em>element</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Adds a VSC/MMC converter entry to the OPF data. </p>
-<p>Add a converter entry to the system data table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td><a class="el" href="classConverter.html" title="Abstract power converter with ABCD matrices, controllers, and filters.">Converter</a> element. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Creates and initializes one new converter row in <span class="tt">data["conv"]</span> with default parameters, then updates converter electrical parameters by calling <span class="tt">element-&gt;computePowerFlow(...)</span>.</p>
-<p>The function requires the converter element to connect exactly two buses: one AC bus and one DC bus. It identifies the AC/DC bus by <span class="tt"><a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f" title="Get the number of pins/phases on this bus.">Bus::getPinNumber()</a></span> (pin = 3 treated as AC bus in current logic), maps bus names to indices using <span class="tt">busName2Id_</span>, and writes <span class="tt">busac_i</span> / <span class="tt">busdc_i</span> into the converter row.</p>
-<p>The converter element pointer is also stored in <span class="tt">conv_point</span> for later use. If <span class="tt">print_info</span> is enabled, the function prints the formatted <span class="tt">data["conv"]</span> table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>Pointer to the converter element object (must connect exactly one AC bus and one DC bus). </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters used in converter power flow calculations (e.g., baseKV, baseMVA). </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print the formatted converter data table.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>If the converter is not connected to exactly two buses. </td></tr>
-    <tr><td class="paramname">std::runtime_error</td><td>If the two buses cannot be identified as one AC bus and one DC bus. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
-
-</div>
-</div>
-<a id="a4c4ed48fba22845e5c30b802e4abc771" name="a4c4ed48fba22845e5c30b802e4abc771"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4c4ed48fba22845e5c30b802e4abc771">&#9670;&#160;</a></span>make_Generator()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::make_Generator </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classElement.html">Element</a> *</td>          <td class="paramname"><span class="paramname"><em>element</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Adds a synchronous generator entry to the OPF data. </p>
-<p>Add a generator entry and its cost entry to the system data tables.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td><a class="el" href="classGenerator.html" title="Synchronous machine generator with default electrical parameters.">Generator</a> element. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Creates and initializes one generator row in <span class="tt">data["genAC"]</span> and one cost row in <span class="tt">data["genCostAC"]</span>, then updates parameters using <span class="tt">element-&gt;computePowerFlow(...)</span> and OPF data from <span class="tt">element-&gt;getOPFInfo()</span>.</p>
-<p>The generator is assumed to be connected to one AC bus and ground. The non-ground bus is mapped to an internal bus index via <span class="tt">busName2Id_</span>. <a class="el" href="classBus.html" title="A network node connecting one or more element terminals.">Bus</a> voltage limits and bus type (PV or SLACK) may be updated according to OPF information.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>Pointer to the generator element object. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters used in power flow and OPF data construction. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print the formatted generator and cost tables.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>If the generator is not properly connected to a bus. </td></tr>
-    <tr><td class="paramname">std::invalid_argument</td><td>If generator power limits are inconsistent. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, and <a class="el" href="classElement.html#ade5a20d142e0dcb5b4ac61faa3b5f43f">Element::getOPFInfo()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
-
-</div>
-</div>
-<a id="a65917c3b700322cfee7141d55de131de" name="a65917c3b700322cfee7141d55de131de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a65917c3b700322cfee7141d55de131de">&#9670;&#160;</a></span>make_Load()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::make_Load </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classElement.html">Element</a> *</td>          <td class="paramname"><span class="paramname"><em>element</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Adds a load entry to the OPF data. </p>
-<p>Register an AC load by updating the corresponding busAC entry.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td><a class="el" href="classLoad.html" title="Load with resistive, inductive, and capacitive components in series.">Load</a> element. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Identifies the non-ground bus connected to the load element and updates its load parameters in the <span class="tt">busAC</span> table via power flow computation.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>Pointer to the load element. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters used in power flow calculation. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print the updated busAC table.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>If no valid AC bus is connected or the bus entry is not found. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classElement.html#ab0da871b15e477fab3f1ed80298b4673">Element::computePowerFlow()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, and <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="example__IEEE118_8cpp.html#ab08cece7a5a8b6836791b66d5bc4fa05">example_IEEE118()</a>, <a class="el" href="example__IEEE14__cgmes_8cpp.html#aa81215ff63a813639633f900c49adad6">example_IEEE14_cgmes()</a>, and <a class="el" href="group__examples.html#ga5cfae248de0baff4c614543a97143dd7">example_OPF_SLO()</a>.</p>
 
 </div>
 </div>
@@ -928,68 +515,9 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="#a6de2a36e01c2034f66d099ba7d730fb8">addBusAC()</a>, <a class="el" href="#a2fe9e18534c13d1972568d06c9be6049">addBusDC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#afe5957bc8e055c4303451e63e9b65f4e">ensureRESGen()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa77260614cfb3e7a31efa32022d3e643">extendBranchAC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa11fc4683f416f2abe3b6286ff3bbc35">extendBusAC()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#a2978309954395bf06f5cd420c8cd1527">extendGenAC()</a>, <a class="el" href="classNetwork.html#a6c96ac4d8153cb35d9e096a7b8315a8d">Network::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classElement.html#a2edb4c7ab098c3c305b0f0549573866f">Element::getInputPins()</a>, <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, <a class="el" href="#a25c910a5abd9d4f15746a975a35984d0">make_BranchAC()</a>, <a class="el" href="#a3a17f6fc14d5db5ef945a81e06a60803">make_BranchDC()</a>, <a class="el" href="#a50ffdd2a1e4094659f6b6d3a9b052287">make_Converter()</a>, <a class="el" href="#a4c4ed48fba22845e5c30b802e4abc771">make_Generator()</a>, <a class="el" href="#a65917c3b700322cfee7141d55de131de">make_Load()</a>, <a class="el" href="#ac7050032818d134a4be28da88a635760">make_RES()</a>, <a class="el" href="Constants_8h.html#aa5a177d0e1a64d500888917d71fb4d1d">map2dense()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa05334314680f19f665c228b42798504">reNumberBusAC()</a>, and <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>.</p>
+<p class="reference">References <a class="el" href="Powerflow__network__params_8cpp.html#afe5957bc8e055c4303451e63e9b65f4e">ensureRESGen()</a>, <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, <a class="el" href="classNetwork.html#a6c96ac4d8153cb35d9e096a7b8315a8d">Network::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, <a class="el" href="classElement.html#a9c6a0ecb6e08df0a40905061749cc4a1">Element::getElementLocation()</a>, <a class="el" href="classNetwork.html#a5fd054482f6f9e06353587d1c24a97c7">Network::getElements()</a>, <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>, <a class="el" href="classBus.html#aa456da532345ff43afcc96bb5584aa7f">Bus::getPinNumber()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#a19a45b402cb06a6888a6f57afb543642">locationIsAc()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#a157cb6a3845c082696c78e033b60f9e8">locationIsDc()</a>, <a class="el" href="Constants_8h.html#aa5a177d0e1a64d500888917d71fb4d1d">map2dense()</a>, <a class="el" href="Powerflow__network__params_8cpp.html#aa05334314680f19f665c228b42798504">reNumberBusAC()</a>, <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf()</a>, <a class="el" href="classRES__base.html#ac4c67cc4ff4e58c28e883b5b8daf4ddb">RES_base::units()</a>, <a class="el" href="classElement.html#a19d92c4d17a24708e4ffff34cc62904f">Element::update_operating_point()</a>, and <a class="el" href="classRES__base.html#a9620245669beba58aaf4e42920cb61b1">RES_base::voltageRatio()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="group__examples.html#ga34355fda9d11d56ab67d73c812c4704a">example_OPF_double_area()</a>, <a class="el" href="group__examples.html#gaa37b69fbead04de908dba444d5fbdb15">example_OPF_PV()</a>, <a class="el" href="group__examples.html#ga7d47e6cd95512588c40c805f83381262">example_OPF_single_area()</a>, <a class="el" href="group__examples.html#gafa1aed6cad05f49b98d5c40fe41bfca5">example_OPF_WT()</a>, <a class="el" href="group__examples.html#ga5610ec126bfd349bd1f7e9bf641607ac">example_point2point_case()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, and <a class="el" href="#a9778e60064af255bdfba88cf6eac2153">make_AC_OPF()</a>.</p>
-
-</div>
-</div>
-<a id="ac7050032818d134a4be28da88a635760" name="ac7050032818d134a4be28da88a635760"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac7050032818d134a4be28da88a635760">&#9670;&#160;</a></span>make_RES()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void PowerFlow::make_RES </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classElement.html">Element</a> *</td>          <td class="paramname"><span class="paramname"><em>element</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::map&lt; std::string, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>print_info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Adds a renewable energy source (RES) entry to the OPF data. </p>
-<p>Add a renewable energy source entry to the system data table.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>RES element. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Shared network parameters. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, prints diagnostic information.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>This function registers a renewable energy source (RES), such as a PV plant or a type-3/type-4 wind turbine, in <span class="tt">data["resAC"]</span>. The RES is assumed to be connected to one AC bus and ground. The non-ground bus is identified and mapped to its internal bus index through <span class="tt">busName2Id_</span>.</p>
-<p>The function first obtains the grid ID from the corresponding <span class="tt">busAC</span> entry, then determines the rated active power of the RES according to its specific component type. If multiple RES units are connected to the same bus, their maximum active power capacities are aggregated into a single <span class="tt">resAC</span> row. Otherwise, a new RES row is created with default cost and capacity parameters.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element</td><td>Pointer to the RES element object. </td></tr>
-    <tr><td class="paramname">global_params</td><td>Global parameters used in power flow and OPF data construction. </td></tr>
-    <tr><td class="paramname">print_info</td><td>If true, print the formatted RES data table.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>If the RES is not connected to any bus. </td></tr>
-    <tr><td class="paramname">std::runtime_error</td><td>If the connected bus cannot be found in <span class="tt">data["busAC"]</span>. </td></tr>
-    <tr><td class="paramname">std::runtime_error</td><td>If the RES type is not supported. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="reference">References <a class="el" href="classElement.html#a4de88e16aef02ec29e472647708ee774">Element::getBuses()</a>, <a class="el" href="classBus.html#aa823adda33b36bfb929df0010139ae54">Bus::getBusName()</a>, and <a class="el" href="classElement.html#ae0a9bebdd53518923a5f3a29b64f3db0">Element::getElementSymbol()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="example__IEEE14__hvdc__cgmes_8cpp.html#ac9664df6caa8f9ff5b175284bc27254b">example_IEEE14_hvdc_cgmes()</a>, <a class="el" href="example__OPF__all__components_8cpp.html#aa52820a32a5c902abb24f0991b045184">example_OPF_all_components()</a>, <a class="el" href="group__examples.html#ga34355fda9d11d56ab67d73c812c4704a">example_OPF_double_area()</a>, <a class="el" href="group__examples.html#gaa37b69fbead04de908dba444d5fbdb15">example_OPF_PV()</a>, <a class="el" href="group__examples.html#ga7d47e6cd95512588c40c805f83381262">example_OPF_single_area()</a>, <a class="el" href="group__examples.html#gafa1aed6cad05f49b98d5c40fe41bfca5">example_OPF_WT()</a>, <a class="el" href="group__examples.html#ga5610ec126bfd349bd1f7e9bf641607ac">example_point2point_case()</a>, <a class="el" href="group__examples.html#ga987b5747fec06f865ca7c7af9308d79d">example_stability_check()</a>, and <a class="el" href="#a9778e60064af255bdfba88cf6eac2153">make_AC_OPF()</a>.</p>
 
 </div>
 </div>
@@ -1017,6 +545,111 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
 </div><div class="memdoc">
 
 <p>True when the most recent <a class="el" href="#a184a2dcad77102442985168f421df1b2">solve_opf</a> completed with a usable solution. </p>
+
+</div>
+</div>
+<a id="a5f3c74e8c4bffa6404b329549268f5d2" name="a5f3c74e8c4bffa6404b329549268f5d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f3c74e8c4bffa6404b329549268f5d2">&#9670;&#160;</a></span>setAcPolish()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PowerFlow::setAcPolish </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>on</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>After the solve, run an AC power flow (Newton) at the OPF dispatch and report that point instead of the relaxed one when it converges: generator buses keep the OPF voltage and P, the angle reference takes the balance, the other injections are those of the OPF. </p>
+<p>Off by default; the relaxation cost stays available. The point is a consistent AC power flow, not an optimum: it may leave voltage, generator and branch thermal limits (counted and warned), and its cost is no bound. </p>
+
+</div>
+</div>
+<a id="a100d02057891c986c0c1125397cddd61" name="a100d02057891c986c0c1125397cddd61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a100d02057891c986c0c1125397cddd61">&#9670;&#160;</a></span>setExactAc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PowerFlow::setExactAc </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>on</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>After the relaxation, solve the exact AC OPF (the same model with the AC and DC equations in place of the cones) with Ipopt, started at the relaxed point, and report its solution when it solves: an AC-feasible point inside all limits. </p>
+<p>Its cost is an upper bound and the relaxation cost a lower bound on the optimum, so <a class="el" href="#a14539a8e6e46a6dc3dbed13f2cee70b9" title="Exactness measures of the most recent solve_opf (also printed and written to opf_exactness....">exactness()</a>.exactGapPercent bounds the distance to the global optimum. Off by default; needs Ipopt in the build; not with the mixed-integer model. When it is applied, the AC power flow of setAcPolish is not run. </p>
+
+</div>
+</div>
+<a id="a30f10f5c7645b5285da665bcfe7ae6b2" name="a30f10f5c7645b5285da665bcfe7ae6b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30f10f5c7645b5285da665bcfe7ae6b2">&#9670;&#160;</a></span>setSolver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PowerFlow::setSolver </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>OPF solver: "gurobi", "clarabel", "scip", "ipopt", or "auto" (default). </p>
+<p>"auto" takes &ndash;opf-solver, else the environment variable HARMONY_OPF_SOLVER, else the first solver of this build that can solve the model (clarabel, ipopt, gurobi, scip; with integer variables clarabel, gurobi, scip). Throws on an unknown name. </p>
+
+<p class="reference">References <a class="el" href="namespaceopf.html#a001190e9126d7985687a3f5bc7103b5c">opf::checkedSolverName()</a>.</p>
+
+</div>
+</div>
+<a id="ab5e11ee66a2b734ac610bc2de7d1dd79" name="ab5e11ee66a2b734ac610bc2de7d1dd79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5e11ee66a2b734ac610bc2de7d1dd79">&#9670;&#160;</a></span>setTimeLimit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PowerFlow::setTimeLimit </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>seconds</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Time limit of each OPF solver in seconds (default 600; values &lt;= 0 keep the default). </p>
 
 </div>
 </div>
@@ -1084,9 +717,61 @@ The converter loss coefficients (<span class="tt">aloss_dc</span>, <span class="
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="#ac68de21f8e5d11a1fff0d13851d59e95">PowerFlow()</a>, <a class="el" href="structOPFVisualData.html#ac699921753d06a08823084599b0dc26e">OPFVisualData::baseMVA_ac</a>, <a class="el" href="structOPFVisualData.html#a9c916621bd21a32b85e965cace50a2a0">OPFVisualData::baseMW_dc</a>, <a class="el" href="structOPFVisualData.html#abb23cf52fb9a8f97a11b9626450e73b8">OPFVisualData::branch_dc</a>, <a class="el" href="structOPFVisualData.html#aa9182422c8ea4acba701e2a2e366dcb3">OPFVisualData::branch_entire_ac</a>, <a class="el" href="structOPFVisualData.html#af8d816f123d1b298cffbba33c8d65967">OPFVisualData::bus_dc</a>, <a class="el" href="structOPFVisualData.html#aefb8ea01885ca1f18839dbd60fcd4026">OPFVisualData::bus_entire_ac</a>, <a class="el" href="structOPFVisualData.html#a10c757486c065dd3f335042a73c805df">OPFVisualData::conv_dc</a>, <a class="el" href="structOPFVisualData.html#a3fad8fca4874c4ba22a548a45a06e8a2">OPFVisualData::gen_entire_ac</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="#a3d1bd3761ba6fbbd2f77d011b016cac1">load_params_ac()</a>, <a class="el" href="#af970b9f2769318bcaa605fe8e4770573">load_params_dc()</a>, <a class="el" href="structOPFVisualData.html#a13fe9baeabd19c365edfc628a603ba3a">OPFVisualData::nbuses_ac</a>, <a class="el" href="structOPFVisualData.html#a54b0ca147a5a3ba25905f851b2679251">OPFVisualData::nbuses_dc</a>, <a class="el" href="structOPFVisualData.html#a0dab5117b304f8aed8b68cb0b85b7a01">OPFVisualData::nconvs_dc</a>, <a class="el" href="structOPFVisualData.html#ade4fe449b8ec1e0f2c815e8dfb9297e8">OPFVisualData::ngens_ac</a>, <a class="el" href="structOPFVisualData.html#a24e083de6d293249240d90a1ce488a16">OPFVisualData::ngrids</a>, <a class="el" href="Powerflow__solver_8cpp.html#a51e6543fe5bbbe3f13d7800e4f7233dc">OPF_OUT</a>, <a class="el" href="structOPFVisualData.html#ae4b92c53607d264cf86dfc198d61acca">OPFVisualData::pgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a5f99a3fc7b47a600c941945317edf22f">OPFVisualData::pij_ac_k</a>, <a class="el" href="structOPFVisualData.html#ad371429467622105ef67f447187eeb62">OPFVisualData::pij_dc_k</a>, <a class="el" href="structOPFVisualData.html#a5f3bcbb3bb2524c36996d4d1b361660e">OPFVisualData::pol_dc</a>, <a class="el" href="structOPFVisualData.html#a2b456ab81e0e6986aed52e4d734577ea">OPFVisualData::ps_dc_k</a>, <a class="el" href="structOPFVisualData.html#a7655f9c4565765658416bd95983f2322">OPFVisualData::qgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a0da2b07ef9241195156bcda04ec0435a">OPFVisualData::qij_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1a3f8d69a2b72f85aeb46706a96bfb2a">OPFVisualData::qs_dc_k</a>, <a class="el" href="Visualization_8cpp.html#a115bac86617f40704e536c97eedd7170">viz_opf()</a>, <a class="el" href="structOPFVisualData.html#a2b21ae020b1e536f1ed17542f14024f7">OPFVisualData::vn2_ac_k</a>, and <a class="el" href="structOPFVisualData.html#aaee86327bb5ebc8d49de21b311ece1c6">OPFVisualData::vn2_dc_k</a>.</p>
+<p class="reference">References <a class="el" href="#ac68de21f8e5d11a1fff0d13851d59e95">PowerFlow()</a>, <a class="el" href="classopf_1_1Model.html#a9a0e53493aba9bdd52692fd4c1d1c25b">opf::Model::addConstr()</a>, <a class="el" href="classopf_1_1Model.html#a4804abc14124283431c816c8e69c7268">opf::Model::addQConstr()</a>, <a class="el" href="classopf_1_1Model.html#a8b1903c0c646c1292cf13fb63b7f4d0a">opf::Model::addVar()</a>, <a class="el" href="structOpfExactness.html#a8d5ede168f367cbc4fae470f347778b1">OpfExactness::angleClosureDeg</a>, <a class="el" href="structOPFVisualData.html#ac699921753d06a08823084599b0dc26e">OPFVisualData::baseMVA_ac</a>, <a class="el" href="structOPFVisualData.html#a9c916621bd21a32b85e965cace50a2a0">OPFVisualData::baseMW_dc</a>, <a class="el" href="namespaceopf.html#a86b58157782486723da21fb5c551be79ac44a9d86ba5f16d71d7519e405781aac">opf::Binary</a>, <a class="el" href="structOPFVisualData.html#abb23cf52fb9a8f97a11b9626450e73b8">OPFVisualData::branch_dc</a>, <a class="el" href="structOPFVisualData.html#aa9182422c8ea4acba701e2a2e366dcb3">OPFVisualData::branch_entire_ac</a>, <a class="el" href="structOPFVisualData.html#af8d816f123d1b298cffbba33c8d65967">OPFVisualData::bus_dc</a>, <a class="el" href="structOPFVisualData.html#aefb8ea01885ca1f18839dbd60fcd4026">OPFVisualData::bus_entire_ac</a>, <a class="el" href="namespaceopf.html#a86b58157782486723da21fb5c551be79a652cb7d28a83cd2a82e97b593eee0a36">opf::Continuous</a>, <a class="el" href="structOPFVisualData.html#a10c757486c065dd3f335042a73c805df">OPFVisualData::conv_dc</a>, <a class="el" href="namespaceopf.html#a52d4c735c00ce0d577c2be3ca34278c4a902b0d55fddef6f8d651fe1035b7d4bd">opf::Error</a>, <a class="el" href="structOpfExactness.html#a7546211b96921388b9fc955dd95783fc">OpfExactness::exact</a>, <a class="el" href="structOpfExactness.html#a8d0bd7b914b69660bfc7cc5a9a17d863">OpfExactness::exactApplied</a>, <a class="el" href="structOpfExactness.html#a7562842e777684a750457da22b598bf3">OpfExactness::exactCost</a>, <a class="el" href="structOpfExactness.html#a5796f226f13232756e78767d58dd5623">OpfExactness::exactGapPercent</a>, <a class="el" href="structOpfExactness.html#a0629480549e791f9c2c153eb23726be6">OpfExactness::exactMaxPMismatchMW</a>, <a class="el" href="structOpfExactness.html#a0d29b335f3558657222168095ff56a6e">OpfExactness::exactMaxQMismatchMvar</a>, <a class="el" href="structOpfExactness.html#a28f9b3765372688fdc3d42288983b227">OpfExactness::exactRun</a>, <a class="el" href="namespaceharmony__output.html#aa8495441c0c919b9bc424164b9945387">harmony_output::file()</a>, <a class="el" href="structOPFVisualData.html#a3fad8fca4874c4ba22a548a45a06e8a2">OPFVisualData::gen_entire_ac</a>, <a class="el" href="namespaceopf.html#a52d4c735c00ce0d577c2be3ca34278c4a54def92f4c562f166a6abbcbceadeb46">opf::Infeasible</a>, <a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, <a class="el" href="namespaceopf.html#a98160bea8c24b9bdc7c3c2df454d0186">opf::kInf</a>, <a class="el" href="Constants_8h.html#ad6a07f7a3131aa3cb3856c7eaada28c5">kPi</a>, <a class="el" href="classopf_1_1Model.html#a3a5ab1f4d105324b5d6dbc674ed968fd">opf::Model::lb</a>, <a class="el" href="structOpfExactness.html#ac52ed35574286362469b4b155771b7eb">OpfExactness::maxConeGap</a>, <a class="el" href="structOpfExactness.html#a7add580a039123c76bb79a4e2bd37266">OpfExactness::maxDcLossResidualMW</a>, <a class="el" href="structOpfExactness.html#a123834462a4ae865527a1ef72f35c25b">OpfExactness::maxPMismatchMW</a>, <a class="el" href="structOpfExactness.html#a1ff25500e00003850ccb7e8573ea0e85">OpfExactness::maxQMismatchMvar</a>, <a class="el" href="structOPFVisualData.html#a13fe9baeabd19c365edfc628a603ba3a">OPFVisualData::nbuses_ac</a>, <a class="el" href="structOPFVisualData.html#a54b0ca147a5a3ba25905f851b2679251">OPFVisualData::nbuses_dc</a>, <a class="el" href="structOPFVisualData.html#a0dab5117b304f8aed8b68cb0b85b7a01">OPFVisualData::nconvs_dc</a>, <a class="el" href="structOPFVisualData.html#ade4fe449b8ec1e0f2c815e8dfb9297e8">OPFVisualData::ngens_ac</a>, <a class="el" href="structOPFVisualData.html#a24e083de6d293249240d90a1ce488a16">OPFVisualData::ngrids</a>, <a class="el" href="classopf_1_1Model.html#af608c77e17949eb382ca89e85b3db807">opf::Model::numVars()</a>, <a class="el" href="Powerflow__solver_8cpp.html#a51e6543fe5bbbe3f13d7800e4f7233dc">OPF_OUT</a>, <a class="el" href="namespaceopf.html#a52d4c735c00ce0d577c2be3ca34278c4acb61fef1e5e79e07a80421cb9a073a80">opf::Optimal</a>, <a class="el" href="classopf_1_1Model.html#a47af0e1cfab98f37934177e60b4d6f79">opf::Model::optimize()</a>, <a class="el" href="structOPFVisualData.html#ae4b92c53607d264cf86dfc198d61acca">OPFVisualData::pgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a43268a5e040cafa32bbac51a78fd713b">OPFVisualData::pij_ac_k</a>, <a class="el" href="structOPFVisualData.html#aff3b08f06ba83811f541e50a10226aab">OPFVisualData::pij_dc_k</a>, <a class="el" href="structOPFVisualData.html#a5f3bcbb3bb2524c36996d4d1b361660e">OPFVisualData::pol_dc</a>, <a class="el" href="structOpfExactness.html#a6128426da3dd671f98537b61844c7600">OpfExactness::polishApplied</a>, <a class="el" href="structOpfExactness.html#acc61122ae14cb0492e1d615f5f39bb66">OpfExactness::polishConverged</a>, <a class="el" href="structOpfExactness.html#aabd7a1eb9d66cbcfccaa5600544f5183">OpfExactness::polishCost</a>, <a class="el" href="structOpfExactness.html#a69e8254da5f32e4df62b5f58a8e562b6">OpfExactness::polishLimitViolations</a>, <a class="el" href="structOpfExactness.html#a846c7e7d585a71b831d586f972aed47d">OpfExactness::polishVoltageViolations</a>, <a class="el" href="structopf_1_1SolveOptions.html#a63def9700ab585a77f331a2c4deba48e">opf::SolveOptions::powerBaseMVA</a>, <a class="el" href="structOPFVisualData.html#ae70bfbde52e8d6b4997376074ecfb8e1">OPFVisualData::pres_ac_k</a>, <a class="el" href="structOPFVisualData.html#a2b456ab81e0e6986aed52e4d734577ea">OPFVisualData::ps_dc_k</a>, <a class="el" href="structOPFVisualData.html#a7655f9c4565765658416bd95983f2322">OPFVisualData::qgen_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1cad41f689f73d464b4194d13577232e">OPFVisualData::qij_ac_k</a>, <a class="el" href="structOPFVisualData.html#a38fb40c48378a8ce2c46a3178718d9a6">OPFVisualData::qres_ac_k</a>, <a class="el" href="structOPFVisualData.html#a1a3f8d69a2b72f85aeb46706a96bfb2a">OPFVisualData::qs_dc_k</a>, <a class="el" href="classopf_1_1PairTable.html#a8d80611d31f5c1b4a0c4264058080e39">opf::PairTable&lt; T &gt;::ref()</a>, <a class="el" href="structOpfExactness.html#a11851693884a718349a71149c94c5bcf">OpfExactness::relaxationCost</a>, <a class="el" href="structOPFVisualData.html#a829c93e92dfc1af83f479b3a2db4afde">OPFVisualData::res_ac</a>, <a class="el" href="classopf_1_1PairTable.html#a72bcc850b88cc62f3977aa916ebbcc3d">opf::PairTable&lt; T &gt;::row()</a>, <a class="el" href="classopf_1_1PairTable.html#a9acf12245874585578615b8acda76894">opf::PairTable&lt; T &gt;::rows()</a>, <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>, <a class="el" href="classopf_1_1Model.html#a201a6b330242ce27e38d259cbc896a30">opf::Model::setObjective()</a>, <a class="el" href="classopf_1_1Model.html#a4f2b94954e908a7e2af45db63aa52a45">opf::Model::setStart()</a>, <a class="el" href="structopf_1_1SolveOptions.html#a841848da4b739b3b9bb279bb9d4d8607">opf::SolveOptions::solver</a>, <a class="el" href="namespaceopf.html#ac90913bd4fd4123c91264b171fe2e60b">opf::solverAvailable()</a>, <a class="el" href="structopf_1_1SolveOptions.html#ad8c94e26414f009184bc5f40c270a060">opf::SolveOptions::solverLog</a>, <a class="el" href="classopf_1_1Model.html#ac46f3f083adca25b6b62849d9072a97a">opf::Model::solverUsed()</a>, <a class="el" href="classopf_1_1Model.html#aaca896748c8a35a7dba5fa5d029598d1">opf::Model::starts</a>, <a class="el" href="namespaceopf.html#a6e490f5aa9f69e7d96302a58a0d7d762">opf::statusName()</a>, <a class="el" href="namespaceopf.html#a52d4c735c00ce0d577c2be3ca34278c4ac2ef5a5e62bb51ac4155f5a0bd952baa">opf::Suboptimal</a>, <a class="el" href="structOPFVisualData.html#aa5e060d8accff6a013fd00751498a6de">OPFVisualData::theta_ac_k</a>, <a class="el" href="structopf_1_1SolveOptions.html#af8dd879b417f1ac388cecfa1d9f98481">opf::SolveOptions::threads</a>, <a class="el" href="structopf_1_1SolveOptions.html#aed1af0c3b3a3ffd17ad5fa535ec40c7e">opf::SolveOptions::timeLimit</a>, <a class="el" href="structOpfExactness.html#a0141585359b959ba6298e177fe046f9b">OpfExactness::unreachedBuses</a>, <a class="el" href="structOPFVisualData.html#a9f23717d71f44f09a057a507425e5e40">OPFVisualData::v2c_dc_k</a>, <a class="el" href="classopf_1_1QuadExpr.html#abb3fd058add9ff11d7501616f9da1a7d">opf::QuadExpr::value()</a>, <a class="el" href="structopf_1_1SolveOptions.html#a83bc6b939f374b619e3899622ed2814d">opf::SolveOptions::verbose</a>, <a class="el" href="Visualization_8cpp.html#a115bac86617f40704e536c97eedd7170">viz_opf()</a>, <a class="el" href="structOPFVisualData.html#a2b21ae020b1e536f1ed17542f14024f7">OPFVisualData::vn2_ac_k</a>, <a class="el" href="structOPFVisualData.html#aaee86327bb5ebc8d49de21b311ece1c6">OPFVisualData::vn2_dc_k</a>, <a class="el" href="structopf_1_1SolveOptions.html#a80a8c63354a5eda85c4f5349f569c768">opf::SolveOptions::warmStart</a>, <a class="el" href="classopf_1_1Model.html#a363a1550b671bbe5a5fb3db4b7e98e49">opf::Model::withoutRelaxationRows()</a>, <a class="el" href="structOpfExactness.html#a1c883b7bcbba07892360a18bea958aad">OpfExactness::worstPBus</a>, <a class="el" href="structOpfExactness.html#af2abfb3eb3732861745ccdef00c10067">OpfExactness::worstPGrid</a>, <a class="el" href="structOpfExactness.html#ac202c69f7d9757f1a529c268f095ab25">OpfExactness::worstQBus</a>, <a class="el" href="structOpfExactness.html#aec13c02d6751af24bf3ae5ac3c89bbce">OpfExactness::worstQGrid</a>, <a class="el" href="Opf__results__csv_8cpp.html#ab21fcc9d095f7d15b936fe395cea3cd6">write_opf_results_csv()</a>, and <a class="el" href="classopf_1_1Model.html#aa8aabf40593a593c80eda56db4cf3c2a">opf::Model::x</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__examples.html#gab084e6acd1f2b39bdd95adfe3cdf8738">example_OPF_ac()</a>, <a class="el" href="group__examples.html#ga8784227038673d26dc4595d86d632ae0">example_OPF_csv()</a>, <a class="el" href="group__examples.html#ga0efcc0d5081abb3adadc508f94bf07a1">example_OPF_csv_1()</a>, <a class="el" href="group__examples.html#ga1227cbeed53fb0517ea0bd3113f248c4">example_OPF_ieee39()</a>, <a class="el" href="group__examples.html#ga2169b3dd776129631692c72960ab5fe2">example_OPF_ieee39_hvdc()</a>, <a class="el" href="group__examples.html#ga5d0ac02c541f4a8042463a952ac429a9">example_OPF_ieee9()</a>, <a class="el" href="group__examples.html#gade10163e2257c4ef99b299a7d93cbe15">example_OPF_ieee9_hvdc()</a>, <a class="el" href="group__examples.html#gad9ff2afe283dcc2912af5b53d5f0c827">example_OPF_rts24_hvdc()</a>, and <a class="el" href="#a4d601a1cb510d456cdfe2caacc72b3cb">make_OPF()</a>.</p>
+
+</div>
+</div>
+<a id="aabb4c877b40d85ffd1d2220464bd1cd0" name="aabb4c877b40d85ffd1d2220464bd1cd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabb4c877b40d85ffd1d2220464bd1cd0">&#9670;&#160;</a></span>solver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; PowerFlow::solver </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad13aa34cca0d3cb6032f1d2cf44cfd10" name="ad13aa34cca0d3cb6032f1d2cf44cfd10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad13aa34cca0d3cb6032f1d2cf44cfd10">&#9670;&#160;</a></span>solverUsed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; PowerFlow::solverUsed </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Solver of the last <a class="el" href="#a184a2dcad77102442985168f421df1b2" title="Runs the combined AC/DC OPF optimization.">solve_opf()</a>. </p>
 
 </div>
 </div>

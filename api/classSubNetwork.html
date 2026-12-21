@@ -194,10 +194,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a174a8d34c9aa9a67f0f83c46c054734c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether coordinate transformation is enabled.  <br /></td></tr>
 <tr class="memitem:ab99dcdf1fd1a7c84ff1440e5c14c550c" id="r_ab99dcdf1fd1a7c84ff1440e5c14c550c"><td class="memItemLeft" align="right" valign="top">const std::unordered_map&lt; std::string, <a class="el" href="classBus.html">Bus</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab99dcdf1fd1a7c84ff1440e5c14c550c">getOutputs</a> () const</td></tr>
 <tr class="memdesc:ab99dcdf1fd1a7c84ff1440e5c14c550c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Const access to the output-bus map.  <br /></td></tr>
-<tr class="memitem:a1d13ad6ed74e2ad2909b37e873dc65a8" id="r_a1d13ad6ed74e2ad2909b37e873dc65a8"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d13ad6ed74e2ad2909b37e873dc65a8">getNumberOfOutputs</a> () const</td></tr>
-<tr class="memdesc:a1d13ad6ed74e2ad2909b37e873dc65a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of registered output buses.  <br /></td></tr>
-<tr class="memitem:a1971b3982ec26b93c4b14613d0b349cd" id="r_a1971b3982ec26b93c4b14613d0b349cd"><td class="memItemLeft" align="right" valign="top">const string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1971b3982ec26b93c4b14613d0b349cd">getName</a> () const</td></tr>
-<tr class="memdesc:a1971b3982ec26b93c4b14613d0b349cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the sub-network name (alias for getSubNetworkName).  <br /></td></tr>
+<tr class="memitem:a4ff65244362eeabf8cde15d3002944b6" id="r_a4ff65244362eeabf8cde15d3002944b6"><td class="memItemLeft" align="right" valign="top">const size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ff65244362eeabf8cde15d3002944b6">getNumberOfOutputs</a> () const</td></tr>
+<tr class="memdesc:a4ff65244362eeabf8cde15d3002944b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of registered output buses.  <br /></td></tr>
+<tr class="memitem:af6c1e1f70bef43dca5e7ba777c319dc2" id="r_af6c1e1f70bef43dca5e7ba777c319dc2"><td class="memItemLeft" align="right" valign="top">const std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6c1e1f70bef43dca5e7ba777c319dc2">getName</a> () const</td></tr>
+<tr class="memdesc:af6c1e1f70bef43dca5e7ba777c319dc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the sub-network name (alias for getSubNetworkName).  <br /></td></tr>
 <tr class="memitem:a333beac0959740155042ce3f7b20edf4" id="r_a333beac0959740155042ce3f7b20edf4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a333beac0959740155042ce3f7b20edf4">printInfo</a> () const</td></tr>
 <tr class="memdesc:a333beac0959740155042ce3f7b20edf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print sub-network summary (name, bus/element counts, output bus count).  <br /></td></tr>
 <tr class="inherit_header pub_methods_classNetwork"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classNetwork')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classNetwork.html">Network</a></td></tr>
@@ -253,10 +253,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab779c943bf4c1445f3a6308fcc8bb3ee inherit pub_methods_classNetwork"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroy all grid sub-networks and clear grid/converter registries.  <br /></td></tr>
 <tr class="memitem:a229c363132c2dedc788f9b9551f557bd inherit pub_methods_classNetwork" id="r_a229c363132c2dedc788f9b9551f557bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNetwork.html#a229c363132c2dedc788f9b9551f557bd">is_area_empty</a> ()</td></tr>
 <tr class="memdesc:a229c363132c2dedc788f9b9551f557bd inherit pub_methods_classNetwork"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether both AC and DC grid maps are empty.  <br /></td></tr>
-<tr class="memitem:a873788f619be364da103c5cbd5a70b73 inherit pub_methods_classNetwork" id="r_a873788f619be364da103c5cbd5a70b73"><td class="memItemLeft" align="right" valign="top">vector&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNetwork.html#a873788f619be364da103c5cbd5a70b73">get_ac_grid_names</a> ()</td></tr>
-<tr class="memdesc:a873788f619be364da103c5cbd5a70b73 inherit pub_methods_classNetwork"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered AC grids.  <br /></td></tr>
-<tr class="memitem:ab95e84d80ae93aa4f90e034d2c1c5cb9 inherit pub_methods_classNetwork" id="r_ab95e84d80ae93aa4f90e034d2c1c5cb9"><td class="memItemLeft" align="right" valign="top">vector&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNetwork.html#ab95e84d80ae93aa4f90e034d2c1c5cb9">get_dc_grid_names</a> ()</td></tr>
-<tr class="memdesc:ab95e84d80ae93aa4f90e034d2c1c5cb9 inherit pub_methods_classNetwork"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered DC grids.  <br /></td></tr>
+<tr class="memitem:a9dc54f3f79af4c64b5791ed2d828e21e inherit pub_methods_classNetwork" id="r_a9dc54f3f79af4c64b5791ed2d828e21e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNetwork.html#a9dc54f3f79af4c64b5791ed2d828e21e">get_ac_grid_names</a> ()</td></tr>
+<tr class="memdesc:a9dc54f3f79af4c64b5791ed2d828e21e inherit pub_methods_classNetwork"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered AC grids.  <br /></td></tr>
+<tr class="memitem:afc2705a861ac540136b0e32114523d7b inherit pub_methods_classNetwork" id="r_afc2705a861ac540136b0e32114523d7b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNetwork.html#afc2705a861ac540136b0e32114523d7b">get_dc_grid_names</a> ()</td></tr>
+<tr class="memdesc:afc2705a861ac540136b0e32114523d7b inherit pub_methods_classNetwork"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return ordered names of registered DC grids.  <br /></td></tr>
 <tr class="memitem:af0d1cc957c7b0b64f894e2135b0857b9 inherit pub_methods_classNetwork" id="r_af0d1cc957c7b0b64f894e2135b0857b9"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string, <a class="el" href="classSubNetwork.html">SubNetwork</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNetwork.html#af0d1cc957c7b0b64f894e2135b0857b9">get_ac_grids</a> ()</td></tr>
 <tr class="memdesc:af0d1cc957c7b0b64f894e2135b0857b9 inherit pub_methods_classNetwork"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mutable access to the AC grid sub-network map.  <br /></td></tr>
 <tr class="memitem:a8a31db6f64a063845ba2d237b41c7be6 inherit pub_methods_classNetwork" id="r_a8a31db6f64a063845ba2d237b41c7be6"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; std::string, <a class="el" href="classSubNetwork.html">SubNetwork</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNetwork.html#a8a31db6f64a063845ba2d237b41c7be6">get_dc_grids</a> ()</td></tr>
@@ -399,10 +399,12 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
+<p class="reference">Referenced by <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>.</p>
+
 </div>
 </div>
-<a id="a1971b3982ec26b93c4b14613d0b349cd" name="a1971b3982ec26b93c4b14613d0b349cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1971b3982ec26b93c4b14613d0b349cd">&#9670;&#160;</a></span>getName()</h2>
+<a id="af6c1e1f70bef43dca5e7ba777c319dc2" name="af6c1e1f70bef43dca5e7ba777c319dc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6c1e1f70bef43dca5e7ba777c319dc2">&#9670;&#160;</a></span>getName()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -411,7 +413,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const string SubNetwork::getName </td>
+          <td class="memname">const std::string SubNetwork::getName </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -427,12 +429,12 @@ Additional Inherited Members</h2></td></tr>
 <p>Get the sub-network name (alias for getSubNetworkName). </p>
 <dl class="section return"><dt>Returns</dt><dd>Sub-network identifier string. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#a585f1f58ecd0a756e872a7f721ea88f9">StabilityEstimate::compute_equivalent_admittance_parameters_num()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStabilityEstimate.html#aded7edec6692414de64f958e943d3ebf">StabilityEstimate::solvePeriodicOperatingPoint()</a>, and <a class="el" href="Stability__estimate_8cpp.html#a46c0e6ac2f8e2f03bf28b036765c8e22">uncachedPortY()</a>.</p>
 
 </div>
 </div>
-<a id="a1d13ad6ed74e2ad2909b37e873dc65a8" name="a1d13ad6ed74e2ad2909b37e873dc65a8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d13ad6ed74e2ad2909b37e873dc65a8">&#9670;&#160;</a></span>getNumberOfOutputs()</h2>
+<a id="a4ff65244362eeabf8cde15d3002944b6" name="a4ff65244362eeabf8cde15d3002944b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ff65244362eeabf8cde15d3002944b6">&#9670;&#160;</a></span>getNumberOfOutputs()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -441,7 +443,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const int SubNetwork::getNumberOfOutputs </td>
+          <td class="memname">const size_t SubNetwork::getNumberOfOutputs </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -485,7 +487,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Const access to the output-bus map. </p>
 <dl class="section return"><dt>Returns</dt><dd>Map of output bus names to non-owning bus pointers. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="Stability__estimate_8cpp.html#a04c88e65a05098543cd9e06635b0bd0d">assemblePassivePortY()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Stability__estimate_8cpp.html#aa5bf09347fe30925b4a8b6b1dfccc39d">assemblePassivePortY()</a>.</p>
 
 </div>
 </div>
@@ -543,7 +545,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Query whether coordinate transformation is enabled. </p>
 <dl class="section return"><dt>Returns</dt><dd>Current transformation flag. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, and <a class="el" href="classStabilityEstimate.html#a585f1f58ecd0a756e872a7f721ea88f9">StabilityEstimate::compute_equivalent_admittance_parameters_num()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classNetwork.html#af46205edf9f5392423a2657eff27b807">Network::add_areas()</a>, <a class="el" href="classStabilityEstimate.html#aded7edec6692414de64f958e943d3ebf">StabilityEstimate::solvePeriodicOperatingPoint()</a>, and <a class="el" href="Stability__estimate_8cpp.html#a46c0e6ac2f8e2f03bf28b036765c8e22">uncachedPortY()</a>.</p>
 
 </div>
 </div>

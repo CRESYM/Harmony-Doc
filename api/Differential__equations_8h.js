@@ -9,9 +9,11 @@ var Differential__equations_8h =
       [ "Picard", "Differential__equations_8h.html#acfe44c04a6df4ea00b10689f146660abaab9cb547cbad013313b611cab3795822", null ],
       [ "FixedPoint", "Differential__equations_8h.html#acfe44c04a6df4ea00b10689f146660aba2a0ef66f3350a0347070e69501922e27", null ]
     ] ],
-    [ "computeJacobians", "Differential__equations_8h.html#ac82462ac5a0d2d0dfffb4ecffc615d0c", null ],
+    [ "balancedEigenvalues", "Differential__equations_8h.html#a3fb5af3a25ae8eeff2c414541d85b844", null ],
+    [ "computeJacobians", "Differential__equations_8h.html#a0b58502b0733acdf1d4ed38dec4f6b34", null ],
+    [ "computeJacobiansScaled", "Differential__equations_8h.html#a0a29a38e5803a97ba2988b911923942d", null ],
     [ "discretizeABCD", "Differential__equations_8h.html#a265b748155b39ebe0c0f56e0a0f97491", null ],
-    [ "findEquilibriumRobust", "Differential__equations_8h.html#a497480f65777c828f447be0cfcfdb05c", null ],
+    [ "findEquilibriumRobust", "Differential__equations_8h.html#a1cadea1b5d9cacdf2fb9abfef27d3367", null ],
     [ "padeDelaySystemMulti2", "Differential__equations_8h.html#a2277f0faf31f0a5934ac52917f78ced3", null ],
     [ "padeDelaySystemMulti3", "Differential__equations_8h.html#a2e10907f7cb659c6acc5dc63b79e0490", null ]
 ];

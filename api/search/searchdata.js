@@ -1,48 +1,51 @@
 var indexSectionsWithContent =
 {
   0: "_abcdefghijklmnopqrstuvwxyz~",
-  1: "abcdefgijklmnoprstw",
-  2: "abcdefghijlmnoprstvw",
-  3: "abcdefghijklmnoprstuvwy~",
-  4: "abcdefghijklmnopqrstuvwxyz",
-  5: "ehjnr",
-  6: "kms",
-  7: "cdfhjlnps",
-  8: "p",
-  9: "_os",
-  10: "abcefhijlmnprst",
-  11: "abcdghilmprtuwy"
+  1: "abcdefgijklmnopqrstvwy",
+  2: "adghno",
+  3: "abcdefghijlmnoprstvw",
+  4: "abcdefghijklmnopqrstuvwyz~",
+  5: "abcdefghijklmnopqrstuvwxyz",
+  6: "eghjmnrs",
+  7: "dkmpqsvw",
+  8: "abcdefghijlmnopsuv",
+  9: "ap",
+  10: "_os",
+  11: "abcefhijlmnprst",
+  12: "abcdghilmprtuwy"
 };
 
 var indexSectionNames =
 {
   0: "all",
   1: "classes",
-  2: "files",
-  3: "functions",
-  4: "variables",
-  5: "typedefs",
-  6: "enums",
-  7: "enumvalues",
-  8: "related",
-  9: "defines",
-  10: "groups",
-  11: "pages"
+  2: "namespaces",
+  3: "files",
+  4: "functions",
+  5: "variables",
+  6: "typedefs",
+  7: "enums",
+  8: "enumvalues",
+  9: "related",
+  10: "defines",
+  11: "groups",
+  12: "pages"
 };
 
 var indexSectionLabels =
 {
   0: "All",
   1: "Classes",
-  2: "Files",
-  3: "Functions",
-  4: "Variables",
-  5: "Typedefs",
-  6: "Enumerations",
-  7: "Enumerator",
-  8: "Friends",
-  9: "Macros",
-  10: "Modules",
-  11: "Pages"
+  2: "Namespaces",
+  3: "Files",
+  4: "Functions",
+  5: "Variables",
+  6: "Typedefs",
+  7: "Enumerations",
+  8: "Enumerator",
+  9: "Friends",
+  10: "Macros",
+  11: "Modules",
+  12: "Pages"
 };
 

@@ -93,7 +93,7 @@ $(function(){initNavTree('classProportionalIntegralController.html','','classPro
 </div><!--header-->
 <div class="contents">
 
-<p>PI controller with optional damping and bandwidth metadata.  
+<p>PI controller: output per channel y = Kp e + Ki x + c, state derivative dx/dt = e, e = reference - u.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="ProportionalIntegral__controller_8h_source.html">ProportionalIntegral_controller.h</a>&gt;</code></p>
@@ -102,7 +102,7 @@ Inheritance diagram for ProportionalIntegralController:</div>
 <div class="dyncontent">
 <div class="center"><img src="classProportionalIntegralController__inherit__graph.png" border="0" usemap="#aProportionalIntegralController_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
 <map name="aProportionalIntegralController_inherit__map" id="aProportionalIntegralController_inherit__map">
-<area shape="rect" title="PI controller with optional damping and bandwidth metadata." alt="" coords="5,157,220,184"/>
+<area shape="rect" title="PI controller: output per channel y = Kp e + Ki x + c, state derivative dx/dt = e,..." alt="" coords="5,157,220,184"/>
 <area shape="rect" href="classController.html" title="Abstract controller with per&#45;channel reference values." alt="" coords="70,81,155,109"/>
 <area shape="poly" title=" " alt="" coords="114,123,115,157,110,155,111,126"/>
 <area shape="rect" href="classControlBlock.html" title="Abstract base for filters, integrators, and controllers." alt="" coords="60,5,165,33"/>
@@ -114,7 +114,7 @@ Collaboration diagram for ProportionalIntegralController:</div>
 <div class="dyncontent">
 <div class="center"><img src="classProportionalIntegralController__coll__graph.png" border="0" usemap="#aProportionalIntegralController_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="aProportionalIntegralController_coll__map" id="aProportionalIntegralController_coll__map">
-<area shape="rect" title="PI controller with optional damping and bandwidth metadata." alt="" coords="70,401,285,429"/>
+<area shape="rect" title="PI controller: output per channel y = Kp e + Ki x + c, state derivative dx/dt = e,..." alt="" coords="70,401,285,429"/>
 <area shape="rect" href="classController.html" title="Abstract controller with per&#45;channel reference values." alt="" coords="135,324,220,352"/>
 <area shape="poly" title=" " alt="" coords="179,366,180,402,175,400,176,369"/>
 <area shape="rect" href="classControlBlock.html" title="Abstract base for filters, integrators, and controllers." alt="" coords="5,224,110,251"/>
@@ -132,35 +132,46 @@ Collaboration diagram for ProportionalIntegralController:</div>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:Saturation" id="r_Saturation"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structProportionalIntegralController_1_1Saturation.html">Saturation</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Output limit and anti-windup of the PI part (without the feed-forward c).  <a href="structProportionalIntegralController_1_1Saturation.html#details">More...</a><br /></td></tr>
+<tr class="memitem:Step" id="r_Step"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structProportionalIntegralController_1_1Step.html">Step</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One channel of a limited step.  <a href="structProportionalIntegralController_1_1Step.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aee32303f056b5b692cdc1ddfbfa78ef5" id="r_aee32303f056b5b692cdc1ddfbfa78ef5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee32303f056b5b692cdc1ddfbfa78ef5">ProportionalIntegralController</a> (const std::string &amp;symbol, const std::vector&lt; double &gt; &amp;value, int number_signals, std::vector&lt; double &gt; refs={ 0 })</td></tr>
-<tr class="memdesc:aee32303f056b5b692cdc1ddfbfa78ef5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a PI controller.  <br /></td></tr>
+<tr class="memdesc:aee32303f056b5b692cdc1ddfbfa78ef5"><td class="mdescLeft">&#160;</td><td class="mdescRight">PI controller with the same gains on every channel.  <br /></td></tr>
+<tr class="memitem:af3ad263cd8d171af175b303b790dddf8" id="r_af3ad263cd8d171af175b303b790dddf8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3ad263cd8d171af175b303b790dddf8">ProportionalIntegralController</a> (const std::string &amp;symbol, const std::vector&lt; double &gt; &amp;kp, const std::vector&lt; double &gt; &amp;ki, std::vector&lt; double &gt; refs)</td></tr>
+<tr class="memdesc:af3ad263cd8d171af175b303b790dddf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">PI controller with its own gains on each channel (e.g.  <br /></td></tr>
 <tr class="memitem:aeea41fcf04951cb919a73d18449a5f5d" id="r_aeea41fcf04951cb919a73d18449a5f5d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeea41fcf04951cb919a73d18449a5f5d">updateParameters</a> (double newKp, double newKi, double newZeta, double newBandwidth)</td></tr>
-<tr class="memdesc:aeea41fcf04951cb919a73d18449a5f5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace Kp, Ki, damping ratio, and bandwidth.  <br /></td></tr>
+<tr class="memdesc:aeea41fcf04951cb919a73d18449a5f5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace Kp, Ki (all channels), the damping ratio and the bandwidth.  <br /></td></tr>
 <tr class="memitem:accd200c3b25a055e6a3f310dd9b789ee" id="r_accd200c3b25a055e6a3f310dd9b789ee"><td class="memItemLeft" align="right" valign="top">virtual Eigen::VectorXd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#accd200c3b25a055e6a3f310dd9b789ee">define_equations</a> (const Eigen::VectorXd &amp;x, const Eigen::VectorXd &amp;u, const Eigen::VectorXd &amp;c) override</td></tr>
-<tr class="memdesc:accd200c3b25a055e6a3f310dd9b789ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vector PI-controller dynamics.  <br /></td></tr>
+<tr class="memdesc:accd200c3b25a055e6a3f310dd9b789ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vector PI: [dx/dt; y] with dx_i/dt = r_i - u_i and y_i = Kp_i (r_i - u_i) + Ki_i x_i + c_i.  <br /></td></tr>
 <tr class="memitem:a5d3f50ef07bf0f5cadd69efcde2f166c" id="r_a5d3f50ef07bf0f5cadd69efcde2f166c"><td class="memItemLeft" align="right" valign="top">virtual Eigen::VectorXd&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d3f50ef07bf0f5cadd69efcde2f166c">define_equations</a> (const double x, const double u, const double c) override</td></tr>
-<tr class="memdesc:a5d3f50ef07bf0f5cadd69efcde2f166c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scalar PI-controller dynamics.  <br /></td></tr>
+<tr class="memdesc:a5d3f50ef07bf0f5cadd69efcde2f166c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scalar PI: [dx/dt; y] with dx/dt = r - u and y = Kp (r - u) + Ki x + c.  <br /></td></tr>
+<tr class="memitem:a691ec3bb0fa7a5f107402fef8e65ac41" id="r_a691ec3bb0fa7a5f107402fef8e65ac41"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structProportionalIntegralController_1_1Step.html">Step</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a691ec3bb0fa7a5f107402fef8e65ac41">step</a> (int ch, double x, double u, double c=0.0, bool windup_active=true) const</td></tr>
+<tr class="memdesc:a691ec3bb0fa7a5f107402fef8e65ac41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Channel <code class="param">ch</code> with the output limit and anti-windup of <a class="el" href="#acacac08223728ae53d53731ec8924c80">saturation</a>.  <br /></td></tr>
+<tr class="memitem:a29f436fddc4af0efb0ad98c14105ef63" id="r_a29f436fddc4af0efb0ad98c14105ef63"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29f436fddc4af0efb0ad98c14105ef63">setSaturation</a> (const <a class="el" href="structProportionalIntegralController_1_1Saturation.html">Saturation</a> &amp;<a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>)</td></tr>
+<tr class="memitem:acacac08223728ae53d53731ec8924c80" id="r_acacac08223728ae53d53731ec8924c80"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structProportionalIntegralController_1_1Saturation.html">Saturation</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acacac08223728ae53d53731ec8924c80">saturation</a> () const</td></tr>
 <tr class="memitem:a7334feb228fc7c5c88466334ecdfcbd7" id="r_a7334feb228fc7c5c88466334ecdfcbd7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7334feb228fc7c5c88466334ecdfcbd7">printValues</a> () override</td></tr>
-<tr class="memdesc:a7334feb228fc7c5c88466334ecdfcbd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print controller type, gains, damping, bandwidth, and references.  <br /></td></tr>
-<tr class="memitem:aa0d0e2104cccc36f59ce5dfd61e273e2" id="r_aa0d0e2104cccc36f59ce5dfd61e273e2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0d0e2104cccc36f59ce5dfd61e273e2">getKp</a> () const</td></tr>
-<tr class="memdesc:aa0d0e2104cccc36f59ce5dfd61e273e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the proportional gain Kp.  <br /></td></tr>
-<tr class="memitem:a310a76dd37b4d9f4d60149c03ecea538" id="r_a310a76dd37b4d9f4d60149c03ecea538"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a310a76dd37b4d9f4d60149c03ecea538">getKi</a> () const</td></tr>
-<tr class="memdesc:a310a76dd37b4d9f4d60149c03ecea538"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the integral gain Ki.  <br /></td></tr>
+<tr class="memdesc:a7334feb228fc7c5c88466334ecdfcbd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print reference values to standard output.  <br /></td></tr>
+<tr class="memitem:a49911c04272f0397758d2e6e7398c4b0" id="r_a49911c04272f0397758d2e6e7398c4b0"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a49911c04272f0397758d2e6e7398c4b0">getKp</a> (int ch=0) const</td></tr>
+<tr class="memdesc:a49911c04272f0397758d2e6e7398c4b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Proportional gain of channel <code class="param">ch</code> (default the first).  <br /></td></tr>
+<tr class="memitem:abccb9005379c00329ec47c01a5471221" id="r_abccb9005379c00329ec47c01a5471221"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abccb9005379c00329ec47c01a5471221">getKi</a> (int ch=0) const</td></tr>
+<tr class="memdesc:abccb9005379c00329ec47c01a5471221"><td class="mdescLeft">&#160;</td><td class="mdescRight">Integral gain of channel <code class="param">ch</code> (default the first).  <br /></td></tr>
 <tr class="memitem:ac7eb1c70675b49394b7d2190b51fa0c5" id="r_ac7eb1c70675b49394b7d2190b51fa0c5"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7eb1c70675b49394b7d2190b51fa0c5">getZeta</a> () const</td></tr>
-<tr class="memdesc:ac7eb1c70675b49394b7d2190b51fa0c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the damping ratio.  <br /></td></tr>
 <tr class="memitem:aa894bf6e0231862d79dac87851e06ee1" id="r_aa894bf6e0231862d79dac87851e06ee1"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa894bf6e0231862d79dac87851e06ee1">getBandwidth</a> () const</td></tr>
-<tr class="memdesc:aa894bf6e0231862d79dac87851e06ee1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the bandwidth (Hz).  <br /></td></tr>
-<tr class="memitem:ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6" id="r_ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6"><td class="memItemLeft" align="right" valign="top">virtual vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6">getParameters</a> () const override</td></tr>
-<tr class="memdesc:ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return <span class="tt">{ Kp, Ki, zeta, bandwidth }</span>.  <br /></td></tr>
-<tr class="memitem:af82f565fa60c0cc747936fdeb19c27cb" id="r_af82f565fa60c0cc747936fdeb19c27cb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af82f565fa60c0cc747936fdeb19c27cb">setParameters</a> (const vector&lt; double &gt; &amp;params) override</td></tr>
-<tr class="memdesc:af82f565fa60c0cc747936fdeb19c27cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set parameters from <span class="tt">{ Kp, Ki, zeta, bandwidth }</span>.  <br /></td></tr>
+<tr class="memitem:aa08e7aaf526795f5a245b0bf7eb56830" id="r_aa08e7aaf526795f5a245b0bf7eb56830"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa08e7aaf526795f5a245b0bf7eb56830">getParameters</a> () const override</td></tr>
+<tr class="memdesc:aa08e7aaf526795f5a245b0bf7eb56830"><td class="mdescLeft">&#160;</td><td class="mdescRight">{ Kp, Ki, zeta, bandwidth } of the first channel.  <br /></td></tr>
+<tr class="memitem:a251601888a77e61cb713b589756f807e" id="r_a251601888a77e61cb713b589756f807e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a251601888a77e61cb713b589756f807e">setParameters</a> (const std::vector&lt; double &gt; &amp;params) override</td></tr>
+<tr class="memdesc:a251601888a77e61cb713b589756f807e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set { Kp, Ki, zeta, bandwidth } (Kp and Ki on every channel).  <br /></td></tr>
 <tr class="inherit_header pub_methods_classController"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classController')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classController.html">Controller</a></td></tr>
-<tr class="memitem:a116c5a4e9b5fdc3571cf92b09a3b2de7 inherit pub_methods_classController" id="r_a116c5a4e9b5fdc3571cf92b09a3b2de7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#a116c5a4e9b5fdc3571cf92b09a3b2de7">Controller</a> (const std::string &amp;symbol, const vector&lt; double &gt; &amp;value, int number_signals, std::vector&lt; double &gt; refs={ 0 })</td></tr>
-<tr class="memdesc:a116c5a4e9b5fdc3571cf92b09a3b2de7 inherit pub_methods_classController"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a controller with reference setpoints.  <br /></td></tr>
+<tr class="memitem:aa603cdeedd57427bf416ee058966f612 inherit pub_methods_classController" id="r_aa603cdeedd57427bf416ee058966f612"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#aa603cdeedd57427bf416ee058966f612">Controller</a> (const std::string &amp;symbol, const std::vector&lt; double &gt; &amp;value, int number_signals, std::vector&lt; double &gt; refs={ 0 })</td></tr>
+<tr class="memdesc:aa603cdeedd57427bf416ee058966f612 inherit pub_methods_classController"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a controller with reference setpoints.  <br /></td></tr>
 <tr class="memitem:aad4532e31505639b044a25105f04d46c inherit pub_methods_classController" id="r_aad4532e31505639b044a25105f04d46c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#aad4532e31505639b044a25105f04d46c">setReference</a> (const std::vector&lt; double &gt; &amp;ref)</td></tr>
-<tr class="memdesc:aad4532e31505639b044a25105f04d46c inherit pub_methods_classController"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace all reference setpoints.  <br /></td></tr>
+<tr class="memdesc:aad4532e31505639b044a25105f04d46c inherit pub_methods_classController"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace the first ref.size() reference setpoints.  <br /></td></tr>
 <tr class="memitem:acd264b04bbb86973d470829f4f83dfd3 inherit pub_methods_classController" id="r_acd264b04bbb86973d470829f4f83dfd3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#acd264b04bbb86973d470829f4f83dfd3">setReference</a> (const double ref, int i)</td></tr>
 <tr class="memdesc:acd264b04bbb86973d470829f4f83dfd3 inherit pub_methods_classController"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set one reference channel.  <br /></td></tr>
 <tr class="memitem:a363a662fcb7f313b5cc32923bccffcb5 inherit pub_methods_classController" id="r_a363a662fcb7f313b5cc32923bccffcb5"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#a363a662fcb7f313b5cc32923bccffcb5">getReference</a> () const</td></tr>
@@ -170,6 +181,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab9b578fc2f0eb61e9215cf94a36fa66c inherit pub_methods_classController" id="r_ab9b578fc2f0eb61e9215cf94a36fa66c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#ab9b578fc2f0eb61e9215cf94a36fa66c">getNumberOfSignals</a> () const</td></tr>
 <tr class="memdesc:ab9b578fc2f0eb61e9215cf94a36fa66c inherit pub_methods_classController"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the number of control channels.  <br /></td></tr>
 <tr class="memitem:a8d16a7a97c266dc0d5aa5685c4dcdd89 inherit pub_methods_classController" id="r_a8d16a7a97c266dc0d5aa5685c4dcdd89"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#a8d16a7a97c266dc0d5aa5685c4dcdd89">~Controller</a> ()=default</td></tr>
+<tr class="inherit_header pub_methods_classControlBlock"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classControlBlock')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classControlBlock.html">ControlBlock</a></td></tr>
+<tr class="memitem:add97cf658b4ad73abaa4b543bcb6a387 inherit pub_methods_classControlBlock" id="r_add97cf658b4ad73abaa4b543bcb6a387"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControlBlock.html#add97cf658b4ad73abaa4b543bcb6a387">ControlBlock</a> ()=default</td></tr>
+<tr class="memitem:a26ea50d582d3229abe3a8bec8b33b6df inherit pub_methods_classControlBlock" id="r_a26ea50d582d3229abe3a8bec8b33b6df"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControlBlock.html#a26ea50d582d3229abe3a8bec8b33b6df">~ControlBlock</a> ()=default</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -179,11 +193,14 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a5e896755453c04a41c95673cfe9b1bb0 inherit pro_attribs_classController" id="r_a5e896755453c04a41c95673cfe9b1bb0"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classController.html#a5e896755453c04a41c95673cfe9b1bb0">reference</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>PI controller with optional damping and bandwidth metadata. </p>
-<p>Output per channel: Kp * error + Ki * integrator_state + c. </p>
+<div class="textblock"><p>PI controller: output per channel y = Kp e + Ki x + c, state derivative dx/dt = e, e = reference - u. </p>
+<p>The gains may differ per channel (a dq current loop with its own d and q gains). An optional output limit (<a class="el" href="structProportionalIntegralController_1_1Saturation.html">Saturation</a>) covers the anti-windup forms of the converters (PSCAD PI_AntiWindUp):</p><ul>
+<li>conditional integration: the integrator stops while its input drives the limited output further out;</li>
+<li>back-calculation: dx/dt = e + k_aw (y_lim - y), optionally with the integral part itself held at the limit. With <a class="el" href="structProportionalIntegralController_1_1Saturation.html#abc4e04c908b8bd7426515ea9b894c7d7">Saturation::integral_state</a> the state is the integral part I (dI/dt = Ki e, y = Kp e + I), the form of the PSCAD blocks whose integrator is written in the units of the output. </li>
+</ul>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aee32303f056b5b692cdc1ddfbfa78ef5" name="aee32303f056b5b692cdc1ddfbfa78ef5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee32303f056b5b692cdc1ddfbfa78ef5">&#9670;&#160;</a></span>ProportionalIntegralController()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aee32303f056b5b692cdc1ddfbfa78ef5">&#9670;&#160;</a></span>ProportionalIntegralController() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -219,16 +236,68 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Construct a PI controller. </p>
+<p>PI controller with the same gains on every channel. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">symbol</td><td><a class="el" href="classController.html" title="Abstract controller with per-channel reference values.">Controller</a> symbol/name. </td></tr>
-    <tr><td class="paramname">value</td><td>Gain vector containing Kp and Ki (exactly two elements). </td></tr>
+    <tr><td class="paramname">value</td><td>{ Kp, Ki }. </td></tr>
     <tr><td class="paramname">number_signals</td><td>Number of control channels. </td></tr>
     <tr><td class="paramname">refs</td><td>Reference values per channel (default zero). </td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="af3ad263cd8d171af175b303b790dddf8" name="af3ad263cd8d171af175b303b790dddf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3ad263cd8d171af175b303b790dddf8">&#9670;&#160;</a></span>ProportionalIntegralController() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ProportionalIntegralController::ProportionalIntegralController </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>symbol</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>kp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ki</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; double &gt;</td>          <td class="paramname"><span class="paramname"><em>refs</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>PI controller with its own gains on each channel (e.g. </p>
+<p>a dq current loop). </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">symbol</td><td><a class="el" href="classController.html" title="Abstract controller with per-channel reference values.">Controller</a> symbol/name. </td></tr>
+    <tr><td class="paramname">kp</td><td>Proportional gain per channel. </td></tr>
+    <tr><td class="paramname">ki</td><td>Integral gain per channel (same size as <code class="param">kp</code>). </td></tr>
+    <tr><td class="paramname">refs</td><td>Reference values per channel (default zero). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="reference">References <a class="el" href="classController.html#aa603cdeedd57427bf416ee058966f612">Controller::Controller()</a>.</p>
 
 </div>
 </div>
@@ -265,27 +334,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Scalar PI-controller dynamics. </p>
-<p>Defines the differential equations for a scalar PI controller.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">x</td><td><a class="el" href="classIntegrator.html" title="Pure integrator:  for scalar or vector signals.">Integrator</a> state. </td></tr>
-    <tr><td class="paramname">u</td><td>Measured input value. </td></tr>
-    <tr><td class="paramname">c</td><td>Feed-forward output value. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Vector containing state derivative and controller output.</dd></dl>
-<p>This function computes the error between the reference and input, updates the integrator state, and calculates the PI controller output. The returned vector contains the state derivative and controller output.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">x</td><td><a class="el" href="classIntegrator.html" title="Pure integrator:  for scalar or vector signals.">Integrator</a> state (scalar). </td></tr>
-    <tr><td class="paramname">u</td><td>Input (measured) value. </td></tr>
-    <tr><td class="paramname">c</td><td>Constant/reference output signal. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Eigen::VectorXd Vector containing state derivative and controller output. </dd></dl>
+<p>Scalar PI: [dx/dt; y] with dx/dt = r - u and y = Kp (r - u) + Ki x + c. </p>
 
 <p>Reimplemented from <a class="el" href="classController.html#aafcd544b085a9eb93ba22bae54107abd">Controller</a>.</p>
 
@@ -325,27 +374,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Vector PI-controller dynamics. </p>
-<p>Defines the differential equations for a vector PI controller.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">x</td><td><a class="el" href="classIntegrator.html" title="Pure integrator:  for scalar or vector signals.">Integrator</a> state vector. </td></tr>
-    <tr><td class="paramname">u</td><td>Measured input vector. </td></tr>
-    <tr><td class="paramname">c</td><td>Feed-forward output vector. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Concatenated state derivatives and controller outputs.</dd></dl>
-<p>This function computes the error between the reference and input, updates the integrator state, and calculates the PI controller output for each channel. The returned vector concatenates the state derivatives and controller outputs.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">x</td><td><a class="el" href="classIntegrator.html" title="Pure integrator:  for scalar or vector signals.">Integrator</a> state vector. </td></tr>
-    <tr><td class="paramname">u</td><td>Input (measured) vector. </td></tr>
-    <tr><td class="paramname">c</td><td>Constant/reference output signal vector. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Eigen::VectorXd Concatenated vector of state derivatives and controller outputs. </dd></dl>
+<p>Vector PI: [dx/dt; y] with dx_i/dt = r_i - u_i and y_i = Kp_i (r_i - u_i) + Ki_i x_i + c_i. </p>
 
 <p>Reimplemented from <a class="el" href="classController.html#ae738c8e9213f98eb6233795b0bbb642d">Controller</a>.</p>
 
@@ -376,12 +405,10 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Return the bandwidth (Hz). </p>
-
 </div>
 </div>
-<a id="a310a76dd37b4d9f4d60149c03ecea538" name="a310a76dd37b4d9f4d60149c03ecea538"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a310a76dd37b4d9f4d60149c03ecea538">&#9670;&#160;</a></span>getKi()</h2>
+<a id="abccb9005379c00329ec47c01a5471221" name="abccb9005379c00329ec47c01a5471221"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abccb9005379c00329ec47c01a5471221">&#9670;&#160;</a></span>getKi()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -392,7 +419,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">double ProportionalIntegralController::getKi </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
@@ -403,12 +430,14 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Return the integral gain Ki. </p>
+<p>Integral gain of channel <code class="param">ch</code> (default the first). </p>
+
+<p class="reference">Referenced by <a class="el" href="classgsc_1_1GridConverterCore.html#a3e46c6bdd2ddc38e4922984d44c5dac7">gsc::GridConverterCore::initialise()</a>.</p>
 
 </div>
 </div>
-<a id="aa0d0e2104cccc36f59ce5dfd61e273e2" name="aa0d0e2104cccc36f59ce5dfd61e273e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa0d0e2104cccc36f59ce5dfd61e273e2">&#9670;&#160;</a></span>getKp()</h2>
+<a id="a49911c04272f0397758d2e6e7398c4b0" name="a49911c04272f0397758d2e6e7398c4b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49911c04272f0397758d2e6e7398c4b0">&#9670;&#160;</a></span>getKp()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -419,7 +448,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">double ProportionalIntegralController::getKp </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
@@ -430,12 +459,12 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Return the proportional gain Kp. </p>
+<p>Proportional gain of channel <code class="param">ch</code> (default the first). </p>
 
 </div>
 </div>
-<a id="ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6" name="ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac80a16fb8fdbcdd3c2ef04fa4b6cf9c6">&#9670;&#160;</a></span>getParameters()</h2>
+<a id="aa08e7aaf526795f5a245b0bf7eb56830" name="aa08e7aaf526795f5a245b0bf7eb56830"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa08e7aaf526795f5a245b0bf7eb56830">&#9670;&#160;</a></span>getParameters()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -444,7 +473,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual vector&lt; double &gt; ProportionalIntegralController::getParameters </td>
+          <td class="memname">virtual std::vector&lt; double &gt; ProportionalIntegralController::getParameters </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -457,9 +486,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Return <span class="tt">{ Kp, Ki, zeta, bandwidth }</span>. </p>
+<p>{ Kp, Ki, zeta, bandwidth } of the first channel. </p>
 
-<p>Reimplemented from <a class="el" href="classController.html#a42b365d901d9360333db7bfa12a7759a">Controller</a>.</p>
+<p>Reimplemented from <a class="el" href="classController.html#a4455154c89228b94f13e4d437efa5269">Controller</a>.</p>
 
 </div>
 </div>
@@ -486,8 +515,6 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Return the damping ratio. </p>
-
 </div>
 </div>
 <a id="a7334feb228fc7c5c88466334ecdfcbd7" name="a7334feb228fc7c5c88466334ecdfcbd7"></a>
@@ -513,7 +540,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Print controller type, gains, damping, bandwidth, and references. </p>
+<p>Print reference values to standard output. </p>
 
 <p>Reimplemented from <a class="el" href="classController.html#ab948554e98201f461dbad6baa19a2c75">Controller</a>.</p>
 
@@ -521,8 +548,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="af82f565fa60c0cc747936fdeb19c27cb" name="af82f565fa60c0cc747936fdeb19c27cb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af82f565fa60c0cc747936fdeb19c27cb">&#9670;&#160;</a></span>setParameters()</h2>
+<a id="acacac08223728ae53d53731ec8924c80" name="acacac08223728ae53d53731ec8924c80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acacac08223728ae53d53731ec8924c80">&#9670;&#160;</a></span>saturation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structProportionalIntegralController_1_1Saturation.html">Saturation</a> &amp; ProportionalIntegralController::saturation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a251601888a77e61cb713b589756f807e" name="a251601888a77e61cb713b589756f807e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a251601888a77e61cb713b589756f807e">&#9670;&#160;</a></span>setParameters()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -533,7 +585,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">virtual void ProportionalIntegralController::setParameters </td>
           <td>(</td>
-          <td class="paramtype">const vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span></td><td>)</td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -544,15 +596,86 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Set parameters from <span class="tt">{ Kp, Ki, zeta, bandwidth }</span>. </p>
+<p>Set { Kp, Ki, zeta, bandwidth } (Kp and Ki on every channel). </p>
+
+<p>Reimplemented from <a class="el" href="classController.html#aa397b13a2d82bb73e8aa1f1d8ad2e965">Controller</a>.</p>
+
+</div>
+</div>
+<a id="a29f436fddc4af0efb0ad98c14105ef63" name="a29f436fddc4af0efb0ad98c14105ef63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29f436fddc4af0efb0ad98c14105ef63">&#9670;&#160;</a></span>setSaturation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProportionalIntegralController::setSaturation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structProportionalIntegralController_1_1Saturation.html">Saturation</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>.</p>
+
+</div>
+</div>
+<a id="a691ec3bb0fa7a5f107402fef8e65ac41" name="a691ec3bb0fa7a5f107402fef8e65ac41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a691ec3bb0fa7a5f107402fef8e65ac41">&#9670;&#160;</a></span>step()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structProportionalIntegralController_1_1Step.html">ProportionalIntegralController::Step</a> ProportionalIntegralController::step </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ch</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>c</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>windup_active</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Channel <code class="param">ch</code> with the output limit and anti-windup of <a class="el" href="#acacac08223728ae53d53731ec8924c80">saturation</a>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">params</td><td>Four-element parameter vector. </td></tr>
+    <tr><td class="paramname">ch</td><td>Channel. </td></tr>
+    <tr><td class="paramname">x</td><td>State of the channel. </td></tr>
+    <tr><td class="paramname">u</td><td>Measured input. </td></tr>
+    <tr><td class="paramname">c</td><td>Feed-forward added to the limited PI part. </td></tr>
+    <tr><td class="paramname">windup_active</td><td>false: plain PI dynamics (equilibrium solves, where the integrators must be free). </td></tr>
   </table>
   </dd>
 </dl>
 
-<p>Reimplemented from <a class="el" href="classController.html#a97bbe6274027259e636a6918ed8bfe34">Controller</a>.</p>
+<p class="reference">References <a class="el" href="structProportionalIntegralController_1_1Saturation.html#a62e4ee7c2bff6a67a1c8f1c6bbe4869ba9a6b42039fb0d1e41689f74c07cc706f">ProportionalIntegralController::Saturation::BackCalculation</a>, <a class="el" href="structProportionalIntegralController_1_1Saturation.html#a62e4ee7c2bff6a67a1c8f1c6bbe4869ba9d3afea73e90192d96dda8d38c87a4fe">ProportionalIntegralController::Saturation::Conditional</a>, <a class="el" href="classController.html#a5e896755453c04a41c95673cfe9b1bb0">Controller::reference</a>, and <a class="el" href="Symbolic__functions_8cpp.html#aa3c62ad43e416269d6291c060e37cc23">s</a>.</p>
 
 </div>
 </div>
@@ -585,17 +708,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Replace Kp, Ki, damping ratio, and bandwidth. </p>
-<p>Update controller parameters (if dynamic change is needed).</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">newKp</td><td>New proportional gain. </td></tr>
-    <tr><td class="paramname">newKi</td><td>New integral gain. </td></tr>
-    <tr><td class="paramname">newZeta</td><td>New damping ratio. </td></tr>
-    <tr><td class="paramname">newBandwidth</td><td>New bandwidth (Hz). </td></tr>
-  </table>
-  </dd>
-</dl>
+<p>Replace Kp, Ki (all channels), the damping ratio and the bandwidth. </p>
 
 </div>
 </div>

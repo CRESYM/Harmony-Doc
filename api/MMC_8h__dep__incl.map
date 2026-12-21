@@ -1,90 +1,127 @@
 <map id="harmony/src/Elements/Converter/MMC.h" name="harmony/src/Elements/Converter/MMC.h">
-<area shape="rect" id="Node000001" title="Modular Multilevel Converter (MMC) state&#45;space and MNA model." alt="" coords="1428,5,1595,50"/>
-<area shape="rect" id="Node000002" href="$MMC_8cpp.html" title="Implementation of Modular Multilevel Converter (MMC) state&#45;space and MNA model." alt="" coords="1062,106,1230,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1410,54,1243,101,1216,108,1214,103,1241,95,1415,52"/>
-<area shape="rect" id="Node000003" href="$Operating__region_8cpp.html" title=" " alt="" coords="1254,98,1414,160"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1461,57,1389,100,1387,95,1456,59"/>
-<area shape="rect" id="Node000004" href="$Tuning__assistant_8cpp.html" title=" " alt="" coords="1438,98,1585,160"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1513,63,1513,99,1509,96,1510,68"/>
-<area shape="rect" id="Node000005" href="$Powerflow__network__params_8cpp.html" title="Implementation of PowerFlow network parameter assembly." alt="" coords="5,208,188,269"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1564,57,1584,75,1599,97,1611,130,1609,146,1598,162,1573,172,1524,180,1367,192,1151,199,907,203,443,206,201,210,190,212,187,208,200,205,443,200,907,197,1151,194,1366,186,1524,175,1572,167,1595,158,1604,144,1605,131,1594,99,1580,79,1563,62"/>
-<area shape="rect" id="Node000006" href="$Include__components_8h.html" title="Umbrella header for network element models and the state&#45;space model." alt="" coords="3184,106,3369,151"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1610,32,3186,121,3182,124,1610,37"/>
-<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="3167,134,1542,168,653,190,349,201,201,210,190,212,187,208,200,205,349,196,653,185,1542,162,3170,130"/>
-<area shape="rect" id="Node000007" href="$DQsym_8cpp.html" title="Implementation of Dynamic phasor (DQsym) time&#45;domain solver with switch handling." alt="" coords="212,216,365,261"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="3166,134,1634,167,800,189,516,200,377,210,346,218,343,213,376,205,516,195,800,184,1633,162,3170,131"/>
-<area shape="rect" id="Node000008" href="$Stability__estimate_8cpp.html" title="MIMO impedance&#45;based stability assessment via unified MNA." alt="" coords="388,208,560,269"/>
-<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="3166,132,2600,143,1791,159,1021,182,739,195,573,210,561,212,559,207,572,205,739,190,1021,176,1790,154,2600,138,3171,131"/>
-<area shape="rect" id="Node000009" href="$State__Space__Model_8cpp.html" title="Implementation of State&#45;space model assembly from network MNA formulation." alt="" coords="584,208,774,269"/>
-<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="3166,133,1898,162,1195,184,938,197,786,210,776,212,774,207,785,205,938,192,1195,179,1898,157,3171,131"/>
-<area shape="rect" id="Node000010" href="$example__DQsym__MMC__controlled_8cpp.html" title="Runnable example: Controlled MMC model in the DQsym solver." alt="" coords="798,216,1075,261"/>
-<area shape="poly" id="edge10_Node000006_Node000010" title=" " alt="" coords="3166,132,2740,142,2138,157,1532,179,1279,194,1087,210,1036,218,1034,213,1087,205,1278,188,1532,174,2138,152,2740,137,3171,131"/>
-<area shape="rect" id="Node000011" href="$example__DQsym__Simple__MMC_8cpp.html" title="Runnable example: Simplified MMC model in the DQsym solver." alt="" coords="1099,208,1288,269"/>
-<area shape="poly" id="edge11_Node000006_Node000011" title=" " alt="" coords="3166,131,2777,139,2237,152,1696,175,1471,191,1301,210,1290,212,1288,207,1300,205,1470,186,1696,170,2237,147,2777,134,3171,131"/>
-<area shape="rect" id="Node000012" href="$example__MMC_8cpp.html" title="Runnable example: MMC equilibrium, ABCD, Y&#45;matrix, and eigenvalue study." alt="" coords="1313,216,1483,261"/>
-<area shape="poly" id="edge12_Node000006_Node000012" title=" " alt="" coords="3166,132,2811,140,2328,153,1847,176,1647,191,1496,210,1461,218,1460,213,1495,205,1646,186,1846,170,2328,148,2811,135,3171,131"/>
-<area shape="rect" id="Node000013" href="$example__MMC__gfm_8cpp.html" title="GFM MMC mode: equilibrium, ABCD/Y, and StabilityEstimate reuse." alt="" coords="1507,216,1689,261"/>
-<area shape="poly" id="edge13_Node000006_Node000013" title=" " alt="" coords="3166,132,2849,143,2425,157,2006,180,1833,194,1701,210,1665,218,1664,213,1700,205,1832,189,2006,174,2425,152,2849,137,3171,132"/>
-<area shape="rect" id="Node000014" href="$example__OHL_8cpp.html" title="Runnable example: Overhead transmission line geometry and Y&#45;parameter sweep." alt="" coords="1713,216,1883,261"/>
-<area shape="poly" id="edge14_Node000006_Node000014" title=" " alt="" coords="3166,133,2885,144,2518,160,2158,182,2009,195,1896,210,1862,218,1861,213,1895,205,2008,190,2157,176,2518,154,2885,139,3171,133"/>
-<area shape="rect" id="Node000015" href="$example__OPF__PV_8cpp.html" title="Runnable example: OPF study including a PV plant." alt="" coords="1907,216,2078,261"/>
-<area shape="poly" id="edge15_Node000006_Node000015" title=" " alt="" coords="3165,129,2966,134,2698,144,2395,168,2241,186,2090,210,2057,218,2056,213,2089,205,2240,181,2394,163,2697,139,2966,128,3171,129"/>
-<area shape="rect" id="Node000016" href="$example__OPF__SLO_8cpp.html" title="SLO9 AC OPF assembled explicitly, one component at a time." alt="" coords="2101,216,2276,261"/>
-<area shape="poly" id="edge16_Node000006_Node000016" title=" " alt="" coords="3166,131,2998,139,2778,151,2533,174,2409,190,2288,210,2254,218,2253,213,2287,205,2408,185,2532,169,2778,146,2998,134,3171,131"/>
-<area shape="rect" id="Node000017" href="$example__OPF__WT_8cpp.html" title="Runnable example: OPF study including a wind&#45;turbine plant." alt="" coords="2299,216,2470,261"/>
-<area shape="poly" id="edge17_Node000006_Node000017" title=" " alt="" coords="3166,134,3030,144,2859,158,2670,179,2482,210,2450,218,2449,213,2481,205,2669,174,2858,153,3030,139,3171,134"/>
-<area shape="rect" id="Node000018" href="$example__OPF__double__area_8cpp.html" title="Runnable example: Extended hybrid OPF demonstration." alt="" coords="2494,216,2723,261"/>
-<area shape="poly" id="edge18_Node000006_Node000018" title=" " alt="" coords="3171,143,2967,172,2736,210,2697,218,2696,213,2735,205,2966,167,3166,143"/>
-<area shape="rect" id="Node000019" href="$example__OPF__single__area_8cpp.html" title="Runnable example: Basic hybrid AC–DC optimal power flow case." alt="" coords="2747,216,2971,261"/>
-<area shape="poly" id="edge19_Node000006_Node000019" title=" " alt="" coords="3180,155,2944,218,2943,213,3175,156"/>
-<area shape="rect" id="Node000020" href="$example__PLL__test_8cpp.html" title="Runnable example: PLL controller test using ProportionalIntegralController." alt="" coords="2995,216,3166,261"/>
-<area shape="poly" id="edge20_Node000006_Node000020" title=" " alt="" coords="3226,158,3121,218,3119,213,3221,160"/>
-<area shape="rect" id="Node000021" href="$example__PV__plant_8cpp.html" title="Runnable example: Photovoltaic plant model demonstration." alt="" coords="3190,216,3363,261"/>
-<area shape="poly" id="edge21_Node000006_Node000021" title=" " alt="" coords="3278,165,3279,217,3274,214,3275,169"/>
-<area shape="rect" id="Node000022" href="$example__PV__ydq__compare_8cpp.html" title="Ydq(f) of the symbolic PVplant and the ODE PVgeneric on one operating point." alt="" coords="3388,216,3616,261"/>
-<area shape="poly" id="edge22_Node000006_Node000022" title=" " alt="" coords="3336,156,3459,216,3454,215,3335,161"/>
-<area shape="rect" id="Node000023" href="$example__WT__type__3_8cpp.html" title="Runnable example: Type&#45;3 wind&#45;turbine model demonstration." alt="" coords="3640,216,3828,261"/>
-<area shape="poly" id="edge23_Node000006_Node000023" title=" " alt="" coords="3385,150,3629,205,3661,216,3656,215,3628,210,3384,155"/>
-<area shape="rect" id="Node000024" href="$example__WT__type__4_8cpp.html" title="Runnable example: Type&#45;4 wind&#45;turbine model demonstration." alt="" coords="3852,216,4040,261"/>
-<area shape="poly" id="edge24_Node000006_Node000024" title=" " alt="" coords="3384,138,3597,164,3719,182,3841,205,3876,216,3871,215,3840,210,3719,188,3596,169,3384,143"/>
-<area shape="rect" id="Node000025" href="$example__admittance__parameters_8cpp.html" title="Runnable example: Equivalent admittance parameter utilities." alt="" coords="4064,216,4337,261"/>
-<area shape="poly" id="edge25_Node000006_Node000025" title=" " alt="" coords="3384,135,3686,161,3869,181,4053,205,4101,216,4096,215,4052,210,3869,186,3686,166,3384,140"/>
-<area shape="rect" id="Node000026" href="$example__cable_8cpp.html" title="Runnable example: Underground cable layers and Y&#45;parameter sweep." alt="" coords="4361,216,4531,261"/>
-<area shape="poly" id="edge26_Node000006_Node000026" title=" " alt="" coords="3385,127,3569,131,3809,143,4079,166,4216,183,4349,205,4385,216,4379,215,4348,210,4215,189,4078,171,3809,148,3568,136,3385,133"/>
-<area shape="rect" id="Node000027" href="$example__certificate__figures_8cpp.html" title="All five certificate workflows + paper&#45;style figures." alt="" coords="4555,208,4726,269"/>
-<area shape="poly" id="edge27_Node000006_Node000027" title=" " alt="" coords="3385,131,3646,141,3980,156,4306,178,4441,191,4544,205,4557,210,4552,210,4543,210,4440,196,4306,183,3980,162,3646,146,3385,136"/>
-<area shape="rect" id="Node000028" href="$example__constructors_8cpp.html" title="Runnable example: Instantiate basic element types via constructors." alt="" coords="4750,216,4947,261"/>
-<area shape="poly" id="edge28_Node000006_Node000028" title=" " alt="" coords="3385,130,3683,140,4073,155,4458,177,4617,190,4738,205,4779,216,4774,215,4737,210,4617,196,4457,182,4073,161,3683,145,3385,136"/>
-<area shape="rect" id="Node000029" href="$example__generator_8cpp.html" title="Runnable example: Generator element demonstration." alt="" coords="4971,216,5150,261"/>
-<area shape="poly" id="edge29_Node000006_Node000029" title=" " alt="" coords="3385,129,3724,136,4178,150,4630,173,4817,187,4960,205,4997,216,4992,215,4959,210,4817,193,4630,178,4178,155,3724,141,3385,134"/>
-<area shape="rect" id="Node000030" href="$example__point2point__case_8cpp.html" title="Runnable example: Point&#45;to&#45;point HVDC&#45;style OPF case." alt="" coords="5174,208,5344,269"/>
-<area shape="poly" id="edge30_Node000006_Node000030" title=" " alt="" coords="3384,128,3760,133,4274,146,4539,156,4787,169,5001,185,5162,205,5176,210,5171,210,5161,210,5000,190,4787,174,4539,161,4274,151,3760,139,3385,134"/>
-<area shape="rect" id="Node000031" href="$example__stability__check_8cpp.html" title="Runnable example: Full AC–DC hybrid stability study." alt="" coords="5368,216,5582,261"/>
-<area shape="poly" id="edge31_Node000006_Node000031" title=" " alt="" coords="3385,129,3795,135,4365,148,4938,171,5176,186,5357,205,5401,216,5396,215,5356,210,5176,192,4937,176,4364,153,3795,140,3385,134"/>
-<area shape="rect" id="Node000032" href="$example__state__space_8cpp.html" title="Runnable example: Build state&#45;space (A, B, C, D) matrices for an RLC network." alt="" coords="5606,216,5800,261"/>
-<area shape="poly" id="edge32_Node000006_Node000032" title=" " alt="" coords="3384,128,3836,131,4475,143,4808,152,5121,166,5391,183,5594,205,5635,216,5630,215,5593,210,5390,188,5121,171,4808,158,4475,148,3835,137,3384,133"/>
-<area shape="rect" id="Node000033" href="$example__transformer_8cpp.html" title="Runnable example: real transformer topologies and Y&#45;parameters." alt="" coords="5824,216,6017,261"/>
-<area shape="poly" id="edge33_Node000006_Node000033" title=" " alt="" coords="3384,127,3874,130,4577,139,4945,149,5290,163,5588,181,5813,205,5853,216,5848,215,5812,210,5588,186,5290,168,4945,154,4577,145,3874,135,3385,133"/>
-<area shape="rect" id="Node000034" href="$example__visuals_8cpp.html" title="Runnable example: Plotting and visualization utilities." alt="" coords="6041,216,6211,261"/>
-<area shape="poly" id="edge34_Node000006_Node000034" title=" " alt="" coords="3385,129,3962,137,4787,153,5571,176,5859,190,6029,205,6066,216,6061,215,6028,210,5859,195,5571,181,4786,158,3962,143,3385,134"/>
-<area shape="rect" id="Node000035" href="$component__builder_8h.html" title="Factory for constructing Element objects from JSON component entries." alt="" coords="6235,216,6446,261"/>
-<area shape="poly" id="edge35_Node000006_Node000035" title=" " alt="" coords="3385,127,3944,128,4766,137,5199,146,5607,160,5958,179,6104,191,6224,205,6267,216,6262,215,6223,210,6103,197,5958,185,5606,165,5199,151,4766,142,3944,133,3385,132"/>
-<area shape="rect" id="Node000040" href="$computation__runner_8cpp.html" title="Extensible JSON computation dispatch (OPF, DQsym, …)." alt="" coords="6287,503,6506,547"/>
-<area shape="poly" id="edge44_Node000006_Node000040" title=" " alt="" coords="3384,128,4089,134,5107,147,5606,157,6032,170,6333,186,6421,195,6459,205,6484,235,6498,264,6504,293,6504,322,6498,353,6488,385,6460,456,6445,482,6424,505,6422,500,6441,479,6455,454,6483,383,6493,351,6499,322,6499,294,6493,266,6479,238,6456,210,6420,200,6332,191,6032,175,5606,162,5107,152,4089,139,3385,133"/>
-<area shape="rect" id="Node000043" href="$network_8cpp.html" title="Implementation of Top&#45;level electrical network container: buses, elements, connections,..." alt="" coords="6521,216,6680,261"/>
-<area shape="poly" id="edge45_Node000006_Node000043" title=" " alt="" coords="3385,128,4050,135,5023,150,5957,173,6300,188,6421,196,6502,205,6540,216,6535,215,6501,210,6421,201,6299,193,5957,178,5023,155,4050,141,3385,134"/>
-<area shape="rect" id="Node000036" href="$component__builder_8cpp.html" title="Implementation of JSON&#45;based Element factory (ComponentBuilder)." alt="" coords="5815,317,6026,362"/>
-<area shape="poly" id="edge36_Node000035_Node000036" title=" " alt="" coords="6243,265,6224,272,6018,319,6017,314,6223,267,6238,265"/>
-<area shape="rect" id="Node000037" href="$json__validator_8cpp.html" title="Strict per&#45;component JSON schema validation." alt="" coords="6050,317,6215,362"/>
-<area shape="poly" id="edge37_Node000035_Node000037" title=" " alt="" coords="6284,267,6179,319,6177,314,6279,268"/>
-<area shape="rect" id="Node000038" href="$simulation__builder_8h.html" title="Builds a Network from a JSON simulation file and runs configured analyses." alt="" coords="6239,317,6445,362"/>
-<area shape="poly" id="edge38_Node000035_Node000038" title=" " alt="" coords="6343,274,6343,319,6340,315,6339,278"/>
-<area shape="rect" id="Node000039" href="$computation__runner_8h.html" title="Extensible registry for post&#45;build JSON computations (OPF, DQsym, …)." alt="" coords="6038,410,6257,455"/>
-<area shape="poly" id="edge39_Node000038_Node000039" title=" " alt="" coords="6284,368,6194,412,6193,407,6279,370"/>
-<area shape="rect" id="Node000041" href="$simulation__builder_8cpp.html" title="Implementation of JSON simulation orchestration (SimulationBuilder)." alt="" coords="5971,503,6177,547"/>
-<area shape="poly" id="edge42_Node000038_Node000041" title=" " alt="" coords="6226,363,6095,393,6048,404,6028,412,6022,422,6020,433,6025,456,6038,480,6055,503,6050,501,6034,483,6020,458,6015,433,6017,420,6024,408,6046,399,6094,387,6221,364"/>
-<area shape="rect" id="Node000042" href="$cli_8cpp.html" title="Implementation of the unified Harmony command&#45;line interface." alt="" coords="6281,418,6445,446"/>
-<area shape="poly" id="edge43_Node000038_Node000042" title=" " alt="" coords="6352,375,6362,420,6358,416,6349,379"/>
-<area shape="poly" id="edge40_Node000039_Node000040" title=" " alt="" coords="6222,458,6339,503,6334,502,6221,463"/>
-<area shape="poly" id="edge41_Node000039_Node000041" title=" " alt="" coords="6123,466,6092,505,6090,500,6118,468"/>
+<area shape="rect" id="Node000001" title="Modular Multilevel Converter (MMC) state&#45;space and MNA model." alt="" coords="7306,5,7474,50"/>
+<area shape="rect" id="Node000002" href="$MMC_8cpp.html" title="Modular multilevel converter: construction, parameters, operating point, references,..." alt="" coords="5950,106,6118,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="7288,31,7032,42,6697,55,6369,74,6233,87,6130,101,6097,109,6096,103,6129,95,6233,81,6369,69,6697,50,7032,36,7293,31"/>
+<area shape="rect" id="Node000003" href="$MMC__dynamics_8cpp.html" title="MMC state equations: controllers, current limits and the arm&#45;averaged plant." alt="" coords="6142,106,6366,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="7288,30,7118,38,6891,49,6635,69,6378,101,6336,109,6336,103,6377,95,6635,64,6890,44,7118,33,7293,30"/>
+<area shape="rect" id="Node000004" href="$MMC__hss_8cpp.html" title="The MMC&#39;s part of the linearisation about a periodic operating point (Dynamic_device_hss...." alt="" coords="6389,106,6572,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="7288,31,7151,40,6974,52,6779,71,6584,101,6549,109,6548,103,6583,95,6778,66,6974,46,7150,35,7293,31"/>
+<area shape="rect" id="Node000005" href="$MMC__linearisation_8cpp.html" title="MMC equilibrium (seeds, homotopy, continuation), linearisation (A, B, C, D) and admittance." alt="" coords="6596,106,6837,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="7294,39,7087,65,6850,101,6809,109,6809,103,6849,95,7087,60,7288,39"/>
+<area shape="rect" id="Node000006" href="$MMC__time__domain_8cpp.html" title="MMC in the DQsym time domain: network stamp, start, controller stepping, harmonic states." alt="" coords="6861,106,7108,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="7294,53,7074,108,7073,103,7289,53"/>
+<area shape="rect" id="Node000007" href="$Operating__region_8cpp.html" title=" " alt="" coords="7132,98,7293,160"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="7340,57,7268,100,7266,95,7335,59"/>
+<area shape="rect" id="Node000008" href="$Tuning__assistant_8cpp.html" title=" " alt="" coords="7316,98,7464,160"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="7392,64,7392,99,7388,96,7388,67"/>
+<area shape="rect" id="Node000009" href="$DQsym_8cpp.html" title="Implementation of Dynamic phasor (DQsym) time&#45;domain solver with switch handling." alt="" coords="7290,208,7442,252"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="7443,57,7463,75,7478,97,7487,129,7485,144,7477,161,7454,189,7423,210,7421,205,7450,185,7473,158,7480,143,7482,129,7473,99,7459,79,7441,62"/>
+<area shape="rect" id="Node000010" href="$DQsym__detail_8h.html" title="Internal types and helpers of the DQsym solver, shared by its source files (not part of the API)." alt="" coords="7538,106,7719,151"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="7457,54,7579,106,7574,105,7456,59"/>
+<area shape="rect" id="Node000013" href="$Powerflow__network__params_8cpp.html" title="Implementation of PowerFlow network parameter assembly." alt="" coords="7743,98,7925,160"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="7489,44,7732,95,7745,101,7739,100,7731,101,7489,50"/>
+<area shape="rect" id="Node000014" href="$Include__components_8h.html" title="Umbrella header for network element models and the state&#45;space model." alt="" coords="4085,300,4270,345"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="7489,32,7618,41,7758,55,7876,73,7916,84,7938,96,7965,136,7972,156,7974,176,7972,196,7966,216,7954,235,7938,254,7923,261,7891,267,7784,277,7416,294,6899,307,6294,315,5076,323,4271,324,4271,319,5076,318,6294,310,6899,301,7416,289,7783,272,7890,262,7921,256,7935,250,7950,232,7961,214,7967,195,7969,176,7967,157,7960,138,7935,100,7914,89,7875,78,7758,60,7618,46,7489,37"/>
+<area shape="rect" id="Node000051" href="$component__builder_8h.html" title="Factory for constructing Element objects from JSON component entries." alt="" coords="8165,106,8375,151"/>
+<area shape="poly" id="edge51_Node000001_Node000051" title=" " alt="" coords="7489,37,8031,95,8167,114,8161,114,8031,101,7489,42"/>
+<area shape="rect" id="Node000057" href="$computation__runner_8cpp.html" title="Extensible JSON computation dispatch (OPF, DQsym, …)." alt="" coords="8148,402,8368,446"/>
+<area shape="poly" id="edge65_Node000001_Node000057" title=" " alt="" coords="7489,25,7617,28,7759,38,7827,47,7888,59,7937,75,7973,96,7998,125,8010,156,8012,187,8010,218,8008,250,8010,281,8019,312,8040,343,8060,358,8093,372,8174,401,8168,400,8091,377,8058,362,8036,347,8014,315,8004,282,8003,250,8005,218,8007,187,8004,157,7993,128,7969,100,7935,80,7886,64,7826,52,7759,43,7616,33,7489,30"/>
+<area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="7559,157,7424,210,7423,204,7554,158"/>
+<area shape="rect" id="Node000011" href="$DQsym__power__flow_8cpp.html" title="DQsym start: power flow on the network model for the operating points of the plants,..." alt="" coords="7466,208,7698,252"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="7614,164,7593,210,7590,205,7610,167"/>
+<area shape="rect" id="Node000012" href="$DQsym__results_8cpp.html" title="DQsym results: snapshot linearisation, continuation of a run, CSV export and plots." alt="" coords="7722,208,7925,252"/>
+<area shape="poly" id="edge12_Node000010_Node000012" title=" " alt="" coords="7685,156,7783,208,7778,207,7684,161"/>
+<area shape="rect" id="Node000015" href="$example__2LC_8cpp.html" title="C++ twin of src/examples/json/2lc.json: two&#45;level VSC with PLL, P, Q and current loops." alt="" coords="5387,402,5558,446"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="4286,324,4848,346,5153,366,5280,377,5376,390,5412,401,5406,401,5375,396,5279,383,5153,371,4848,352,4286,330"/>
+<area shape="rect" id="Node000016" href="$example__2LC__LCL_8cpp.html" title="C++ twin of src/examples/json/2lc_lcl.json: two&#45;level VSC with the extras (LCL filter and damping bra..." alt="" coords="5582,402,5752,446"/>
+<area shape="poly" id="edge16_Node000014_Node000016" title=" " alt="" coords="4286,323,4571,330,4942,343,5305,363,5456,375,5570,390,5606,401,5601,401,5569,396,5455,381,5305,368,4941,348,4571,335,4286,329"/>
+<area shape="rect" id="Node000017" href="$example__DQsym__MMC__controlled_8cpp.html" title="Runnable example: Controlled MMC model in the DQsym solver." alt="" coords="5777,402,6053,446"/>
+<area shape="poly" id="edge17_Node000014_Node000017" title=" " alt="" coords="4286,320,4548,322,4914,330,5337,352,5553,368,5765,390,5818,401,5813,401,5764,396,5552,374,5336,357,4914,336,4548,327,4286,326"/>
+<area shape="rect" id="Node000018" href="$example__DQsym__Simple__MMC_8cpp.html" title="Runnable example: Simplified MMC model in the DQsym solver." alt="" coords="6078,393,6267,455"/>
+<area shape="poly" id="edge18_Node000014_Node000018" title=" " alt="" coords="4286,322,4662,326,5176,337,5690,357,5904,372,6066,390,6080,395,6075,395,6065,396,5904,377,5690,363,5176,342,4662,332,4286,327"/>
+<area shape="rect" id="Node000019" href="$example__IEEE118_8cpp.html" title="IEEE 118&#45;bus network (MATPOWER case118, 54 generators): AC OPF and the exact Nyquist count of the who..." alt="" coords="6291,402,6462,446"/>
+<area shape="poly" id="edge19_Node000014_Node000019" title=" " alt="" coords="4286,321,4700,323,5276,332,5576,340,5856,352,6097,369,6280,390,6316,401,6311,401,6279,396,6097,374,5856,358,5576,346,5276,337,4700,328,4286,326"/>
+<area shape="rect" id="Node000020" href="$example__IEEE14__cgmes_8cpp.html" title="IEEE 14&#45;bus network imported from CGMES (5 generators, 11 loads, 5 transformers): AC OPF and system s..." alt="" coords="6486,402,6696,446"/>
+<area shape="poly" id="edge20_Node000014_Node000020" title=" " alt="" coords="4286,321,4734,324,5367,334,5697,343,6006,354,6273,370,6474,390,6518,401,6513,401,6473,396,6272,376,6006,360,5697,348,5367,339,4734,330,4286,327"/>
+<area shape="rect" id="Node000021" href="$example__IEEE14__hvdc__cgmes_8cpp.html" title="IEEE 14&#45;bus network with a 30 MW VSC link (bus 2 to bus 5), imported from CGMES: hybrid AC&#45;DC OPF and..." alt="" coords="6720,393,6892,455"/>
+<area shape="poly" id="edge21_Node000014_Node000021" title=" " alt="" coords="4286,323,4822,330,5577,344,6292,364,6554,376,6709,390,6722,395,6717,395,6708,396,6554,382,6292,369,5577,349,4822,335,4286,328"/>
+<area shape="rect" id="Node000022" href="$example__MMC_8cpp.html" title="Runnable example: MMC equilibrium, ABCD, Y&#45;matrix, and eigenvalue study." alt="" coords="7511,402,7682,446"/>
+<area shape="poly" id="edge22_Node000014_Node000022" title=" " alt="" coords="4286,322,4969,326,5973,338,6482,347,6936,358,7291,373,7416,381,7500,390,7537,401,7532,401,7499,396,7416,386,7290,378,6936,364,6482,352,5973,343,4969,332,4286,327"/>
+<area shape="rect" id="Node000023" href="$example__MMC__gfm_8cpp.html" title="GFM MMC mode: equilibrium, ABCD/Y, and StabilityEstimate reuse." alt="" coords="6916,402,7098,446"/>
+<area shape="poly" id="edge23_Node000014_Node000023" title=" " alt="" coords="4286,322,4858,330,5674,343,6451,364,6735,376,6904,390,6943,401,6938,401,6903,396,6735,382,6451,369,5674,349,4858,335,4286,328"/>
+<area shape="rect" id="Node000024" href="$example__OHL_8cpp.html" title="Runnable example: Overhead transmission line geometry and Y&#45;parameter sweep." alt="" coords="7122,402,7292,446"/>
+<area shape="poly" id="edge24_Node000014_Node000024" title=" " alt="" coords="4286,322,4897,328,5778,341,6619,361,6928,375,7110,390,7148,401,7142,401,7109,396,6928,380,6619,366,5778,346,4897,333,4286,327"/>
+<area shape="rect" id="Node000025" href="$example__OPF__PV_8cpp.html" title="Runnable example: OPF study including a PV plant." alt="" coords="7317,402,7487,446"/>
+<area shape="poly" id="edge25_Node000014_Node000025" title=" " alt="" coords="4286,322,4933,327,5875,339,6778,360,7109,374,7227,382,7305,390,7342,401,7337,401,7304,396,7226,387,7109,379,6778,365,5875,345,4933,333,4286,327"/>
+<area shape="rect" id="Node000026" href="$example__OPF__SLO_8cpp.html" title="SLO9 AC OPF assembled explicitly, one component at a time." alt="" coords="5,402,180,446"/>
+<area shape="poly" id="edge26_Node000014_Node000026" title=" " alt="" coords="4067,324,3267,329,2054,339,1433,347,879,359,446,375,293,385,192,396,156,403,155,398,191,390,293,380,446,370,879,354,1433,342,2053,333,3267,324,4073,324"/>
+<area shape="rect" id="Node000027" href="$example__OPF__WT_8cpp.html" title="Runnable example: OPF study including a wind&#45;turbine plant." alt="" coords="203,402,374,446"/>
+<area shape="poly" id="edge27_Node000014_Node000027" title=" " alt="" coords="4067,324,3301,330,2149,340,1562,348,1037,360,627,376,482,385,386,396,351,403,350,398,385,390,482,380,627,371,1037,355,1562,343,2149,334,3301,325,4072,324"/>
+<area shape="rect" id="Node000028" href="$example__OPF__all__components_8cpp.html" title="C++ twin of src/examples/json/opf_all_components.json: an OPF with every passive element and both con..." alt="" coords="398,402,651,446"/>
+<area shape="poly" id="edge28_Node000014_Node000028" title=" " alt="" coords="4067,325,3352,335,2288,349,1263,369,886,382,663,396,614,404,614,398,663,390,886,376,1263,364,2288,343,3352,329,4072,325"/>
+<area shape="rect" id="Node000029" href="$example__OPF__double__area_8cpp.html" title="Runnable example: Extended hybrid OPF demonstration." alt="" coords="675,402,904,446"/>
+<area shape="poly" id="edge29_Node000014_Node000029" title=" " alt="" coords="4067,325,3398,335,2413,348,1469,369,1122,381,917,396,872,404,871,398,916,390,1121,376,1469,364,2413,343,3398,329,4072,325"/>
+<area shape="rect" id="Node000030" href="$example__OPF__single__area_8cpp.html" title="Runnable example: Basic hybrid AC–DC optimal power flow case." alt="" coords="928,402,1153,446"/>
+<area shape="poly" id="edge30_Node000014_Node000030" title=" " alt="" coords="4067,323,3499,326,2658,332,2214,340,1797,353,1436,371,1288,383,1165,396,1121,404,1120,398,1164,390,1287,377,1436,366,1797,348,2214,335,2658,327,3499,320,4072,323"/>
+<area shape="rect" id="Node000031" href="$example__PLL__test_8cpp.html" title="Runnable example: PLL controller test using ProportionalIntegralController." alt="" coords="1177,402,1347,446"/>
+<area shape="poly" id="edge31_Node000014_Node000031" title=" " alt="" coords="4067,325,3480,334,2634,347,1829,367,1534,380,1360,396,1324,404,1324,398,1359,390,1533,375,1829,362,2634,342,3480,329,4072,325"/>
+<area shape="rect" id="Node000032" href="$example__PV__plant_8cpp.html" title="PV plant with the same constructor shape as MMC." alt="" coords="1371,402,1544,446"/>
+<area shape="poly" id="edge32_Node000014_Node000032" title=" " alt="" coords="4067,325,3517,335,2733,349,1990,369,1718,381,1557,396,1521,404,1521,398,1556,390,1717,376,1990,364,2733,343,3517,330,4072,325"/>
+<area shape="rect" id="Node000033" href="$example__PV__ydq__compare_8cpp.html" title="One PVplant constructor." alt="" coords="1569,402,1797,446"/>
+<area shape="poly" id="edge33_Node000014_Node000033" title=" " alt="" coords="4067,324,3610,330,2956,340,2614,349,2294,360,2017,376,1809,396,1765,404,1764,398,1808,390,2017,371,2293,355,2614,343,2956,335,3610,325,4073,324"/>
+<area shape="rect" id="Node000034" href="$example__WT3__plant_8cpp.html" title="PSCAD average type&#45;3 turbine: 2 MW, 2.5 MVA, 33 kV, 60 Hz." alt="" coords="1821,402,2006,446"/>
+<area shape="poly" id="edge34_Node000014_Node000034" title=" " alt="" coords="4067,324,3645,329,3052,338,2743,346,2455,359,2206,375,2018,396,1981,404,1981,398,2017,390,2206,369,2454,353,2743,341,3052,333,3645,323,4072,324"/>
+<area shape="rect" id="Node000035" href="$example__WT4__plant_8cpp.html" title="PSCAD type&#45;4 plant: 2.14 MVA filter example, 50 m rotor, 12 rpm, 30 Hz machine." alt="" coords="2030,402,2216,446"/>
+<area shape="poly" id="edge35_Node000014_Node000035" title=" " alt="" coords="4067,325,3682,331,3150,341,2875,350,2618,362,2396,377,2229,396,2192,404,2191,398,2228,390,2396,371,2617,356,2875,345,3150,336,3682,325,4072,324"/>
+<area shape="rect" id="Node000036" href="$example__WT4__plant__pscad_8cpp.html" title="C++ twin of src/examples/json/wt4_plant_pscad.json: the type&#45;4 plant with the control structure and v..." alt="" coords="2240,402,2470,446"/>
+<area shape="poly" id="edge36_Node000014_Node000036" title=" " alt="" coords="4067,326,3729,336,3271,349,2816,368,2627,381,2484,396,2439,404,2438,398,2483,390,2627,376,2816,363,3271,343,3729,330,4073,326"/>
+<area shape="rect" id="Node000037" href="$example__admittance__parameters_8cpp.html" title="Runnable example: Equivalent admittance parameter utilities." alt="" coords="2495,402,2767,446"/>
+<area shape="poly" id="edge37_Node000014_Node000037" title=" " alt="" coords="4067,324,3836,329,3516,339,3150,360,2963,376,2780,396,2729,404,2729,398,2779,390,2962,370,3149,355,3515,334,3836,324,4072,324"/>
+<area shape="rect" id="Node000038" href="$example__cable_8cpp.html" title="Runnable example: Underground cable layers and Y&#45;parameter sweep." alt="" coords="2791,402,2962,446"/>
+<area shape="poly" id="edge38_Node000014_Node000038" title=" " alt="" coords="4072,327,3504,352,3197,371,3071,382,2974,396,2940,404,2940,398,2973,390,3070,377,3197,365,3504,346,4067,327"/>
+<area shape="rect" id="Node000039" href="$example__certificate__figures_8cpp.html" title="All five certificate workflows + paper&#45;style figures." alt="" coords="2986,393,3156,455"/>
+<area shape="poly" id="edge39_Node000014_Node000039" title=" " alt="" coords="4067,323,3896,329,3671,339,3420,360,3293,376,3169,396,3157,398,3157,393,3168,390,3292,370,3420,355,3671,334,3896,324,4072,323"/>
+<area shape="rect" id="Node000040" href="$example__constructors_8cpp.html" title="Runnable example: Instantiate basic element types via constructors." alt="" coords="3181,402,3377,446"/>
+<area shape="poly" id="edge40_Node000014_Node000040" title=" " alt="" coords="4072,327,3933,337,3763,349,3576,368,3390,396,3353,404,3353,398,3389,390,3576,363,3763,344,3933,332,4067,328"/>
+<area shape="rect" id="Node000041" href="$example__generator_8cpp.html" title="Runnable example: synchronous generator (dq machine, ST1A exciter, TGOV1 governor)." alt="" coords="3402,402,3580,446"/>
+<area shape="poly" id="edge41_Node000014_Node000041" title=" " alt="" coords="4072,331,3849,356,3720,373,3593,396,3560,404,3559,398,3592,390,3720,368,3848,350,4067,332"/>
+<area shape="rect" id="Node000042" href="$example__gfl__gfm__share_8cpp.html" title="GFL&#45;GFM interaction: maximum share of grid&#45;following generation (stability scan)." alt="" coords="3604,402,3813,446"/>
+<area shape="poly" id="edge42_Node000014_Node000042" title=" " alt="" coords="4072,343,3825,396,3791,404,3790,398,3824,390,4067,344"/>
+<area shape="rect" id="Node000043" href="$example__json__counterparts_8cpp.html" title="C++ twins of examples that started life as JSON inputs." alt="" coords="3836,402,4069,446"/>
+<area shape="poly" id="edge43_Node000014_Node000043" title=" " alt="" coords="4117,351,4002,404,4001,398,4112,352"/>
+<area shape="rect" id="Node000044" href="$example__point2point__case_8cpp.html" title="Runnable example: Point&#45;to&#45;point HVDC&#45;style OPF case." alt="" coords="4093,393,4263,455"/>
+<area shape="poly" id="edge44_Node000014_Node000044" title=" " alt="" coords="4180,359,4180,394,4176,391,4176,362"/>
+<area shape="rect" id="Node000045" href="$example__sg__pss__tuning_8cpp.html" title="PSS tuning on a single machine infinite bus by a stability scan of the PSS gain." alt="" coords="4287,402,4495,446"/>
+<area shape="poly" id="edge45_Node000014_Node000045" title=" " alt="" coords="4239,349,4347,401,4342,400,4238,355"/>
+<area shape="rect" id="Node000046" href="$example__stability__check_8cpp.html" title="Runnable example: Full AC–DC hybrid stability study." alt="" coords="4520,402,4734,446"/>
+<area shape="poly" id="edge46_Node000014_Node000046" title=" " alt="" coords="4286,343,4508,390,4543,401,4538,401,4507,396,4285,348"/>
+<area shape="rect" id="Node000047" href="$example__stability__cuts_8cpp.html" title="Stability assessment after the OPF in the C++ examples (same cuts as their JSON files)." alt="" coords="7706,402,7909,446"/>
+<area shape="poly" id="edge47_Node000014_Node000047" title=" " alt="" coords="4286,322,5004,327,6069,340,7094,360,7472,374,7605,382,7694,390,7737,401,7732,401,7693,396,7605,387,7471,379,7094,365,6069,345,5004,333,4286,327"/>
+<area shape="rect" id="Node000048" href="$example__state__space_8cpp.html" title="Runnable example: Build state&#45;space (A, B, C, D) matrices for an RLC network." alt="" coords="4758,402,4952,446"/>
+<area shape="poly" id="edge48_Node000014_Node000048" title=" " alt="" coords="4286,330,4500,352,4624,369,4746,390,4783,401,4778,401,4745,396,4623,375,4499,358,4286,335"/>
+<area shape="rect" id="Node000049" href="$example__transformer_8cpp.html" title="Runnable example: real transformer topologies and Y&#45;parameters." alt="" coords="4976,402,5169,446"/>
+<area shape="poly" id="edge49_Node000014_Node000049" title=" " alt="" coords="4286,325,4423,331,4592,344,4779,363,4965,390,5003,401,4998,401,4964,396,4778,368,4592,349,4422,337,4286,330"/>
+<area shape="rect" id="Node000050" href="$example__visuals_8cpp.html" title="Runnable example: Plotting and visualization utilities." alt="" coords="5193,402,5363,446"/>
+<area shape="poly" id="edge50_Node000014_Node000050" title=" " alt="" coords="4286,321,4459,324,4682,334,4931,355,5058,370,5181,390,5217,401,5211,401,5180,396,5057,376,4931,360,4682,339,4459,329,4286,326"/>
+<area shape="rect" id="Node000052" href="$component__builder_8cpp.html" title="Implementation of JSON&#45;based Element factory (ComponentBuilder)." alt="" coords="8279,208,8490,252"/>
+<area shape="poly" id="edge52_Node000051_Node000052" title=" " alt="" coords="8307,159,8362,208,8357,206,8305,164"/>
+<area shape="rect" id="Node000053" href="$json__validator_8cpp.html" title="Strict per&#45;component JSON validation." alt="" coords="8514,208,8679,252"/>
+<area shape="poly" id="edge53_Node000051_Node000053" title=" " alt="" coords="8356,154,8528,207,8522,207,8356,159"/>
+<area shape="rect" id="Node000054" href="$simulation__builder_8h.html" title="Builds a Network from a JSON simulation file and runs configured analyses." alt="" coords="8049,208,8256,252"/>
+<area shape="poly" id="edge54_Node000051_Node000054" title=" " alt="" coords="8235,160,8179,210,8177,205,8230,162"/>
+<area shape="rect" id="Node000055" href="$analysis__computations_8h.html" title="JSON computations: equivalent_impedance, eigen_analysis, certificate." alt="" coords="7784,300,7975,345"/>
+<area shape="poly" id="edge55_Node000054_Node000055" title=" " alt="" coords="8076,257,7945,302,7944,297,8070,258"/>
+<area shape="rect" id="Node000058" href="$computation__runner_8h.html" title="Extensible registry for post&#45;build JSON computations (OPF, DQsym, …)." alt="" coords="8239,300,8458,345"/>
+<area shape="poly" id="edge60_Node000054_Node000058" title=" " alt="" coords="8214,257,8304,300,8299,299,8213,262"/>
+<area shape="rect" id="Node000059" href="$simulation__builder_8cpp.html" title="Implementation of JSON simulation orchestration (SimulationBuilder)." alt="" coords="8392,402,8598,446"/>
+<area shape="poly" id="edge63_Node000054_Node000059" title=" " alt="" coords="8271,251,8401,278,8471,298,8488,322,8497,350,8499,403,8495,399,8491,351,8483,325,8468,302,8400,283,8271,257"/>
+<area shape="rect" id="Node000060" href="$cli_8cpp.html" title="Implementation of the unified Harmony command&#45;line interface." alt="" coords="8050,309,8215,336"/>
+<area shape="poly" id="edge64_Node000054_Node000060" title=" " alt="" coords="8147,266,8137,310,8134,306,8142,269"/>
+<area shape="poly" id="edge56_Node000055_Node000022" title=" " alt="" coords="7805,350,7659,404,7658,398,7800,351"/>
+<area shape="poly" id="edge57_Node000055_Node000047" title=" " alt="" coords="7857,356,7824,404,7822,399,7852,359"/>
+<area shape="rect" id="Node000056" href="$analysis__computations_8cpp.html" title="equivalent_impedance, eigen_analysis and certificate JSON computations." alt="" coords="7933,402,8124,446"/>
+<area shape="poly" id="edge58_Node000055_Node000056" title=" " alt="" coords="7925,351,7998,402,7993,400,7923,356"/>
+<area shape="poly" id="edge59_Node000055_Node000057" title=" " alt="" coords="7977,347,8178,401,8172,401,7977,352"/>
+<area shape="poly" id="edge61_Node000058_Node000057" title=" " alt="" coords="8321,355,8279,404,8276,399,8316,358"/>
+<area shape="poly" id="edge62_Node000058_Node000059" title=" " alt="" coords="8394,352,8466,402,8460,400,8393,357"/>
 </map>

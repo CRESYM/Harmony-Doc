@@ -10,6 +10,7 @@ var dir_31e24300fc2a86375181347746780b1e =
     [ "Impedance_base.h", "Impedance__base_8h.html", null ],
     [ "Inductor.cpp", "Inductor_8cpp.html", null ],
     [ "Inductor.h", "Inductor_8h.html", null ],
+    [ "Passive_powerflow.h", "Passive__powerflow_8h.html", "Passive__powerflow_8h" ],
     [ "Resistor.cpp", "Resistor_8cpp.html", null ],
     [ "Resistor.h", "Resistor_8h.html", null ]
 ];

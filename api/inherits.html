@@ -145,300 +145,588 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="rect" href="structConfig.html" title="Simulation configuration for a DQsym run." alt="" coords="5,5,68,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_10.png" border="0" usemap="#aControlBlock" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_10.png" border="0" usemap="#aConfig_1_1SetpointEvent" loading="lazy" alt=""/>
+<map name="aConfig_1_1SetpointEvent" id="aConfig_1_1SetpointEvent">
+<area shape="rect" href="structConfig_1_1SetpointEvent.html" title="value: target (hasValue false: the reference before the event, e.g." alt="" coords="5,5,167,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_11.png" border="0" usemap="#aConfig_1_1SwitchEvent" loading="lazy" alt=""/>
+<map name="aConfig_1_1SwitchEvent" id="aConfig_1_1SwitchEvent">
+<area shape="rect" href="structConfig_1_1SwitchEvent.html" title="Timed breakers (&quot;switch_events&quot;): at time the impedance component is closed or opened (open: R = 10^6..." alt="" coords="5,5,156,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_12.png" border="0" usemap="#aControlBlock" loading="lazy" alt=""/>
 <map name="aControlBlock" id="aControlBlock">
-<area shape="rect" href="classControlBlock.html" title="Abstract base for filters, integrators, and controllers." alt="" coords="5,83,110,110"/>
-<area shape="rect" href="classController.html" title="Abstract controller with per&#45;channel reference values." alt="" coords="158,31,243,58"/>
-<area shape="poly" title=" " alt="" coords="111,74,162,57,158,60,113,79"/>
-<area shape="rect" href="classFilter.html" title="LTI filter with configurable time constant, damping, and bandwidth." alt="" coords="173,83,228,110"/>
-<area shape="poly" title=" " alt="" coords="125,94,175,96,170,97,126,99"/>
-<area shape="rect" href="classIntegrator.html" title="Pure integrator: &#160;for scalar or vector signals." alt="" coords="158,135,243,162"/>
-<area shape="poly" title=" " alt="" coords="113,114,163,133,158,135,112,119"/>
-<area shape="rect" href="classProportionalController.html" title="Single&#45;gain proportional controller: output = K * (reference &#45; u) + c." alt="" coords="316,5,480,33"/>
-<area shape="poly" title=" " alt="" coords="258,35,318,29,313,31,259,40"/>
-<area shape="rect" href="classProportionalIntegralController.html" title="PI controller with optional damping and bandwidth metadata." alt="" coords="291,57,505,85"/>
-<area shape="poly" title=" " alt="" coords="258,50,294,56,288,57,259,55"/>
+<area shape="rect" href="classControlBlock.html" title="Abstract base for filters, integrators, and controllers." alt="" coords="5,135,110,162"/>
+<area shape="rect" href="classController.html" title="Abstract controller with per&#45;channel reference values." alt="" coords="183,31,268,58"/>
+<area shape="poly" title=" " alt="" coords="83,123,117,95,156,69,185,57,181,61,159,73,120,99,87,126"/>
+<area shape="rect" href="classFilter.html" title="Measurement filter with unity DC gain, one or more channels." alt="" coords="199,83,253,110"/>
+<area shape="poly" title=" " alt="" coords="118,127,200,103,196,107,121,132"/>
+<area shape="rect" href="structGridFormingLaw.html" title="Grid&#45;forming law: frequency deviation and internal voltage magnitude from the measured P and Q." alt="" coords="162,135,290,162"/>
+<area shape="poly" title=" " alt="" coords="124,146,164,147,159,150,126,151"/>
+<area shape="rect" href="classIntegrator.html" title="Pure integrator: &#160;for scalar or vector signals." alt="" coords="183,187,268,214"/>
+<area shape="poly" title=" " alt="" coords="119,165,185,186,180,188,119,170"/>
+<area shape="rect" href="classPhaseLockedLoop.html" title="SRF&#45;PLL around the host&#39;s PI controller (its reference is 0, its measurement the q&#45;axis voltage in th..." alt="" coords="158,239,294,266"/>
+<area shape="poly" title=" " alt="" coords="86,170,120,198,159,224,186,238,180,238,156,228,117,202,85,175"/>
+<area shape="rect" href="classProportionalController.html" title="Single&#45;gain proportional controller: output = K * (reference &#45; u) + c." alt="" coords="367,5,531,33"/>
+<area shape="poly" title=" " alt="" coords="283,35,369,27,364,30,284,41"/>
+<area shape="rect" href="classProportionalIntegralController.html" title="PI controller: output per channel y = Kp e + Ki x + c, state derivative dx/dt = e,..." alt="" coords="342,57,556,85"/>
+<area shape="poly" title=" " alt="" coords="283,49,344,57,339,59,284,54"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_11.png" border="0" usemap="#aDCBusResult" loading="lazy" alt=""/>
-<map name="aDCBusResult" id="aDCBusResult">
-<area shape="rect" href="structDCBusResult.html" title="Per&#45;bus DC&#45;side OPF solution quantities." alt="" coords="5,5,111,33"/>
+<tr><td><img src="inherit_graph_13.png" border="0" usemap="#aControllerSlot" loading="lazy" alt=""/>
+<map name="aControllerSlot" id="aControllerSlot">
+<area shape="rect" href="structControllerSlot.html" title="Controller slot: [0] (off) or [1, type, Kp, (Ki), n, ref_1 ... ref_n], type 0 PI (Kp,..." alt="" coords="5,5,116,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_12.png" border="0" usemap="#aDeviceGateResult" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_14.png" border="0" usemap="#aDeviceGateResult" loading="lazy" alt=""/>
 <map name="aDeviceGateResult" id="aDeviceGateResult">
 <area shape="rect" href="structDeviceGateResult.html" title="Verdict of a device&#45;level certificate gate." alt="" coords="5,5,144,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_13.png" border="0" usemap="#aDqMulWork" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_15.png" border="0" usemap="#aDqMulWork" loading="lazy" alt=""/>
 <map name="aDqMulWork" id="aDqMulWork">
 <area shape="rect" href="structDqMulWork.html" title="Three&#45;phase product of two dynamic&#45;phasor series (harmonic convolution)." alt="" coords="5,5,102,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_14.png" border="0" usemap="#aDQsym" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_16.png" border="0" usemap="#aDQsym" loading="lazy" alt=""/>
 <map name="aDQsym" id="aDQsym">
 <area shape="rect" href="classDQsym.html" title="Orchestrates phasor&#45;domain dynamic simulation of an AC/DC network." alt="" coords="5,5,75,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_15.png" border="0" usemap="#aDQsymResult" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_17.png" border="0" usemap="#adqsym__detail_1_1Injector" loading="lazy" alt=""/>
+<map name="adqsym__detail_1_1Injector" id="adqsym__detail_1_1Injector">
+<area shape="rect" href="structdqsym__detail_1_1Injector.html" title=" " alt="" coords="5,5,172,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_18.png" border="0" usemap="#adqsym__detail_1_1MmcStepInfo" loading="lazy" alt=""/>
+<map name="adqsym__detail_1_1MmcStepInfo" id="adqsym__detail_1_1MmcStepInfo">
+<area shape="rect" href="structdqsym__detail_1_1MmcStepInfo.html" title=" " alt="" coords="5,5,209,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_19.png" border="0" usemap="#adqsym__detail_1_1PlantExtract" loading="lazy" alt=""/>
+<map name="adqsym__detail_1_1PlantExtract" id="adqsym__detail_1_1PlantExtract">
+<area shape="rect" href="structdqsym__detail_1_1PlantExtract.html" title=" " alt="" coords="5,5,202,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_20.png" border="0" usemap="#aDQsymResult" loading="lazy" alt=""/>
 <map name="aDQsymResult" id="aDQsymResult">
 <area shape="rect" href="structDQsymResult.html" title="Time&#45;domain results produced by a DQsym simulation." alt="" coords="5,5,116,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_16.png" border="0" usemap="#aDSSState" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_21.png" border="0" usemap="#aDSSState" loading="lazy" alt=""/>
 <map name="aDSSState" id="aDSSState">
 <area shape="rect" href="structDSSState.html" title="Persistent state for the DSSS phasor&#45;domain integrator." alt="" coords="5,5,87,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_17.png" border="0" usemap="#aDwShellCertificate" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_22.png" border="0" usemap="#aDwShellCertificate" loading="lazy" alt=""/>
 <map name="aDwShellCertificate" id="aDwShellCertificate">
 <area shape="rect" href="structDwShellCertificate.html" title="Sampled DW shell + classical projections used as local certificates." alt="" coords="5,5,147,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_18.png" border="0" usemap="#aDwShellPoint" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_23.png" border="0" usemap="#aDwShellPoint" loading="lazy" alt=""/>
 <map name="aDwShellPoint" id="aDwShellPoint">
 <area shape="rect" href="structDwShellPoint.html" title="One point on the Davis–Wielandt shell DW(A) = {(v*Av, ||Av||^2)}." alt="" coords="5,5,113,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_19.png" border="0" usemap="#aElement" loading="lazy" alt=""/>
-<map name="aElement" id="aElement">
-<area shape="rect" href="classElement.html" title="Base class for multi&#45;phase network elements with Y&#45;parameters and MNA stamping hooks." alt="" coords="5,317,81,345"/>
-<area shape="rect" href="classCable.html" title="Multi&#45;layer cable model with conductor and insulator sections." alt="" coords="168,5,226,33"/>
-<area shape="poly" title=" " alt="" coords="42,302,47,248,60,180,85,108,104,74,127,44,146,30,169,22,166,26,148,35,131,48,108,77,90,110,65,181,52,249,48,302"/>
-<area shape="rect" href="classCapacitor.html" title="Models a single&#45; or multi&#45;phase capacitive branch." alt="" coords="156,57,239,85"/>
-<area shape="poly" title=" " alt="" coords="45,302,52,257,67,203,91,146,107,120,127,96,157,79,154,83,130,100,111,123,96,149,72,204,57,258,50,302"/>
-<area shape="rect" href="classConverter.html" title="Abstract power converter with ABCD matrices, controllers, and filters." alt="" coords="155,109,240,137"/>
-<area shape="poly" title=" " alt="" coords="48,301,58,267,74,226,97,184,127,148,156,132,153,136,130,152,101,187,79,228,63,268,53,302"/>
-<area shape="rect" href="classImpedance__base.html" title="Common base for resistive, reactive, and generic admittance elements." alt="" coords="132,161,263,189"/>
-<area shape="poly" title=" " alt="" coords="54,302,83,251,103,223,127,200,150,187,147,192,130,204,107,227,87,253,59,304"/>
-<area shape="rect" href="classInductor.html" title="Represents an inductor element for circuit/network equations." alt="" coords="160,213,234,241"/>
-<area shape="poly" title=" " alt="" coords="65,305,94,277,127,252,161,237,158,241,130,256,97,281,70,307"/>
-<area shape="rect" href="classLoad__base.html" title="Common base for load models with power&#45;flow support." alt="" coords="152,265,242,293"/>
-<area shape="poly" title=" " alt="" coords="93,312,155,292,152,296,97,316"/>
-<area shape="rect" href="classOverhead__Line.html" title="Overhead line model with bundle geometry and frequency&#45;dependent Y parameters." alt="" coords="138,317,256,345"/>
-<area shape="poly" title=" " alt="" coords="95,329,140,329,136,333,98,333"/>
-<area shape="rect" href="classRES__base.html" title="Common base for wind and PV plant elements." alt="" coords="155,369,240,397"/>
-<area shape="poly" title=" " alt="" coords="94,346,157,368,153,371,96,351"/>
-<area shape="rect" href="classResistor.html" title="Models a single&#45; or multi&#45;phase resistive branch." alt="" coords="160,421,234,449"/>
-<area shape="poly" title=" " alt="" coords="66,354,97,381,130,406,162,422,157,425,127,411,94,385,68,359"/>
-<area shape="rect" href="classSource__base.html" title="Common properties and power&#45;flow methods for source elements." alt="" coords="146,577,249,605"/>
-<area shape="poly" title=" " alt="" coords="61,356,190,576,185,578,60,361"/>
-<area shape="rect" href="classSwitch.html" title="Single&#45; or multi&#45;phase switch with per&#45;phase open/closed state." alt="" coords="165,629,230,657"/>
-<area shape="poly" title=" " alt="" coords="45,358,52,413,65,481,90,552,108,585,131,615,147,627,167,636,162,638,144,632,127,618,104,588,85,554,60,483,47,414,45,363"/>
-<area shape="rect" href="classTransformer__base.html" title="Base transformer with primary/secondary winding R and L values." alt="" coords="129,708,266,736"/>
-<area shape="poly" title=" " alt="" coords="45,358,54,421,67,500,91,586,109,628,131,667,150,689,173,707,168,708,146,693,126,670,104,630,86,588,62,501,48,421,45,363"/>
-<area shape="rect" href="classTransmissionLine.html" title="Lumped transmission line with per&#45;unit&#45;length R, L, G, C parameters." alt="" coords="131,760,264,788"/>
-<area shape="poly" title=" " alt="" coords="47,358,58,448,74,563,99,673,114,716,131,745,146,759,141,760,127,749,109,718,93,674,69,564,53,449,47,364"/>
-<area shape="rect" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops." alt="" coords="362,5,416,33"/>
-<area shape="poly" title=" " alt="" coords="252,102,264,94,279,82,288,69,297,57,313,44,337,31,363,24,360,27,339,36,315,48,301,60,292,73,283,85,268,99,256,105"/>
-<area shape="rect" href="classTwoLC.html" title=" " alt="" coords="358,57,420,85"/>
-<area shape="poly" title=" " alt="" coords="253,106,360,77,356,81,257,110"/>
-<area shape="rect" href="classAdmittance.html" title="Generic admittance matrix element for single&#45; or multi&#45;phase networks." alt="" coords="341,109,437,137"/>
-<area shape="poly" title=" " alt="" coords="264,155,342,134,339,138,268,159"/>
-<area shape="rect" href="classImpedance.html" title="Series impedance for each phase with diagonal (or matrix) Z entries." alt="" coords="342,161,436,189"/>
-<area shape="poly" title=" " alt="" coords="277,173,344,174,340,177,280,177"/>
-<area shape="rect" href="classLoad.html" title="Load with resistive, inductive, and capacitive components in series." alt="" coords="363,213,415,241"/>
-<area shape="poly" title=" " alt="" coords="256,261,364,232,361,236,259,265"/>
-<area shape="rect" href="classLoadPQ.html" title="Constant P&#45;Q load for AC power&#45;flow studies." alt="" coords="354,265,424,293"/>
-<area shape="poly" title=" " alt="" coords="257,277,356,277,352,281,259,281"/>
-<area shape="rect" href="classPVgeneric.html" title="ODE model of the PSCAD generic PV plant." alt="" coords="346,317,432,345"/>
-<area shape="poly" title=" " alt="" coords="253,366,347,341,344,345,256,370"/>
-<area shape="rect" href="classPVplant.html" title="Two&#45;stage PV inverter plant with boost DC&#45;DC stage and LCL&#45;filtered VSC." alt="" coords="354,369,425,397"/>
-<area shape="poly" title=" " alt="" coords="254,381,355,382,351,385,256,386"/>
-<area shape="rect" href="classWPplant.html" title="Wind power plant composed of multiple wind turbine instances." alt="" coords="352,421,427,449"/>
-<area shape="poly" title=" " alt="" coords="254,396,354,424,349,426,255,401"/>
-<area shape="rect" href="classWTtype3.html" title="Type 3 wind turbine with DFIG, RSC/GSC converters, and filter." alt="" coords="350,473,429,501"/>
-<area shape="poly" title=" " alt="" coords="253,400,268,408,283,421,292,434,301,446,315,458,352,476,347,478,313,463,297,450,288,437,279,424,264,412,255,405"/>
-<area shape="rect" href="classWTtype4.html" title="Type 4 wind turbine with full&#45;scale back&#45;to&#45;back converter and filter." alt="" coords="350,525,429,553"/>
-<area shape="poly" title=" " alt="" coords="253,398,268,408,279,421,286,435,292,461,298,486,305,498,316,511,332,521,352,531,347,532,329,526,312,514,301,501,293,488,287,462,281,437,275,424,264,412,254,403"/>
-<area shape="rect" href="classAC__source.html" title="Ideal AC voltage source with added series impedance." alt="" coords="344,577,434,605"/>
-<area shape="poly" title=" " alt="" coords="263,589,346,590,342,593,265,594"/>
-<area shape="rect" href="classDC__source.html" title="DC&#45;side voltage source for hybrid AC&#45;DC networks." alt="" coords="344,629,434,657"/>
-<area shape="poly" title=" " alt="" coords="263,607,346,630,341,632,265,612"/>
-<area shape="rect" href="classGenerator.html" title="Synchronous machine generator with default electrical parameters." alt="" coords="346,681,432,709"/>
-<area shape="poly" title=" " alt="" coords="256,610,268,616,283,629,292,642,301,654,315,666,348,683,343,684,313,671,297,658,288,645,279,632,264,620,257,615"/>
-<area shape="rect" href="classTransformer__classic.html" title="Classic transformer with primary, secondary, and mutual inductance." alt="" coords="314,733,464,761"/>
-<area shape="poly" title=" " alt="" coords="281,730,316,736,311,738,282,735"/>
-<area shape="rect" href="classTransformer__real.html" title="Real transformer with turns ratio and phase shift (paper eq." alt="" coords="324,889,455,917"/>
-<area shape="poly" title=" " alt="" coords="258,741,268,746,306,781,339,821,383,889,377,888,335,824,302,785,264,751,258,746"/>
-<area shape="rect" href="classTransformerDeltaDelta.html" title="Delta&#45;delta connected classic transformer." alt="" coords="528,629,698,657"/>
-<area shape="poly" title=" " alt="" coords="453,724,463,718,477,706,486,693,495,680,511,668,542,656,537,659,514,672,499,684,490,696,481,709,466,723,456,729"/>
-<area shape="rect" href="classTransformerDeltaY.html" title="Delta&#45;wye connected classic transformer." alt="" coords="542,681,684,709"/>
-<area shape="poly" title=" " alt="" coords="466,727,552,709,548,711,468,732"/>
-<area shape="rect" href="classTransformerYDelta.html" title="Wye&#45;delta connected classic transformer." alt="" coords="542,733,684,761"/>
-<area shape="poly" title=" " alt="" coords="479,745,544,746,539,748,480,750"/>
-<area shape="rect" href="classTransformerYY.html" title="Wye&#45;wye connected classic transformer." alt="" coords="555,785,671,813"/>
-<area shape="poly" title=" " alt="" coords="467,762,558,785,552,786,467,768"/>
-<area shape="rect" href="classTransformerDeltaDelta__real.html" title="Delta&#45;delta connected real transformer (paper eq." alt="" coords="512,837,714,865"/>
-<area shape="poly" title=" " alt="" coords="466,883,553,865,547,866,467,888"/>
-<area shape="rect" href="classTransformerDeltaY__real.html" title="Delta&#45;wye connected real transformer with turns ratio and phase shift." alt="" coords="526,889,700,917"/>
-<area shape="poly" title=" " alt="" coords="470,901,528,903,523,904,471,906"/>
-<area shape="rect" href="classTransformerYDelta__real.html" title="Wye&#45;delta connected real transformer (paper eq." alt="" coords="526,941,700,969"/>
-<area shape="poly" title=" " alt="" coords="467,918,553,941,547,941,467,924"/>
-<area shape="rect" href="classTransformerYY__real.html" title="Wye&#45;wye connected real transformer with turns ratio and phase shift." alt="" coords="539,993,687,1021"/>
-<area shape="poly" title=" " alt="" coords="422,924,465,952,513,978,549,993,544,992,511,983,462,957,421,929"/>
+<tr><td><img src="inherit_graph_24.png" border="0" usemap="#aDynamicDevice_1_1Linearisation" loading="lazy" alt=""/>
+<map name="aDynamicDevice_1_1Linearisation" id="aDynamicDevice_1_1Linearisation">
+<area shape="rect" href="structDynamicDevice_1_1Linearisation.html" title=" " alt="" coords="5,5,222,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_20.png" border="0" usemap="#aFrequencyRange" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_25.png" border="0" usemap="#aElement" loading="lazy" alt=""/>
+<map name="aElement" id="aElement">
+<area shape="rect" href="classElement.html" title="Base class for multi&#45;phase network elements with Y&#45;parameters and MNA stamping hooks." alt="" coords="14,213,89,241"/>
+<area shape="rect" href="classCable.html" title="Multi&#45;layer cable model with conductor and insulator sections." alt="" coords="185,5,244,33"/>
+<area shape="poly" title=" " alt="" coords="58,198,70,163,88,122,112,80,144,44,163,31,186,23,183,28,166,36,147,48,117,83,93,124,75,165,63,199"/>
+<area shape="rect" href="classDynamicDevice.html" title="A device described by dx/dt = f(x, u): an operating point, its equilibrium, the linearisation (A,..." alt="" coords="152,472,276,500"/>
+<area shape="poly" title=" " alt="" coords="70,252,207,471,202,473,69,257"/>
+<area shape="rect" href="classImpedance__base.html" title="Common base for resistive, reactive, and generic admittance elements." alt="" coords="149,681,280,709"/>
+<area shape="poly" title=" " alt="" coords="63,253,148,510,210,681,205,681,143,512,61,258"/>
+<area shape="rect" href="classLoad__base.html" title="Common base for load models with power&#45;flow support." alt="" coords="169,863,260,890"/>
+<area shape="poly" title=" " alt="" coords="56,254,87,453,113,586,148,720,179,801,208,863,203,862,174,803,143,721,108,587,82,454,56,259"/>
+<area shape="rect" href="classOverhead__Line.html" title="Overhead line model with bundle geometry and frequency&#45;dependent Y parameters." alt="" coords="155,57,274,85"/>
+<area shape="poly" title=" " alt="" coords="64,198,97,146,119,119,144,96,168,83,165,88,147,100,123,123,101,150,69,200"/>
+<area shape="rect" href="classSource__base.html" title="Common properties and power&#45;flow methods for source elements." alt="" coords="163,161,266,189"/>
+<area shape="poly" title=" " alt="" coords="102,209,170,188,167,192,106,212"/>
+<area shape="rect" href="classSwitch.html" title="Single&#45; or multi&#45;phase switch with per&#45;phase open/closed state." alt="" coords="182,213,246,241"/>
+<area shape="poly" title=" " alt="" coords="103,225,184,225,180,229,106,229"/>
+<area shape="rect" href="classTransformer__base.html" title="Base transformer with primary/secondary winding R and L values." alt="" coords="146,265,283,293"/>
+<area shape="poly" title=" " alt="" coords="103,241,171,263,166,266,105,246"/>
+<area shape="rect" href="classTransmissionLine.html" title="Lumped transmission line with per&#45;unit&#45;length R, L, G, C parameters." alt="" coords="148,109,281,137"/>
+<area shape="poly" title=" " alt="" coords="76,201,107,173,144,148,172,135,169,140,147,152,111,178,80,204"/>
+<area shape="rect" href="classConverter.html" title="Abstract power converter with ABCD matrices, controllers, and filters." alt="" coords="364,472,449,500"/>
+<area shape="poly" title=" " alt="" coords="291,483,365,484,361,487,293,488"/>
+<area shape="rect" href="classRES__base.html" title="Common base for wind and PV plant elements." alt="" coords="364,551,448,578"/>
+<area shape="poly" title=" " alt="" coords="264,503,373,549,368,551,265,509"/>
+<area shape="rect" href="classMMC.html" title="Modular Multilevel Converter with arm dynamics and control loops." alt="" coords="603,447,657,474"/>
+<area shape="poly" title=" " alt="" coords="463,477,605,462,600,465,465,482"/>
+<area shape="rect" href="classTwoLC.html" title=" " alt="" coords="599,499,661,526"/>
+<area shape="poly" title=" " alt="" coords="464,490,601,508,596,510,465,495"/>
+<area shape="rect" href="classGenerator.html" title=" " alt="" coords="587,655,673,682"/>
+<area shape="poly" title=" " alt="" coords="463,579,483,589,498,602,507,615,516,628,531,640,558,652,589,662,584,663,557,657,528,644,512,631,503,618,494,606,480,593,463,584"/>
+<area shape="rect" href="classPVplant.html" title=" " alt="" coords="594,707,666,734"/>
+<area shape="poly" title=" " alt="" coords="463,576,483,589,495,603,502,616,507,643,513,668,520,680,531,692,562,708,597,718,591,719,560,713,528,696,516,683,508,670,502,644,497,618,490,605,480,593,463,582"/>
+<area shape="rect" href="classWT3plant.html" title="PSCAD average type&#45;3 turbine with PV / MMC controller packing." alt="" coords="588,551,672,578"/>
+<area shape="poly" title=" " alt="" coords="463,562,590,563,585,566,464,567"/>
+<area shape="rect" href="classWT4plant.html" title="PSCAD&#45;style type&#45;4 plant with the turbine equations and PV / MMC loops." alt="" coords="588,603,672,630"/>
+<area shape="poly" title=" " alt="" coords="463,575,590,606,585,608,464,580"/>
+<area shape="rect" href="classAdmittance.html" title="Generic admittance matrix element for single&#45; or multi&#45;phase networks." alt="" coords="358,811,454,838"/>
+<area shape="poly" title=" " alt="" coords="239,718,281,758,332,796,360,810,355,811,330,800,278,762,238,723"/>
+<area shape="rect" href="classCapacitor.html" title="Models a single&#45; or multi&#45;phase capacitive branch." alt="" coords="364,603,448,630"/>
+<area shape="poly" title=" " alt="" coords="258,672,330,641,366,629,362,632,332,646,260,677"/>
+<area shape="rect" href="classImpedance.html" title="Series impedance for each phase with diagonal (or matrix) Z entries." alt="" coords="360,655,453,682"/>
+<area shape="poly" title=" " alt="" coords="294,681,361,674,357,676,296,686"/>
+<area shape="rect" href="classInductor.html" title="Represents an inductor element for circuit/network equations." alt="" coords="369,707,443,734"/>
+<area shape="poly" title=" " alt="" coords="295,703,371,715,366,717,296,708"/>
+<area shape="rect" href="classResistor.html" title="Models a single&#45; or multi&#45;phase resistive branch." alt="" coords="369,759,443,786"/>
+<area shape="poly" title=" " alt="" coords="261,713,332,743,371,760,366,760,330,748,261,718"/>
+<area shape="rect" href="classLoad.html" title="Load with resistive, inductive, and capacitive components in series." alt="" coords="380,863,432,890"/>
+<area shape="poly" title=" " alt="" coords="275,874,382,876,377,877,275,879"/>
+<area shape="rect" href="classLoadPQ.html" title="Constant P&#45;Q load." alt="" coords="371,915,441,942"/>
+<area shape="poly" title=" " alt="" coords="275,890,373,919,368,919,274,895"/>
+<area shape="rect" href="classAC__source.html" title="Ideal AC voltage source with added series impedance." alt="" coords="362,148,451,176"/>
+<area shape="poly" title=" " alt="" coords="280,168,363,163,359,167,283,173"/>
+<area shape="rect" href="classDC__source.html" title="DC&#45;side voltage source for hybrid AC&#45;DC networks." alt="" coords="361,96,451,124"/>
+<area shape="poly" title=" " alt="" coords="270,154,365,122,361,126,274,158"/>
+<area shape="rect" href="classTransformer__classic.html" title="Classic transformer with primary, secondary, and mutual inductance." alt="" coords="331,291,481,318"/>
+<area shape="poly" title=" " alt="" coords="297,288,333,293,328,296,300,293"/>
+<area shape="rect" href="classTransformer__real.html" title="Real transformer with turns ratio and phase shift (paper eq." alt="" coords="340,200,472,228"/>
+<area shape="poly" title=" " alt="" coords="270,258,365,226,361,230,274,262"/>
+<area shape="rect" href="classTransformerDeltaDelta.html" title="Delta&#45;delta connected classic transformer." alt="" coords="545,239,715,266"/>
+<area shape="poly" title=" " alt="" coords="482,284,569,265,565,269,485,289"/>
+<area shape="rect" href="classTransformerDeltaY.html" title="Delta&#45;wye connected classic transformer." alt="" coords="559,291,701,318"/>
+<area shape="poly" title=" " alt="" coords="495,302,561,303,556,306,498,307"/>
+<area shape="rect" href="classTransformerYDelta.html" title="Wye&#45;delta connected classic transformer." alt="" coords="559,343,701,370"/>
+<area shape="poly" title=" " alt="" coords="483,320,569,341,565,343,484,325"/>
+<area shape="rect" href="classTransformerYY.html" title="Wye&#45;wye connected classic transformer." alt="" coords="572,395,688,422"/>
+<area shape="poly" title=" " alt="" coords="438,325,482,353,530,379,575,396,569,397,528,384,479,358,439,330"/>
+<area shape="rect" href="classTransformerDeltaDelta__real.html" title="Delta&#45;delta connected real transformer (paper eq." alt="" coords="529,31,731,58"/>
+<area shape="poly" title=" " alt="" coords="474,190,479,185,491,171,497,157,502,128,507,99,515,84,528,69,550,57,546,61,531,73,519,87,512,100,507,129,503,159,496,174,483,189,478,193"/>
+<area shape="rect" href="classTransformerDeltaY__real.html" title="Delta&#45;wye connected real transformer with turns ratio and phase shift." alt="" coords="543,83,717,110"/>
+<area shape="poly" title=" " alt="" coords="471,191,480,185,495,170,503,153,511,137,528,121,555,109,551,113,531,125,516,140,507,156,499,173,483,189,475,195"/>
+<area shape="rect" href="classTransformerYDelta__real.html" title="Wye&#45;delta connected real transformer (paper eq." alt="" coords="543,135,717,162"/>
+<area shape="poly" title=" " alt="" coords="464,193,529,173,576,161,571,164,530,178,467,197"/>
+<area shape="rect" href="classTransformerYY__real.html" title="Wye&#45;wye connected real transformer with turns ratio and phase shift." alt="" coords="556,187,704,214"/>
+<area shape="poly" title=" " alt="" coords="486,207,558,203,554,206,488,211"/>
+<area shape="rect" href="classPiLine.html" title="One nominal pi section of a TransmissionLine (same data: R&#39;, L&#39;, G&#39;, C&#39; per unit length and the lengt..." alt="" coords="376,44,436,72"/>
+<area shape="poly" title=" " alt="" coords="270,102,378,66,374,70,273,106"/>
+<area shape="rect" href="classLadderLine.html" title=" " alt="" coords="5,57,98,85"/>
+<area shape="poly" title=" " alt="" coords="110,50,186,26,183,30,114,54"/>
+<area shape="poly" title=" " alt="" coords="112,69,157,69,153,73,115,73"/>
+<area shape="poly" title=" " alt="" coords="111,88,171,107,166,110,113,93"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_26.png" border="0" usemap="#aElement_1_1RationalYCache" loading="lazy" alt=""/>
+<map name="aElement_1_1RationalYCache" id="aElement_1_1RationalYCache">
+<area shape="rect" href="structElement_1_1RationalYCache.html" title=" " alt="" coords="5,5,190,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_27.png" border="0" usemap="#aElement_1_1YLambdaCache" loading="lazy" alt=""/>
+<map name="aElement_1_1YLambdaCache" id="aElement_1_1YLambdaCache">
+<area shape="rect" href="structElement_1_1YLambdaCache.html" title=" " alt="" coords="5,5,189,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_28.png" border="0" usemap="#aExampleCut" loading="lazy" alt=""/>
+<map name="aExampleCut" id="aExampleCut">
+<area shape="rect" href="structExampleCut.html" title="One stability cut of an example: a device port (location AC / DC / device), the whole system (locatio..." alt="" coords="5,5,106,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_29.png" border="0" usemap="#aFrequencyRange" loading="lazy" alt=""/>
 <map name="aFrequencyRange" id="aFrequencyRange">
 <area shape="rect" href="structFrequencyRange.html" title="Frequency sweep specification parsed from JSON." alt="" coords="5,5,135,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_21.png" border="0" usemap="#aGfmTuningBounds" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_30.png" border="0" usemap="#aGfmTuningBounds" loading="lazy" alt=""/>
 <map name="aGfmTuningBounds" id="aGfmTuningBounds">
 <area shape="rect" href="structGfmTuningBounds.html" title="GFM droop search bounds for the tuning assistant." alt="" coords="5,5,145,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_22.png" border="0" usemap="#aGfmTuningResult" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_31.png" border="0" usemap="#aGfmTuningResult" loading="lazy" alt=""/>
 <map name="aGfmTuningResult" id="aGfmTuningResult">
 <area shape="rect" href="structGfmTuningResult.html" title="Result of a GFM tuning search." alt="" coords="5,5,138,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_23.png" border="0" usemap="#aGfmTuningSample" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_32.png" border="0" usemap="#aGfmTuningSample" loading="lazy" alt=""/>
 <map name="aGfmTuningSample" id="aGfmTuningSample">
 <area shape="rect" href="structGfmTuningSample.html" title="One candidate in the GFM droop search." alt="" coords="5,5,146,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_24.png" border="0" usemap="#aInputGroup" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_33.png" border="0" usemap="#aGridFormingLaw_1_1Step" loading="lazy" alt=""/>
+<map name="aGridFormingLaw_1_1Step" id="aGridFormingLaw_1_1Step">
+<area shape="rect" href="structGridFormingLaw_1_1Step.html" title=" " alt="" coords="5,5,169,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_34.png" border="0" usemap="#agsc_1_1GridConverterCore" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore" id="agsc_1_1GridConverterCore">
+<area shape="rect" href="classgsc_1_1GridConverterCore.html" title=" " alt="" coords="5,5,178,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_35.png" border="0" usemap="#agsc_1_1GridConverterCore_1_1Control" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore_1_1Control" id="agsc_1_1GridConverterCore_1_1Control">
+<area shape="rect" href="structgsc_1_1GridConverterCore_1_1Control.html" title="Control structure; the controllers are the host&#39;s (references and events stay with it)." alt="" coords="5,5,178,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_36.png" border="0" usemap="#agsc_1_1GridConverterCore_1_1Layout" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore_1_1Layout" id="agsc_1_1GridConverterCore_1_1Layout">
+<area shape="rect" href="structgsc_1_1GridConverterCore_1_1Layout.html" title="Indices of the state groups in the host&#39;s vector (&#45;1 = absent). Two&#45;vectors are (d,..." alt="" coords="5,5,178,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_37.png" border="0" usemap="#agsc_1_1GridConverterCore_1_1Measured" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore_1_1Measured" id="agsc_1_1GridConverterCore_1_1Measured">
+<area shape="rect" href="structgsc_1_1GridConverterCore_1_1Measured.html" title="Measured quantities the loops use." alt="" coords="5,5,178,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_38.png" border="0" usemap="#agsc_1_1GridConverterCore_1_1Plant" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore_1_1Plant" id="agsc_1_1GridConverterCore_1_1Plant">
+<area shape="rect" href="structgsc_1_1GridConverterCore_1_1Plant.html" title="AC plant. All values SI; 0 = absent." alt="" coords="5,5,178,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_39.png" border="0" usemap="#agsc_1_1GridConverterCore_1_1Result" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore_1_1Result" id="agsc_1_1GridConverterCore_1_1Result">
+<area shape="rect" href="structgsc_1_1GridConverterCore_1_1Result.html" title=" " alt="" coords="5,5,178,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_40.png" border="0" usemap="#agsc_1_1GridConverterCore_1_1Signals" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore_1_1Signals" id="agsc_1_1GridConverterCore_1_1Signals">
+<area shape="rect" href="structgsc_1_1GridConverterCore_1_1Signals.html" title="Raw signals for the host&#39;s measurement chain (grid frame and controller frame)." alt="" coords="5,5,178,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_41.png" border="0" usemap="#agsc_1_1GridConverterCore_1_1Steady" loading="lazy" alt=""/>
+<map name="agsc_1_1GridConverterCore_1_1Steady" id="agsc_1_1GridConverterCore_1_1Steady">
+<area shape="rect" href="structgsc_1_1GridConverterCore_1_1Steady.html" title="Steady state of the passive plant for a terminal voltage and terminal current (grid frame)." alt="" coords="5,5,178,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_42.png" border="0" usemap="#aInputGroup" loading="lazy" alt=""/>
 <map name="aInputGroup" id="aInputGroup">
 <area shape="rect" href="structInputGroup.html" title="Per&#45;source metadata for raw and DQsym B&#45;column layout." alt="" coords="5,5,99,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_25.png" border="0" usemap="#aInputMapping" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_43.png" border="0" usemap="#aInputMapping" loading="lazy" alt=""/>
 <map name="aInputMapping" id="aInputMapping">
 <area shape="rect" href="structInputMapping.html" title="Maps an element input pin to a column in the B matrix." alt="" coords="5,5,116,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_26.png" border="0" usemap="#aJsonExpression" loading="lazy" alt=""/>
-<map name="aJsonExpression" id="aJsonExpression">
-<area shape="rect" href="classJsonExpression.html" title=" " alt="" coords="5,5,125,33"/>
-</map>
-</td></tr>
-<tr><td><img src="inherit_graph_27.png" border="0" usemap="#aJsonParameterTable" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_44.png" border="0" usemap="#aJsonParameterTable" loading="lazy" alt=""/>
 <map name="aJsonParameterTable" id="aJsonParameterTable">
 <area shape="rect" href="classJsonParameterTable.html" title="Lookup table for &quot;parameters&quot;: { &quot;name&quot;: number } at simulation or component scope." alt="" coords="5,5,155,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_28.png" border="0" usemap="#aJsonValidator" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_45.png" border="0" usemap="#aJsonValidator" loading="lazy" alt=""/>
 <map name="aJsonValidator" id="aJsonValidator">
 <area shape="rect" href="classJsonValidator.html" title=" " alt="" coords="5,5,112,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_29.png" border="0" usemap="#aKINSOLConfig" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_46.png" border="0" usemap="#aKINSOLConfig" loading="lazy" alt=""/>
 <map name="aKINSOLConfig" id="aKINSOLConfig">
 <area shape="rect" href="structKINSOLConfig.html" title="Convergence and scaling settings for KINSOL." alt="" coords="5,5,116,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_30.png" border="0" usemap="#aKINSOLUserData" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_47.png" border="0" usemap="#aKINSOLUserData" loading="lazy" alt=""/>
 <map name="aKINSOLUserData" id="aKINSOLUserData">
 <area shape="rect" href="structKINSOLUserData.html" title=" " alt="" coords="5,5,136,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_31.png" border="0" usemap="#aLocalVsSystemResult" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_48.png" border="0" usemap="#aLocalVsSystemResult" loading="lazy" alt=""/>
 <map name="aLocalVsSystemResult" id="aLocalVsSystemResult">
 <area shape="rect" href="structLocalVsSystemResult.html" title="Side&#45;by&#45;side local vs system certificate comparison." alt="" coords="5,5,167,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_32.png" border="0" usemap="#aNetwork" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_49.png" border="0" usemap="#aMMC_1_1ControlOptions" loading="lazy" alt=""/>
+<map name="aMMC_1_1ControlOptions" id="aMMC_1_1ControlOptions">
+<area shape="rect" href="structMMC_1_1ControlOptions.html" title="Optional control behaviour (JSON &quot;control_options&quot;)." alt="" coords="5,5,165,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_50.png" border="0" usemap="#aNetwork" loading="lazy" alt=""/>
 <map name="aNetwork" id="aNetwork">
 <area shape="rect" href="classNetwork.html" title="Root network model holding buses, elements, and AC/DC grid hierarchy." alt="" coords="5,5,82,33"/>
 <area shape="rect" href="classSubNetwork.html" title="Named sub&#45;network that inherits Network topology APIs but acts as a non&#45;owning view." alt="" coords="130,5,230,33"/>
 <area shape="poly" title=" " alt="" coords="97,17,132,19,127,19,97,22"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_33.png" border="0" usemap="#aNumericalRangeCertificate" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_51.png" border="0" usemap="#aNetworkLociPlotData" loading="lazy" alt=""/>
+<map name="aNetworkLociPlotData" id="aNetworkLociPlotData">
+<area shape="rect" href="structNetworkLociPlotData.html" title="Data of the network view of a stability cut (see network_loci_plot_implot)." alt="" coords="5,5,164,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_52.png" border="0" usemap="#aNumericalRangeCertificate" loading="lazy" alt=""/>
 <map name="aNumericalRangeCertificate" id="aNumericalRangeCertificate">
 <area shape="rect" href="structNumericalRangeCertificate.html" title="Numerical&#45;range / small&#45;phase summary for one matrix." alt="" coords="5,5,202,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_34.png" border="0" usemap="#aOperatingRegionGrid" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_53.png" border="0" usemap="#aOperatingRegionGrid" loading="lazy" alt=""/>
 <map name="aOperatingRegionGrid" id="aOperatingRegionGrid">
 <area shape="rect" href="structOperatingRegionGrid.html" title="Rectangular (P,Q) sampling grid for operating&#45;region certificates." alt="" coords="5,5,163,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_35.png" border="0" usemap="#aOperatingRegionResult" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_54.png" border="0" usemap="#aOperatingRegionResult" loading="lazy" alt=""/>
 <map name="aOperatingRegionResult" id="aOperatingRegionResult">
 <area shape="rect" href="structOperatingRegionResult.html" title="Result of an operating&#45;region certificate sweep." alt="" coords="5,5,177,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_36.png" border="0" usemap="#aOperatingRegionSample" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_55.png" border="0" usemap="#aOperatingRegionSample" loading="lazy" alt=""/>
 <map name="aOperatingRegionSample" id="aOperatingRegionSample">
 <area shape="rect" href="structOperatingRegionSample.html" title="One sample of a (P,Q) operating&#45;region certificate." alt="" coords="5,5,185,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_37.png" border="0" usemap="#aOPFVisualData" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_56.png" border="0" usemap="#aopf_1_1Constraint" loading="lazy" alt=""/>
+<map name="aopf_1_1Constraint" id="aopf_1_1Constraint">
+<area shape="rect" href="structopf_1_1Constraint.html" title="expr (sense) 0" alt="" coords="5,5,122,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_57.png" border="0" usemap="#aopf_1_1LinExpr" loading="lazy" alt=""/>
+<map name="aopf_1_1LinExpr" id="aopf_1_1LinExpr">
+<area shape="rect" href="classopf_1_1LinExpr.html" title="constant + sum of coef * variable" alt="" coords="5,5,103,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_58.png" border="0" usemap="#aopf_1_1Model" loading="lazy" alt=""/>
+<map name="aopf_1_1Model" id="aopf_1_1Model">
+<area shape="rect" href="classopf_1_1Model.html" title=" " alt="" coords="5,5,95,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_59.png" border="0" usemap="#aopf_1_1PairTable_3_01T_01_4" loading="lazy" alt=""/>
+<map name="aopf_1_1PairTable_3_01T_01_4" id="aopf_1_1PairTable_3_01T_01_4">
+<area shape="rect" href="classopf_1_1PairTable.html" title=" " alt="" coords="5,5,151,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_60.png" border="0" usemap="#aopf_1_1QuadExpr" loading="lazy" alt=""/>
+<map name="aopf_1_1QuadExpr" id="aopf_1_1QuadExpr">
+<area shape="rect" href="classopf_1_1QuadExpr.html" title="LinExpr + sum of coef * variable * variable." alt="" coords="5,5,118,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_61.png" border="0" usemap="#aopf_1_1QuadExpr_1_1Term" loading="lazy" alt=""/>
+<map name="aopf_1_1QuadExpr_1_1Term" id="aopf_1_1QuadExpr_1_1Term">
+<area shape="rect" href="structopf_1_1QuadExpr_1_1Term.html" title=" " alt="" coords="5,5,158,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_62.png" border="0" usemap="#aopf_1_1Reduced" loading="lazy" alt=""/>
+<map name="aopf_1_1Reduced" id="aopf_1_1Reduced">
+<area shape="rect" href="structopf_1_1Reduced.html" title=" " alt="" coords="5,5,111,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_63.png" border="0" usemap="#aopf_1_1Reduced_1_1Alias" loading="lazy" alt=""/>
+<map name="aopf_1_1Reduced_1_1Alias" id="aopf_1_1Reduced_1_1Alias">
+<area shape="rect" href="structopf_1_1Reduced_1_1Alias.html" title=" " alt="" coords="5,5,151,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_64.png" border="0" usemap="#aopf_1_1SolveOptions" loading="lazy" alt=""/>
+<map name="aopf_1_1SolveOptions" id="aopf_1_1SolveOptions">
+<area shape="rect" href="structopf_1_1SolveOptions.html" title=" " alt="" coords="5,5,141,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_65.png" border="0" usemap="#aopf_1_1Var" loading="lazy" alt=""/>
+<map name="aopf_1_1Var" id="aopf_1_1Var">
+<area shape="rect" href="classopf_1_1Var.html" title="A variable of a model (an index into it). Default&#45;constructed variables belong to no model." alt="" coords="5,5,76,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_66.png" border="0" usemap="#aOpfExactness" loading="lazy" alt=""/>
+<map name="aOpfExactness" id="aOpfExactness">
+<area shape="rect" href="structOpfExactness.html" title="How far the solution of the cone relaxation is from an AC power&#45;flow solution (see solve_opf)." alt="" coords="5,5,116,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_67.png" border="0" usemap="#aOPFVisualData" loading="lazy" alt=""/>
 <map name="aOPFVisualData" id="aOPFVisualData">
 <area shape="rect" href="structOPFVisualData.html" title="Container for all OPF topology and solution data needed by viz_opf()." alt="" coords="5,5,124,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_38.png" border="0" usemap="#aOutputMapping" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_68.png" border="0" usemap="#aOutputMapping" loading="lazy" alt=""/>
 <map name="aOutputMapping" id="aOutputMapping">
 <area shape="rect" href="structOutputMapping.html" title="Maps a bus output pin to a row in the C matrix." alt="" coords="5,5,127,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_39.png" border="0" usemap="#aPnPCertificateLibrary" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_69.png" border="0" usemap="#aPhaseLockedLoop_1_1Step" loading="lazy" alt=""/>
+<map name="aPhaseLockedLoop_1_1Step" id="aPhaseLockedLoop_1_1Step">
+<area shape="rect" href="structPhaseLockedLoop_1_1Step.html" title=" " alt="" coords="5,5,179,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_70.png" border="0" usemap="#aPnPCertificateLibrary" loading="lazy" alt=""/>
 <map name="aPnPCertificateLibrary" id="aPnPCertificateLibrary">
 <area shape="rect" href="classPnPCertificateLibrary.html" title="In&#45;memory / JSON&#45;backed library of device gate results." alt="" coords="5,5,163,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_40.png" border="0" usemap="#aPnPDeviceRecord" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_71.png" border="0" usemap="#aPnPDeviceRecord" loading="lazy" alt=""/>
 <map name="aPnPDeviceRecord" id="aPnPDeviceRecord">
 <area shape="rect" href="structPnPDeviceRecord.html" title="One catalog entry for a certified (or rejected) device." alt="" coords="5,5,141,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_41.png" border="0" usemap="#aPowerFlow" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_72.png" border="0" usemap="#aPowerFlow" loading="lazy" alt=""/>
 <map name="aPowerFlow" id="aPowerFlow">
 <area shape="rect" href="classPowerFlow.html" title="Combined AC/DC optimal power flow solver." alt="" coords="5,5,98,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_42.png" border="0" usemap="#aPVarray" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_73.png" border="0" usemap="#aProportionalIntegralController_1_1Saturation" loading="lazy" alt=""/>
+<map name="aProportionalIntegralController_1_1Saturation" id="aProportionalIntegralController_1_1Saturation">
+<area shape="rect" href="structProportionalIntegralController_1_1Saturation.html" title="Output limit and anti&#45;windup of the PI part (without the feed&#45;forward c)." alt="" coords="5,5,220,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_74.png" border="0" usemap="#aProportionalIntegralController_1_1Step" loading="lazy" alt=""/>
+<map name="aProportionalIntegralController_1_1Step" id="aProportionalIntegralController_1_1Step">
+<area shape="rect" href="structProportionalIntegralController_1_1Step.html" title="One channel of a limited step." alt="" coords="5,5,220,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_75.png" border="0" usemap="#aPVarray" loading="lazy" alt=""/>
 <map name="aPVarray" id="aPVarray">
-<area shape="rect" href="classPVarray.html" title="Single&#45;diode array in the PSCAD form." alt="" coords="5,5,77,33"/>
+<area shape="rect" href="classPVarray.html" title=" " alt="" coords="5,5,77,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_43.png" border="0" usemap="#aPVarrayParameters" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_76.png" border="0" usemap="#aPVarrayParameters" loading="lazy" alt=""/>
 <map name="aPVarrayParameters" id="aPVarrayParameters">
-<area shape="rect" href="structPVarrayParameters.html" title="PSCAD single&#45;diode PV array parameters." alt="" coords="5,5,151,33"/>
+<area shape="rect" href="structPVarrayParameters.html" title=" " alt="" coords="5,5,151,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_44.png" border="0" usemap="#aPVgeneric_1_1OperatingPoint" loading="lazy" alt=""/>
-<map name="aPVgeneric_1_1OperatingPoint" id="aPVgeneric_1_1OperatingPoint">
-<area shape="rect" href="structPVgeneric_1_1OperatingPoint.html" title=" " alt="" coords="5,5,197,33"/>
+<tr><td><img src="inherit_graph_77.png" border="0" usemap="#aPVplant_1_1OperatingPoint" loading="lazy" alt=""/>
+<map name="aPVplant_1_1OperatingPoint" id="aPVplant_1_1OperatingPoint">
+<area shape="rect" href="structPVplant_1_1OperatingPoint.html" title=" " alt="" coords="5,5,182,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_45.png" border="0" usemap="#aPVgenericParameters" loading="lazy" alt=""/>
-<map name="aPVgenericParameters" id="aPVgenericParameters">
-<area shape="rect" href="structPVgenericParameters.html" title="Plant parameters for the PSCAD generic PV example." alt="" coords="5,5,166,33"/>
+<tr><td><img src="inherit_graph_78.png" border="0" usemap="#aPVplantParameters" loading="lazy" alt=""/>
+<map name="aPVplantParameters" id="aPVplantParameters">
+<area shape="rect" href="structPVplantParameters.html" title=" " alt="" coords="5,5,151,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_46.png" border="0" usemap="#aSimulationBuilder" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_79.png" border="0" usemap="#aSgCircuit" loading="lazy" alt=""/>
+<map name="aSgCircuit" id="aSgCircuit">
+<area shape="rect" href="structSgCircuit.html" title="Circuit parameters derived from the standard data (per unit, Lad&#45;reciprocal base)." alt="" coords="5,5,85,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_80.png" border="0" usemap="#aSgControls" loading="lazy" alt=""/>
+<map name="aSgControls" id="aSgControls">
+<area shape="rect" href="classSgControls.html" title=" " alt="" coords="5,5,97,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_81.png" border="0" usemap="#aSgControls_1_1Inputs" loading="lazy" alt=""/>
+<map name="aSgControls_1_1Inputs" id="aSgControls_1_1Inputs">
+<area shape="rect" href="structSgControls_1_1Inputs.html" title=" " alt="" coords="5,5,145,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_82.png" border="0" usemap="#aSgControls_1_1Outputs" loading="lazy" alt=""/>
+<map name="aSgControls_1_1Outputs" id="aSgControls_1_1Outputs">
+<area shape="rect" href="structSgControls_1_1Outputs.html" title=" " alt="" coords="5,5,156,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_83.png" border="0" usemap="#aSgExciterData" loading="lazy" alt=""/>
+<map name="aSgExciterData" id="aSgExciterData">
+<area shape="rect" href="structSgExciterData.html" title=" " alt="" coords="5,5,119,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_84.png" border="0" usemap="#aSgGovernorData" loading="lazy" alt=""/>
+<map name="aSgGovernorData" id="aSgGovernorData">
+<area shape="rect" href="structSgGovernorData.html" title=" " alt="" coords="5,5,134,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_85.png" border="0" usemap="#aSgMachineData" loading="lazy" alt=""/>
+<map name="aSgMachineData" id="aSgMachineData">
+<area shape="rect" href="structSgMachineData.html" title="Machine data (per unit on S_rated / V_rated unless noted)." alt="" coords="5,5,129,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_86.png" border="0" usemap="#aSgOperatingPoint" loading="lazy" alt=""/>
+<map name="aSgOperatingPoint" id="aSgOperatingPoint">
+<area shape="rect" href="structSgOperatingPoint.html" title="Operating point at the terminal (SI): peak phase voltage, angle, injected P and Q." alt="" coords="5,5,140,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_87.png" border="0" usemap="#aSgPssData" loading="lazy" alt=""/>
+<map name="aSgPssData" id="aSgPssData">
+<area shape="rect" href="structSgPssData.html" title=" " alt="" coords="5,5,96,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_88.png" border="0" usemap="#aSimulationBuilder" loading="lazy" alt=""/>
 <map name="aSimulationBuilder" id="aSimulationBuilder">
 <area shape="rect" href="classSimulationBuilder.html" title="Orchestrates JSON validation, network assembly, and post&#45;build computations." alt="" coords="5,5,143,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_47.png" border="0" usemap="#aStabilityEstimate" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_89.png" border="0" usemap="#aStabilityEstimate" loading="lazy" alt=""/>
 <map name="aStabilityEstimate" id="aStabilityEstimate">
 <area shape="rect" href="classStabilityEstimate.html" title="Performs impedance&#45;based MIMO stability assessment of AC/MTDC networks." alt="" coords="5,5,139,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_48.png" border="0" usemap="#aStateMapping" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_90.png" border="0" usemap="#aStabilityEstimate_1_1CutPort" loading="lazy" alt=""/>
+<map name="aStabilityEstimate_1_1CutPort" id="aStabilityEstimate_1_1CutPort">
+<area shape="rect" href="structStabilityEstimate_1_1CutPort.html" title="One port of a (multi&#45;location) cut: device id and &quot;AC&quot;, &quot;DC&quot; or &quot;ALL&quot; (every port)." alt="" coords="5,5,147,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_91.png" border="0" usemap="#aStabilityEstimate_1_1LociData" loading="lazy" alt=""/>
+<map name="aStabilityEstimate_1_1LociData" id="aStabilityEstimate_1_1LociData">
+<area shape="rect" href="structStabilityEstimate_1_1LociData.html" title="Characteristic (eigenvalue) loci of H(jw) on the frequency range of a study, the distance of every lo..." alt="" coords="5,5,147,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_92.png" border="0" usemap="#aStabilityEstimate_1_1LociData_1_1Mode" loading="lazy" alt=""/>
+<map name="aStabilityEstimate_1_1LociData_1_1Mode" id="aStabilityEstimate_1_1LociData_1_1Mode">
+<area shape="rect" href="structStabilityEstimate_1_1LociData_1_1Mode.html" title="One closed&#45;loop mode per significant dip of a locus: local minimum of |1 + lambda_i| below 1 inside t..." alt="" coords="5,5,147,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_93.png" border="0" usemap="#aStabilityEstimate_1_1ModeEstimate" loading="lazy" alt=""/>
+<map name="aStabilityEstimate_1_1ModeEstimate" id="aStabilityEstimate_1_1ModeEstimate">
+<area shape="rect" href="structStabilityEstimate_1_1ModeEstimate.html" title="Closed&#45;loop mode near jw* from samples of an analytic function g(jw) on the imaginary axis (det(I + H..." alt="" coords="5,5,147,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_94.png" border="0" usemap="#aStabilityEstimate_1_1PeriodicOperatingPoint" loading="lazy" alt=""/>
+<map name="aStabilityEstimate_1_1PeriodicOperatingPoint" id="aStabilityEstimate_1_1PeriodicOperatingPoint">
+<area shape="rect" href="structStabilityEstimate_1_1PeriodicOperatingPoint.html" title="Periodic operating point of a converter or a plant with its grid (solvePeriodicOperatingPoint)." alt="" coords="5,5,176,50"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_95.png" border="0" usemap="#aStabilityScanPlotData" loading="lazy" alt=""/>
+<map name="aStabilityScanPlotData" id="aStabilityScanPlotData">
+<area shape="rect" href="structStabilityScanPlotData.html" title="Data of a stability scan (see stability_scan_plot_implot)." alt="" coords="5,5,168,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_96.png" border="0" usemap="#aStabilityScanPoint" loading="lazy" alt=""/>
+<map name="aStabilityScanPoint" id="aStabilityScanPoint">
+<area shape="rect" href="structStabilityScanPoint.html" title=" " alt="" coords="5,5,145,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_97.png" border="0" usemap="#aStabilityScanResult" loading="lazy" alt=""/>
+<map name="aStabilityScanResult" id="aStabilityScanResult">
+<area shape="rect" href="structStabilityScanResult.html" title=" " alt="" coords="5,5,153,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_98.png" border="0" usemap="#aStabilityScanSettings" loading="lazy" alt=""/>
+<map name="aStabilityScanSettings" id="aStabilityScanSettings">
+<area shape="rect" href="structStabilityScanSettings.html" title=" " alt="" coords="5,5,165,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_99.png" border="0" usemap="#aStateMapping" loading="lazy" alt=""/>
 <map name="aStateMapping" id="aStateMapping">
 <area shape="rect" href="structStateMapping.html" title="Maps an element state variable to a row in the A matrix." alt="" coords="5,5,117,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_49.png" border="0" usemap="#aStateSpaceModel" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_100.png" border="0" usemap="#aStateSpaceModel" loading="lazy" alt=""/>
 <map name="aStateSpaceModel" id="aStateSpaceModel">
 <area shape="rect" href="classStateSpaceModel.html" title="Assembles and stores the linear state&#45;space representation of a network." alt="" coords="5,5,140,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_50.png" border="0" usemap="#aStateSpaceModel_1_1Tree" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_101.png" border="0" usemap="#aStateSpaceModel_1_1Tree" loading="lazy" alt=""/>
 <map name="aStateSpaceModel_1_1Tree" id="aStateSpaceModel_1_1Tree">
 <area shape="rect" href="classStateSpaceModel_1_1Tree.html" title="Spanning&#45;tree node used during loop/cutset detection." alt="" coords="5,5,175,33"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_51.png" border="0" usemap="#aStreamCapture" loading="lazy" alt=""/>
+<tr><td><img src="inherit_graph_102.png" border="0" usemap="#aStateSpaceResponse" loading="lazy" alt=""/>
+<map name="aStateSpaceResponse" id="aStateSpaceResponse">
+<area shape="rect" href="classStateSpaceResponse.html" title=" " alt="" coords="5,5,163,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_103.png" border="0" usemap="#aStreamCapture" loading="lazy" alt=""/>
 <map name="aStreamCapture" id="aStreamCapture">
 <area shape="rect" href="classStreamCapture.html" title="Tee std::cout and std::cerr into a callback while active (one instance per thread)." alt="" coords="5,5,125,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_104.png" border="0" usemap="#aTransmissionLine_1_1DataOnly" loading="lazy" alt=""/>
+<map name="aTransmissionLine_1_1DataOnly" id="aTransmissionLine_1_1DataOnly">
+<area shape="rect" href="structTransmissionLine_1_1DataOnly.html" title="For derived lumped models (PiLine): reads R&#39;, L&#39;, G&#39;, C&#39; and length, leaves Y_matrix to the derived c..." alt="" coords="5,5,208,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_105.png" border="0" usemap="#aWidebandSeriesFit" loading="lazy" alt=""/>
+<map name="aWidebandSeriesFit" id="aWidebandSeriesFit">
+<area shape="rect" href="structWidebandSeriesFit.html" title="Wideband series impedance per unit length:" alt="" coords="5,5,148,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_106.png" border="0" usemap="#aWT3plantParameters" loading="lazy" alt=""/>
+<map name="aWT3plantParameters" id="aWT3plantParameters">
+<area shape="rect" href="structWT3plantParameters.html" title=" " alt="" coords="5,5,163,33"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_107.png" border="0" usemap="#aWT4plantParameters" loading="lazy" alt=""/>
+<map name="aWT4plantParameters" id="aWT4plantParameters">
+<area shape="rect" href="structWT4plantParameters.html" title=" " alt="" coords="5,5,163,33"/>
 </map>
 </td></tr>
 </table>

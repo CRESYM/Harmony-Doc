@@ -98,6 +98,8 @@ $(function(){initNavTree('classComponentBuilder.html','','classComponentBuilder-
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a312e4ccb1bfe1e9eccae18e5afa71edb" id="r_a312e4ccb1bfe1e9eccae18e5afa71edb"><td class="memItemLeft" align="right" valign="top">static std::unique_ptr&lt; <a class="el" href="classElement.html">Element</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a312e4ccb1bfe1e9eccae18e5afa71edb">buildFromJSON</a> (const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;comp, unsigned int index, const <a class="el" href="classJsonParameterTable.html">JsonParameterTable</a> &amp;params={})</td></tr>
+<tr class="memitem:aa87c4b2bb83ec4a02ece9218204f8e07" id="r_aa87c4b2bb83ec4a02ece9218204f8e07"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa87c4b2bb83ec4a02ece9218204f8e07">checkNamedComponent</a> (const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;comp, const std::string &amp;type, const <a class="el" href="classJsonParameterTable.html">JsonParameterTable</a> &amp;params)</td></tr>
+<tr class="memdesc:aa87c4b2bb83ec4a02ece9218204f8e07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build and discard a converter or plant given by named blocks (mmc, 2lc, pv_plant, wt4_plant, wt3_plant), so that <span class="tt">--validate</span> reports what the constructor rejects (a filter without its frequency, a loop the device does not have, inconsistent extras).  <br /></td></tr>
 <tr class="memitem:a918da6f4f11b40463ec3d4a6c00da77e" id="r_a918da6f4f11b40463ec3d4a6c00da77e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a918da6f4f11b40463ec3d4a6c00da77e">findNumber</a> (const std::string &amp;key, const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;<a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>)</td></tr>
 <tr class="memitem:a82ac62f9bedddf75fa0c5f4c4973996a" id="r_a82ac62f9bedddf75fa0c5f4c4973996a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82ac62f9bedddf75fa0c5f4c4973996a">findScalar</a> (const std::string &amp;key, const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;<a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>, const <a class="el" href="classJsonParameterTable.html">JsonParameterTable</a> &amp;params)</td></tr>
 <tr class="memitem:ae1964feb0ad035a365d632c1f80c2c2a" id="r_ae1964feb0ad035a365d632c1f80c2c2a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1964feb0ad035a365d632c1f80c2c2a">findNonEmptyString</a> (const std::string &amp;key, const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;<a class="el" href="Symbolic__functions_8cpp.html#a36afe7fb1ed2f891e33001ea37f06a68">j</a>)</td></tr>
@@ -137,9 +139,46 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ae1964feb0ad035a365d632c1f80c2c2a">findNonEmptyString()</a>.</p>
+<p class="reference">References <a class="el" href="#ae1964feb0ad035a365d632c1f80c2c2a">findNonEmptyString()</a>, and <a class="el" href="classJsonParameterTable.html#a5d3a8e44eb26d21e4f1760ab4dcc2d8d">JsonParameterTable::resolveScalar()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="classSimulationBuilder.html#a67d8582dac04d2ac5199f732d6e8ed97">SimulationBuilder::buildFromJSON()</a>.</p>
+
+</div>
+</div>
+<a id="aa87c4b2bb83ec4a02ece9218204f8e07" name="aa87c4b2bb83ec4a02ece9218204f8e07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa87c4b2bb83ec4a02ece9218204f8e07">&#9670;&#160;</a></span>checkNamedComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ComponentBuilder::checkNamedComponent </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="component__builder_8h.html#ab6104b89642419db4e355b7b2e40abbe">JSON</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>comp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classJsonParameterTable.html">JsonParameterTable</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Build and discard a converter or plant given by named blocks (mmc, 2lc, pv_plant, wt4_plant, wt3_plant), so that <span class="tt">--validate</span> reports what the constructor rejects (a filter without its frequency, a loop the device does not have, inconsistent extras). </p>
+<p>Throws std::invalid_argument with the message. </p>
 
 </div>
 </div>
